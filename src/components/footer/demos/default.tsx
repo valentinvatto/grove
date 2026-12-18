@@ -1,21 +1,32 @@
 import { Link } from '@valentinvatto/grove/link';
 import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
 import { Footer } from '@valentinvatto/grove/footer';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Container } from '@valentinvatto/grove/container';
 
 export default function Default() {
 	return (
-		<Footer
-			brand={<Text variant="title">Open Lobby</Text>}
-			links={[
-				{ id: 'about', label: 'About', href: '#about' },
-				{ id: 'privacy', label: 'Privacy', href: '#privacy' },
-				{ id: 'imprint', label: 'Imprint', href: '#imprint' },
-			]}
-			legal="Made by players, for players."
-		>
-			<Link href="https://example.com" isExternal isStandalone>
-				Discord
-			</Link>
+		<Footer>
+			<Container>
+				<Stack>
+					<Inline justify="between">
+						<Text variant="title">Open Lobby</Text>
+						<Inline as="nav" aria-label="Footer" gap="lg">
+							<Link href="#about" tone="ink" isStandalone>
+								About
+							</Link>
+							<Link href="#privacy" tone="ink" isStandalone>
+								Privacy
+							</Link>
+							<Link href="https://example.com" tone="ink" isExternal isStandalone>
+								Chat
+							</Link>
+						</Inline>
+					</Inline>
+					<Text variant="body-sm">Made by players, for players.</Text>
+				</Stack>
+			</Container>
 		</Footer>
 	);
 }

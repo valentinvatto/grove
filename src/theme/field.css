@@ -77,6 +77,47 @@
 	align-items: center;
 }
 
+/* A button brings its own space, so it sits closer to the edge than a word does */
+.gr-field__start {
+	padding-inline-start: --spacing(4);
+}
+
+.gr-field__end {
+	padding-inline-end: --spacing(4);
+}
+
+.gr-field__start:has(button, a) {
+	padding-inline-start: --spacing(1);
+}
+
+.gr-field__end:has(button, a) {
+	padding-inline-end: --spacing(1);
+}
+
+/* Its line follows the field's border through every state */
+.gr-field__box {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	align-self: stretch;
+	padding-inline: --spacing(4);
+	background: var(--color-raised);
+	color: var(--color-ink-soft);
+	font-weight: 700;
+}
+
+.gr-field__box--start {
+	border-inline-end: 1px solid var(--field-border);
+	border-start-start-radius: calc(var(--radius-control) - 1px);
+	border-end-start-radius: calc(var(--radius-control) - 1px);
+}
+
+.gr-field__box--end {
+	border-inline-start: 1px solid var(--field-border);
+	border-start-end-radius: calc(var(--radius-control) - 1px);
+	border-end-end-radius: calc(var(--radius-control) - 1px);
+}
+
 .gr-field :is(.gr-field__icon, [data-placeholder]),
 .gr-field__input::placeholder,
 textarea.gr-field::placeholder {
@@ -84,7 +125,7 @@ textarea.gr-field::placeholder {
 	opacity: 1;
 }
 
-.gr-field[data-disabled] :is(.gr-field__icon, [data-placeholder]),
+.gr-field[data-disabled] :is(.gr-field__icon, .gr-field__box, [data-placeholder]),
 .gr-field[data-disabled] .gr-field__input::placeholder,
 textarea.gr-field[data-disabled]::placeholder {
 	color: inherit;

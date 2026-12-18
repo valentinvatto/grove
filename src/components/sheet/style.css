@@ -7,20 +7,60 @@
 }
 
 .gr-sheet--bottom {
+	--sheet-width: 100%;
+
 	inset: auto 0 0;
+	width: min(100%, var(--sheet-width));
+	margin-inline: auto;
 	border-top-width: 1px;
 	border-radius: var(--radius-dialog) var(--radius-dialog) 0 0;
 }
 
+/* Square: round corners would leave dark notches at the top and bottom of the screen */
+.gr-sheet:is(.gr-sheet--start, .gr-sheet--end) {
+	width: min(100% - 3rem, var(--sheet-width));
+}
+
+.gr-sheet--start,
+.gr-sheet--end {
+	--sheet-width: 24rem;
+}
+
+.gr-sheet--sm {
+	--sheet-width: 28rem;
+}
+
+.gr-sheet--md {
+	--sheet-width: 36rem;
+}
+
+.gr-sheet--lg {
+	--sheet-width: 48rem;
+}
+
+/* With room beside it, its sides need an edge too */
+.gr-sheet--bottom:is(.gr-sheet--sm, .gr-sheet--md, .gr-sheet--lg) {
+	@variant md {
+		border-inline-width: 1px;
+	}
+}
+
+.gr-sheet--start {
+	inset: 0 auto 0 0;
+	border-right-width: 1px;
+}
+
 .gr-sheet--end {
 	inset: 0 0 0 auto;
-	width: min(100% - 3rem, 24rem);
 	border-left-width: 1px;
-	border-radius: var(--radius-dialog) 0 0 var(--radius-dialog);
 }
 
 .gr-sheet--bottom:is([data-entering], [data-exiting]) {
 	translate: 0 100%;
+}
+
+.gr-sheet--start:is([data-entering], [data-exiting]) {
+	translate: -100% 0;
 }
 
 .gr-sheet--end:is([data-entering], [data-exiting]) {
@@ -38,11 +78,11 @@
 	padding-top: --spacing(8);
 }
 
-.gr-sheet--end .gr-sheet__panel {
+.gr-sheet:is(.gr-sheet--start, .gr-sheet--end) .gr-sheet__panel {
 	height: 100%;
 }
 
-.gr-sheet--end .gr-sheet__body {
+.gr-sheet:is(.gr-sheet--start, .gr-sheet--end) .gr-sheet__body {
 	flex: 1;
 }
 

@@ -1,0 +1,133 @@
+/* Header and footer stay in view while the sections scroll between them */
+.gr-sidebar {
+	display: flex;
+	flex-direction: column;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
+
+/* Beside the page on wide screens only; on narrower ones it is the drawer */
+.gr-sidebar--fixed {
+	--top: calc(var(--gr-title-bar-height, 0rem) + var(--bar, 0rem));
+
+	display: none;
+	flex-shrink: 0;
+	width: 17rem;
+	border-inline-end: 1px solid var(--color-edge);
+	background: var(--color-surface);
+
+	@variant md {
+		position: sticky;
+		top: var(--top);
+		display: flex;
+		align-self: flex-start;
+		height: calc(100dvh - var(--top));
+	}
+}
+
+/* A bar above it stays in view, so the sidebar starts below */
+.gr-nav-bar ~ * .gr-sidebar--fixed {
+	--bar: 5rem;
+}
+
+.gr-sidebar--drawer {
+	height: 100%;
+	padding-bottom: env(safe-area-inset-bottom);
+	background: var(--color-raised);
+}
+
+/* Room for the close button */
+.gr-sidebar--drawer:not(:has(.gr-sidebar__header)) {
+	padding-top: 4rem;
+}
+
+.gr-sidebar--drawer .gr-sidebar__header {
+	padding-inline-end: 4.5rem;
+}
+
+.gr-sidebar__header,
+.gr-sidebar__footer {
+	position: sticky;
+	z-index: 1;
+	flex-shrink: 0;
+	background: inherit;
+}
+
+.gr-sidebar__header {
+	top: 0;
+	display: grid;
+	align-items: center;
+	min-height: 4.5rem;
+	padding-block: --spacing(3);
+	padding-inline-start: --spacing(6);
+
+	@variant md {
+		min-height: 5rem;
+	}
+}
+
+.gr-sidebar__footer {
+	bottom: 0;
+	margin-top: auto;
+	border-top: 1px solid var(--color-edge);
+}
+
+.gr-sidebar__section {
+	display: flex;
+	flex-direction: column;
+	gap: --spacing(1);
+}
+
+/* Elsewhere, such as in a Sheet, what is around it has the space */
+.gr-sidebar .gr-sidebar__section {
+	padding: --spacing(3);
+}
+
+.gr-sidebar__item {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: --spacing(3);
+	width: 100%;
+	min-height: var(--spacing-control-md);
+	padding: --spacing(2) --spacing(4);
+	border-radius: var(--radius-control);
+	color: var(--color-ink-soft);
+	font-size: var(--text-label);
+	font-weight: 600;
+	line-height: var(--text-label--line-height);
+	text-align: start;
+	cursor: pointer;
+	transition:
+		color var(--duration-fast) var(--ease-gr),
+		background-color var(--duration-fast) var(--ease-gr);
+}
+
+/* In line with the label above it */
+.gr-sidebar__item--sub {
+	padding-inline-start: --spacing(12);
+}
+
+.gr-sidebar__item[data-hovered] {
+	background: var(--color-edge);
+	color: var(--color-ink);
+}
+
+.gr-sidebar__item--current,
+.gr-sidebar__item--current[data-hovered] {
+	background: var(--color-primary-soft);
+	color: var(--color-ink);
+}
+
+/* Inside, where the scrolling column cannot cut it off */
+.gr-sidebar__item[data-focus-visible] {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: -2px;
+}
+
+.gr-sidebar__meta {
+	display: inline-flex;
+	flex-shrink: 0;
+	color: var(--color-ink-muted);
+	font-size: var(--text-caption);
+}

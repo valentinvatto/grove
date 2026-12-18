@@ -5,7 +5,8 @@ import type { GridColumns, GridProps } from './types';
 import type { Breakpoint } from '../../lib/responsive';
 import { responsiveClasses } from '../../lib/responsive';
 
-export type { GridColumns, GridProps } from './types';
+export { GridItem } from './gridItem';
+export type { GridColumns, GridItemProps, GridProps } from './types';
 
 // Constants
 const COLUMNS: Record<Breakpoint, Record<GridColumns, string>> = {

@@ -58,15 +58,6 @@
 	}
 }
 
-.gr-row--selected::before {
-	content: '';
-	position: absolute;
-	inset: 0 auto 0 0;
-	width: --spacing(1);
-	border-radius: var(--radius-card) 0 0 var(--radius-card);
-	background: var(--color-primary-text);
-}
-
 .gr-row--disabled :is(.gr-row__title, .gr-row__description, .gr-row__meta) {
 	color: var(--color-ink-disabled);
 }

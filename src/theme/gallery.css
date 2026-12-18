@@ -14,3 +14,17 @@ body {
 body:has(> :is(#root, #app) > :is(.gr-page, .gr-nav-bar, .gr-footer, .gr-root)) {
 	padding: 0;
 }
+
+/* A frame is as tall as its demo, which leaves what opens over the page no room */
+body:has(.gr-scrim) {
+	min-height: 40rem;
+}
+
+body:has(.gr-floating) {
+	min-height: 24rem;
+}
+
+/* Loupe stops measuring a page that fills its frame, so one with a sidebar has the room from the start */
+body:has(.gr-sidebar) .gr-page {
+	min-height: max(100dvh, 32rem);
+}

@@ -17,6 +17,8 @@ export default defineLoupe({
 		size: { description: 'How big it is.', default: "'md'", options: ['sm', 'md', 'lg'] },
 		isLoading: { description: 'Shows a spinner in place of the icon and ignores presses.', default: 'false' },
 		isDisabled: { description: 'Cannot be used, and looks it.' },
+		href: { description: 'Renders a link that looks like a button. Such a link is never a toggle.' },
+		target: { description: 'Where the link opens, such as _blank.' },
 		onPress: { description: 'Called when it is pressed, by mouse, touch or keyboard.' },
 		isSelected: { description: 'Any of the three selection props makes it a toggle.' },
 		defaultSelected: { description: 'Whether it starts on.' },
@@ -25,5 +27,5 @@ export default defineLoupe({
 			description: 'The icon while selected. It is drawn filled, so the change is more than a colour.',
 		},
 	},
-	order: ['variants', 'sizes', 'toggle'],
+	order: ['variants', 'sizes', 'toggle', 'asLink'],
 });

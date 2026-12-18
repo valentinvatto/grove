@@ -1,0 +1,63 @@
+/* What sticks to the top of the page starts below the bar */
+html:has(.gr-title-bar) {
+	--gr-title-bar-height: var(--spacing-control-sm);
+}
+
+.gr-title-bar {
+	position: sticky;
+	top: 0;
+	z-index: 35;
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: --spacing(3);
+	height: var(--spacing-control-sm);
+	padding-inline-start: --spacing(4);
+	border-bottom: 1px solid var(--color-edge);
+	background: var(--color-surface);
+	color: var(--color-ink-soft);
+	font-size: var(--text-caption);
+	font-weight: 600;
+	user-select: none;
+	app-region: drag;
+}
+
+/* A press on plain text reaches the bar itself, which is what moves the window */
+.gr-title-bar > * {
+	pointer-events: none;
+}
+
+.gr-title-bar :is(button, a, input) {
+	pointer-events: auto;
+	app-region: no-drag;
+}
+
+.gr-title-bar__buttons {
+	display: flex;
+	align-self: stretch;
+	margin-inline-start: auto;
+}
+
+.gr-title-bar__button {
+	display: inline-grid;
+	place-items: center;
+	width: 3rem;
+	color: var(--color-ink-soft);
+	transition: background-color var(--duration-fast) var(--ease-gr);
+}
+
+.gr-title-bar__button[data-hovered] {
+	background: var(--color-edge);
+	color: var(--color-ink);
+}
+
+.gr-title-bar__button--close[data-hovered] {
+	background: var(--color-danger);
+	color: var(--color-on-status);
+}
+
+/* Inside, where the edge of the window cannot cut it off */
+.gr-title-bar__button[data-focus-visible] {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: -2px;
+}

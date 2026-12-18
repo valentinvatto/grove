@@ -1,15 +1,17 @@
 .gr-table {
 	position: relative; /* Keeps the hidden text inside its cells in this scrolling box */
 	width: 100%;
+	overflow-x: auto;
+}
+
+.gr-table--bordered {
 	border: 1px solid var(--color-edge);
 	border-radius: var(--radius-card);
 	background: var(--color-surface);
-	overflow-x: auto;
 }
 
 .gr-table__table {
 	width: 100%;
-	min-width: 36rem;
 	border-collapse: collapse;
 	outline: none;
 }
@@ -43,9 +45,20 @@
 	line-height: var(--text-body-sm--line-height);
 }
 
-.gr-table__cell:first-child {
+.gr-table__cell--first {
 	color: var(--color-ink);
 	font-weight: 600;
+}
+
+/* As narrow as its checkbox, which is a 44px target */
+.gr-table__select {
+	width: 2.75rem;
+	padding: 0 0 0 --spacing(2);
+}
+
+.gr-table__checkbox {
+	justify-content: center;
+	min-width: 2.75rem;
 }
 
 .gr-table__row + .gr-table__row {
@@ -56,6 +69,10 @@
 .gr-table__row[data-hovered] {
 	background: var(--color-raised);
 	cursor: pointer;
+}
+
+.gr-table__row[data-selected] {
+	background: var(--color-primary-soft);
 }
 
 /* Inside, where the scrolling box cannot cut it off */

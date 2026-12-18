@@ -1,20 +1,26 @@
-import { Heart, Play } from 'lucide-react';
+import { useState } from 'react';
+import { Heart, Menu, Play } from 'lucide-react';
 import { Card } from '@valentinvatto/grove/card';
-import { Grid } from '@valentinvatto/grove/grid';
-import { Page } from '@valentinvatto/grove/page';
+import { Link } from '@valentinvatto/grove/link';
+import { Show } from '@valentinvatto/grove/show';
 import { Text } from '@valentinvatto/grove/text';
 import { Badge } from '@valentinvatto/grove/badge';
+import { Sheet } from '@valentinvatto/grove/sheet';
 import { Stack } from '@valentinvatto/grove/stack';
 import { Banner } from '@valentinvatto/grove/banner';
 import { Button } from '@valentinvatto/grove/button';
 import { Footer } from '@valentinvatto/grove/footer';
-import { NavBar } from '@valentinvatto/grove/navBar';
+import { Inline } from '@valentinvatto/grove/inline';
 import { ThemeProvider } from '@valentinvatto/grove';
 import { Section } from '@valentinvatto/grove/section';
+import { Grid, GridItem } from '@valentinvatto/grove/grid';
 import { Accordion } from '@valentinvatto/grove/accordion';
 import { Container } from '@valentinvatto/grove/container';
 import { IconButton } from '@valentinvatto/grove/iconButton';
+import { Page, PageContent } from '@valentinvatto/grove/page';
 import { toast, ToastRegion } from '@valentinvatto/grove/toast';
+import { SidebarItem, SidebarSection } from '@valentinvatto/grove/sidebar';
+import { NavBar, NavBarItem, NavBarItems } from '@valentinvatto/grove/navBar';
 
 const city = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
 	<rect width="1600" height="700" fill="darkgreen"/><circle cx="1150" cy="320" r="190" fill="gold"/>
@@ -22,9 +28,9 @@ const city = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" pre
 </svg>`;
 const skyline = { src: `data:image/svg+xml,${encodeURIComponent(city)}` };
 const links = [
-	{ id: 'home', label: 'Home', href: '#home' },
-	{ id: 'servers', label: 'Servers', href: '#servers' },
-	{ id: 'questions', label: 'Questions', href: '#questions' },
+	{ label: 'Home', href: '#home', isCurrent: true },
+	{ label: 'Servers', href: '#servers' },
+	{ label: 'Questions', href: '#questions' },
 ];
 const servers = [
 	{ name: 'Oakwood Survival', about: 'Build, trade and make it through the winter.', players: 98 },
@@ -37,86 +43,127 @@ const questions = [
 ];
 
 export default function HomePage() {
+	const [isMenuOpen, setMenuOpen] = useState(false);
+
 	return (
 		<ThemeProvider>
-			<Page
-				header={
-					<NavBar
-						brand={<Text variant="title">Open Lobby</Text>}
-						items={links}
-						currentId="home"
-						actions={<Button size="sm">Sign in</Button>}
-					/>
-				}
-				footer={
-					<Footer
-						brand={<Text variant="title">Open Lobby</Text>}
-						links={links}
-						legal="Made by players, for players."
-					/>
-				}
-			>
-				<Section spacing="md">
+			<Page>
+				<NavBar>
 					<Container>
-						<Banner
-							image={skyline}
-							title="Find your next server"
-							description="Small multiplayer servers with room for you, checked every minute."
-							actions={
-								<Button size="lg" startIcon={Play} href="#servers">
-									Start playing
-								</Button>
-							}
-						/>
+						<Inline justify="between" wrap={false}>
+							<Text variant="title">Open Lobby</Text>
+							<Show from="md">
+								<NavBarItems aria-label="Main">
+									{links.map((link) => (
+										<NavBarItem key={link.href} {...link} />
+									))}
+								</NavBarItems>
+								<Button size="sm">Sign in</Button>
+							</Show>
+							<Show below="md">
+								<IconButton
+									icon={Menu}
+									aria-label="Menu"
+									variant="outlined"
+									onPress={() => setMenuOpen(true)}
+								/>
+							</Show>
+						</Inline>
 					</Container>
-				</Section>
-				<Section id="servers" aria-labelledby="servers-title">
+				</NavBar>
+				<Sheet
+					isOpen={isMenuOpen}
+					onOpenChange={setMenuOpen}
+					title="Menu"
+					placement="end"
+					footer={<Button fullWidth>Sign in</Button>}
+				>
+					<Stack as="nav" aria-label="Main">
+						<SidebarSection>
+							{links.map((link) => (
+								<SidebarItem key={link.href} {...link} onPress={() => setMenuOpen(false)} />
+							))}
+						</SidebarSection>
+					</Stack>
+				</Sheet>
+				<PageContent>
+					<Section spacing="md">
+						<Container>
+							<Banner
+								image={skyline}
+								title="Find your next server"
+								description="Small multiplayer servers with room for you, checked every minute."
+								actions={
+									<Button size="lg" startIcon={Play} href="#servers">
+										Start playing
+									</Button>
+								}
+							/>
+						</Container>
+					</Section>
+					<Section id="servers" aria-labelledby="servers-title">
+						<Container>
+							<Stack gap="lg">
+								<Text variant="h2" id="servers-title">
+									Busy right now
+								</Text>
+								<Grid minItemWidth="lg" gap="lg" as="ul">
+									{servers.map((server) => (
+										<GridItem key={server.name} as="li">
+											<Card
+												title={server.name}
+												description={server.about}
+												meta={
+													<Badge tone="success" dot>
+														{server.players} players
+													</Badge>
+												}
+												href={`#${server.name}`}
+												actions={
+													<IconButton
+														icon={Heart}
+														aria-label={`Favourite ${server.name}`}
+														onPress={() =>
+															toast.show({
+																title: `${server.name} is a favourite`,
+																tone: 'success',
+															})
+														}
+													/>
+												}
+											/>
+										</GridItem>
+									))}
+								</Grid>
+							</Stack>
+						</Container>
+					</Section>
+					<Section id="questions" aria-labelledby="questions-title">
+						<Container size="text">
+							<Stack gap="lg">
+								<Text variant="h2" id="questions-title">
+									Good questions
+								</Text>
+								<Accordion items={questions} />
+							</Stack>
+						</Container>
+					</Section>
+				</PageContent>
+				<Footer>
 					<Container>
-						<Stack gap="lg">
-							<Text variant="h2" id="servers-title">
-								Busy right now
-							</Text>
-							<Grid minItemWidth="lg" gap="lg" as="ul">
-								{servers.map((server) => (
-									<li key={server.name}>
-										<Card
-											title={server.name}
-											description={server.about}
-											meta={
-												<Badge tone="success" dot>
-													{server.players} players
-												</Badge>
-											}
-											href={`#${server.name}`}
-											actions={
-												<IconButton
-													icon={Heart}
-													aria-label={`Favourite ${server.name}`}
-													onPress={() =>
-														toast.show({
-															title: `${server.name} is a favourite`,
-															tone: 'success',
-														})
-													}
-												/>
-											}
-										/>
-									</li>
-								))}
-							</Grid>
-						</Stack>
+						<Inline justify="between">
+							<Text variant="body-sm">Made by players, for players.</Text>
+							<Inline as="nav" aria-label="Footer" gap="lg">
+								<Link href="#about" tone="ink" isStandalone>
+									About
+								</Link>
+								<Link href="#privacy" tone="ink" isStandalone>
+									Privacy
+								</Link>
+							</Inline>
+						</Inline>
 					</Container>
-				</Section>
-				<Section id="questions" aria-labelledby="questions-title">
-					<Container size="text">
-						<Stack gap="lg">
-							<Text variant="h2" id="questions-title">
-								Good questions
-							</Text>
-							<Accordion items={questions} />
-						</Stack>
-					</Container>
-				</Section>
+				</Footer>
 			</Page>
 			<ToastRegion />
 		</ThemeProvider>

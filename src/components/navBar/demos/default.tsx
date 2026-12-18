@@ -1,21 +1,22 @@
 import { Text } from '@valentinvatto/grove/text';
 import { Button } from '@valentinvatto/grove/button';
-import { NavBar } from '@valentinvatto/grove/navBar';
-
-const items = [
-	{ id: 'home', label: 'Home', href: '#home' },
-	{ id: 'servers', label: 'Servers', href: '#servers' },
-	{ id: 'games', label: 'Games', href: '#games' },
-	{ id: 'about', label: 'About', href: '#about' },
-];
+import { Inline } from '@valentinvatto/grove/inline';
+import { Container } from '@valentinvatto/grove/container';
+import { NavBar, NavBarItem, NavBarItems } from '@valentinvatto/grove/navBar';
 
 export default function Default() {
 	return (
-		<NavBar
-			brand={<Text variant="title">Open Lobby</Text>}
-			items={items}
-			currentId="servers"
-			actions={<Button size="sm">Sign in</Button>}
-		/>
+		<NavBar>
+			<Container>
+				<Inline justify="between">
+					<Text variant="title">Open Lobby</Text>
+					<NavBarItems aria-label="Main">
+						<NavBarItem label="Home" href="#home" />
+						<NavBarItem label="Servers" href="#servers" isCurrent />
+					</NavBarItems>
+					<Button size="sm">Sign in</Button>
+				</Inline>
+			</Container>
+		</NavBar>
 	);
 }

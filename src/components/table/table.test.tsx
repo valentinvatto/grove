@@ -31,6 +31,24 @@ describe('Table', () => {
 		expect(handleRow).toHaveBeenCalledWith('oakwood');
 	});
 
+	it('selects all its rows, and keeps the ones from another page', async () => {
+		const handleSelection = vi.fn();
+		render(
+			<Table
+				aria-label="Servers"
+				columns={COLUMNS}
+				rows={ROWS}
+				renderCell={(row, column) => (column === 'name' ? row.name : row.players)}
+				selectionMode="multiple"
+				defaultSelectedKeys={['on-page-two']}
+				onSelectionChange={handleSelection}
+			/>
+		);
+
+		await userEvent.click(screen.getByRole('checkbox', { name: 'Select All' }));
+		expect(handleSelection).toHaveBeenLastCalledWith(['on-page-two', 'oakwood']);
+	});
+
 	it('is busy while it loads', () => {
 		render(<Table aria-label="Servers" columns={COLUMNS} rows={[]} renderCell={() => null} isLoading />);
 

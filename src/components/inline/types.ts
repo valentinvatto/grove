@@ -10,5 +10,9 @@ export type InlineProps = {
 	/** Moves what does not fit to the next line. */
 	wrap?: boolean;
 	as?: 'div' | 'ul' | 'ol' | 'nav' | 'span';
+	/** Takes the space that is left in a `Stack`, an `Inline` or a `Page`. */
+	grow?: boolean;
+	/** Names it for screen readers, as a `nav` should be. */
+	'aria-label'?: string;
 	children: ReactNode;
 };

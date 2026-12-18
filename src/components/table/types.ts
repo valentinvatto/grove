@@ -25,6 +25,17 @@ export type TableProps<Row> = {
 	onSortChange?: (descriptor: TableSort) => void;
 	/** Makes each row pressable. */
 	onRowAction?: (id: string) => void;
+	/** Adds a checkbox to every row, and one for all of them when it is `multiple`. */
+	selectionMode?: 'none' | 'single' | 'multiple';
+	/** The `id` of every selected row. */
+	selectedKeys?: string[];
+	defaultSelectedKeys?: string[];
+	/** While something is selected, pressing a row selects it too instead of calling `onRowAction`. */
+	onSelectionChange?: (ids: string[]) => void;
+	/** Draws its own card. Turn it off inside a `Surface`. */
+	bordered?: boolean;
+	/** In rem. In less room than this it scrolls sideways. */
+	minWidth?: number;
 	/** Shown when there are no rows, such as an `EmptyState`. */
 	emptyState?: ReactNode;
 	/** Shows five placeholder rows. */

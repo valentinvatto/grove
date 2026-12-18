@@ -3,16 +3,12 @@ import { NavBar } from '.';
 
 export default defineLoupe({
 	title: 'Nav bar',
-	description: "The site's header. Its links move into a menu whenever they do not fit.",
+	description:
+		'The bar at the top, and nothing else: what is inside is up to you. NavBarItems holds the links. Each NavBarItem takes a label, and optionally icon, endIcon, href or onPress, and isCurrent. Without an href it can open a Menu.',
 	category: 'Navigation',
 	component: NavBar,
 	props: {
-		brand: { description: 'The logo and site name, usually inside a link home.' },
-		items: { description: 'The links. Each has an id, a label and an href, and can have an icon.' },
-		currentId: { description: 'The id of the page you are on.' },
-		actions: { description: 'Buttons at the end. On phones they move into the menu.' },
-		'aria-label': { description: "The navigation's name for screen readers.", default: "'Main'" },
-		menuLabel: { description: 'The name of the phone menu and its button.', default: "'Menu'" },
+		children: { description: 'Anything. The bar adds no space at the sides: a Container does.' },
 	},
-	order: ['default'],
+	order: ['default', 'phoneMenu', 'userMenu', 'breadcrumbsAndSearch'],
 });

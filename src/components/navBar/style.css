@@ -1,86 +1,32 @@
-/* The header is 80px tall at most. This keeps it from covering what a link or Tab jumps to */
+/* One row is 80px tall at most. This keeps it from covering what a link or Tab jumps to */
 html:has(.gr-nav-bar) {
 	scroll-padding-top: 6rem;
 }
 
+/* A grid, so whatever is inside gets the whole width and sits in the middle of the height */
 .gr-nav-bar {
 	position: sticky;
-	top: 0;
+	top: var(--gr-title-bar-height, 0rem);
 	z-index: 30;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	align-items: center;
+	min-height: 4.5rem;
+	padding-block: --spacing(2);
 	border-bottom: 1px solid var(--color-edge);
 	background: var(--color-canvas);
-}
-
-.gr-nav-bar__row {
-	position: relative;
-	display: flex;
-	align-items: center;
-	height: 4.5rem;
 
 	@variant md {
-		gap: --spacing(12);
-		height: 5rem;
+		min-height: 5rem;
 	}
 }
 
-.gr-nav-bar__brand {
-	display: flex;
-	flex-shrink: 0;
-	align-items: center;
-	min-height: var(--spacing-control-md);
-}
-
-.gr-nav-bar__nav {
-	display: flex;
-	flex: 1;
-	min-width: 0;
-}
-
-.gr-nav-bar__links {
-	display: none;
-	gap: --spacing(2);
-
-	@variant md {
-		display: flex;
-	}
-}
-
-.gr-nav-bar__actions {
-	display: none;
-	flex-shrink: 0;
-	gap: --spacing(3);
-
-	@variant md {
-		display: flex;
-	}
-}
-
-.gr-nav-bar__menu {
-	margin-inline-start: auto;
-
-	@variant md {
-		display: none;
-	}
-}
-
-/* Too many links for the width: hidden, but still laid out so they can be measured */
-.gr-nav-bar[data-collapsed] .gr-nav-bar__links {
-	position: absolute;
-	inset: 0;
-	overflow: hidden;
-	visibility: hidden;
-}
-
-.gr-nav-bar[data-collapsed] .gr-nav-bar__menu {
-	display: block;
-}
-
-.gr-nav-bar__link {
+.gr-nav-bar__item {
 	position: relative;
 	display: inline-flex;
 	align-items: center;
 	gap: --spacing(2);
-	height: var(--spacing-control-md);
+	min-height: var(--spacing-control-md);
 	padding-inline: --spacing(4);
 	border-radius: var(--radius-control);
 	color: var(--color-ink-soft);
@@ -88,53 +34,29 @@ html:has(.gr-nav-bar) {
 	font-weight: 700;
 	line-height: var(--text-label--line-height);
 	white-space: nowrap;
+	cursor: pointer;
 	transition: color var(--duration-fast) var(--ease-gr);
 }
 
-/* 4px above the header's edge: the link is 48px tall in a row of 80px */
-.gr-nav-bar__link::after {
+.gr-nav-bar__item::after {
 	content: '';
 	position: absolute;
-	inset: auto --spacing(4) --spacing(-3);
+	inset: auto --spacing(4) 0;
 	height: 3px;
 	border-radius: var(--radius-pill);
 	background: transparent;
 	transition: background-color var(--duration-fast) var(--ease-gr);
 }
 
-.gr-nav-bar__link:is([data-hovered], .gr-nav-bar__link--current) {
+.gr-nav-bar__item:is([data-hovered], .gr-nav-bar__item--current) {
 	color: var(--color-ink);
 }
 
-.gr-nav-bar__link[data-hovered]::after {
+.gr-nav-bar__item[data-hovered]::after {
 	background: var(--color-edge-strong);
 }
 
-.gr-nav-bar__link--current::after,
-.gr-nav-bar__link--current[data-hovered]::after {
+.gr-nav-bar__item--current::after,
+.gr-nav-bar__item--current[data-hovered]::after {
 	background: var(--color-primary-text);
-}
-
-.gr-nav-bar__row-link {
-	display: flex;
-	align-items: center;
-	gap: --spacing(4);
-	min-height: 3.5rem;
-	padding-inline: --spacing(4);
-	border-radius: var(--radius-control);
-	color: var(--color-ink);
-	font-size: var(--text-label);
-	font-weight: 700;
-	line-height: var(--text-label--line-height);
-	transition: background-color var(--duration-fast) var(--ease-gr);
-}
-
-.gr-nav-bar__row-link[data-hovered] {
-	background: var(--color-edge);
-}
-
-.gr-nav-bar__row-link--current,
-.gr-nav-bar__row-link--current[data-hovered] {
-	background: var(--color-primary-soft);
-	box-shadow: inset --spacing(1) 0 0 var(--color-primary-text);
 }

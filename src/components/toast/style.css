@@ -20,6 +20,11 @@
 	}
 }
 
+/* Clear of the action bar, which has the same place */
+body:has(.gr-action-bar) .gr-toasts {
+	bottom: calc(6rem + env(safe-area-inset-bottom));
+}
+
 .gr-toasts > * {
 	pointer-events: auto;
 }

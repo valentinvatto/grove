@@ -1,6 +1,7 @@
 import { useId } from 'react';
 import { Dialog, Modal, ModalOverlay } from 'react-aria-components';
 import type { SheetProps } from './types';
+import { classNames } from '../../lib/classNames';
 import { OverlayHeader } from '../../lib/overlayHeader';
 
 export type { SheetProps } from './types';
@@ -12,6 +13,7 @@ export function Sheet({
 	hideTitle = false,
 	footer,
 	placement = 'bottom',
+	size,
 	isDismissable = true,
 	children,
 }: SheetProps) {
@@ -26,7 +28,7 @@ export function Sheet({
 			isKeyboardDismissDisabled={!isDismissable}
 			className="gr-scrim"
 		>
-			<Modal className={`gr-sheet gr-sheet--${placement}`}>
+			<Modal className={classNames('gr-sheet', `gr-sheet--${placement}`, size && `gr-sheet--${size}`)}>
 				<Dialog aria-labelledby={titleId} className="gr-overlay gr-sheet__panel">
 					{placement === 'bottom' && <span className="gr-sheet__handle" aria-hidden="true" />}
 					<OverlayHeader
