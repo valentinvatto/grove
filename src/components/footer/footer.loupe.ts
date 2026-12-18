@@ -3,15 +3,11 @@ import { Footer } from '.';
 
 export default defineLoupe({
 	title: 'Footer',
-	description: 'The bottom of every page.',
+	description: 'The bar at the bottom of a page. What is inside is up to you.',
 	category: 'Navigation',
 	component: Footer,
 	props: {
-		brand: { description: 'The logo or the site name.' },
-		links: { description: 'The links in the middle.', default: '[]' },
-		legal: { description: 'The fine print: copyright, a "fan-made" notice.' },
-		'aria-label': { description: "The navigation's name for screen readers." },
-		children: { description: 'Extra content at the end, such as social links.' },
+		children: { description: 'Anything. The footer adds no space at the sides: a Container does.' },
 	},
 	order: ['default'],
 });

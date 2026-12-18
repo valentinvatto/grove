@@ -1,9 +1,7 @@
-import { Check, Minus } from 'lucide-react';
 import { CheckboxButton, CheckboxField } from 'react-aria-components';
-import { Icon } from '../icon';
 import type { CheckboxProps } from './types';
 import { FieldMessage } from '../../lib/fieldParts';
-import { ChoiceDescription } from '../../lib/choiceParts';
+import { CheckboxMark, ChoiceDescription } from '../../lib/choiceParts';
 
 export type { CheckboxProps } from './types';
 
@@ -13,11 +11,7 @@ export function Checkbox({ children, 'aria-label': ariaLabel, description, error
 			<CheckboxButton className="gr-choice">
 				{({ isIndeterminate }) => (
 					<>
-						<span className="gr-choice__mark gr-checkbox__box">
-							<span className="gr-checkbox__check">
-								<Icon icon={isIndeterminate ? Minus : Check} size={16} />
-							</span>
-						</span>
+						<CheckboxMark isIndeterminate={isIndeterminate} />
 						{children}
 					</>
 				)}

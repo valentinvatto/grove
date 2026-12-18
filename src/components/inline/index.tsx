@@ -26,12 +26,21 @@ export function Inline({
 	justify = 'start',
 	wrap = true,
 	as: Element = 'div',
+	grow = false,
+	'aria-label': ariaLabel,
 	children,
 }: InlineProps) {
-	const className = classNames('flex', wrap && 'flex-wrap', gapClasses(gap), ALIGN[align], JUSTIFY[justify]);
+	const className = classNames(
+		'flex',
+		wrap && 'flex-wrap',
+		gapClasses(gap),
+		ALIGN[align],
+		JUSTIFY[justify],
+		grow && 'min-w-0 flex-1'
+	);
 
 	return (
-		<Element role={listRole(Element)} className={className}>
+		<Element role={listRole(Element)} aria-label={ariaLabel} className={className}>
 			{children}
 		</Element>
 	);

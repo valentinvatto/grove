@@ -1,11 +1,12 @@
 import { responsiveClasses } from './responsive';
 import type { Breakpoint, Responsive } from './responsive';
 
-export type Space = '2xs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | '2xl' | '3xl' | '4xl' | '5xl';
+export type Space = 'none' | '2xs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | '2xl' | '3xl' | '4xl' | '5xl';
 
 // Constants
 const GAPS: Record<Breakpoint, Record<Space, string>> = {
 	base: {
+		none: 'gap-0',
 		'2xs': 'gap-1',
 		xs: 'gap-2',
 		sm: 'gap-3',
@@ -18,6 +19,7 @@ const GAPS: Record<Breakpoint, Record<Space, string>> = {
 		'5xl': 'gap-32',
 	},
 	sm: {
+		none: 'sm:gap-0',
 		'2xs': 'sm:gap-1',
 		xs: 'sm:gap-2',
 		sm: 'sm:gap-3',
@@ -30,6 +32,7 @@ const GAPS: Record<Breakpoint, Record<Space, string>> = {
 		'5xl': 'sm:gap-32',
 	},
 	md: {
+		none: 'md:gap-0',
 		'2xs': 'md:gap-1',
 		xs: 'md:gap-2',
 		sm: 'md:gap-3',
@@ -42,6 +45,7 @@ const GAPS: Record<Breakpoint, Record<Space, string>> = {
 		'5xl': 'md:gap-32',
 	},
 	lg: {
+		none: 'lg:gap-0',
 		'2xs': 'lg:gap-1',
 		xs: 'lg:gap-2',
 		sm: 'lg:gap-3',
@@ -54,6 +58,7 @@ const GAPS: Record<Breakpoint, Record<Space, string>> = {
 		'5xl': 'lg:gap-32',
 	},
 	xl: {
+		none: 'xl:gap-0',
 		'2xs': 'xl:gap-1',
 		xs: 'xl:gap-2',
 		sm: 'xl:gap-3',

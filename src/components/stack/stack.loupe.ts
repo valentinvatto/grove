@@ -18,6 +18,8 @@ export default defineLoupe({
 			default: "'div'",
 			options: ['div', 'ul', 'ol', 'li', 'section', 'form', 'nav'],
 		},
+		grow: { description: 'Takes the space that is left in a Stack, an Inline or a Page.', default: 'false' },
+		'aria-label': { description: 'Names it for screen readers, as a nav should be.' },
 		children: { description: 'What goes inside.' },
 	},
 });

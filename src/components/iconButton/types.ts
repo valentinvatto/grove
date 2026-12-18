@@ -13,6 +13,10 @@ export type IconButtonProps = {
 	/** Shows a spinner in place of the icon and ignores presses. */
 	isLoading?: boolean;
 	isDisabled?: boolean;
+	/** Renders a link that looks like a button. Such a link is never a toggle. */
+	href?: string;
+	/** Where the link opens, such as `_blank`. */
+	target?: string;
 	onPress?: (event: PressEvent) => void;
 	/** Any of the three selection props makes it a toggle. */
 	isSelected?: boolean;

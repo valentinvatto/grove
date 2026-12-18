@@ -1,4 +1,4 @@
-import { Button, ToggleButton } from 'react-aria-components';
+import { Button, Link, ToggleButton } from 'react-aria-components';
 
 // Components
 import { Icon } from '../icon';
@@ -24,6 +24,8 @@ export function IconButton({
 	size = 'md',
 	isLoading = false,
 	isDisabled,
+	href,
+	target,
 	onPress,
 	isSelected,
 	defaultSelected,
@@ -33,6 +35,21 @@ export function IconButton({
 	const iconSize = size === 'sm' ? 20 : 24;
 	const isToggle = isSelected !== undefined || defaultSelected !== undefined || onSelectedChange !== undefined;
 	const className = classNames(buttonClasses(variant), SIZE[size]);
+
+	if (href !== undefined && !isLoading) {
+		return (
+			<Link
+				aria-label={ariaLabel}
+				href={href}
+				target={target}
+				isDisabled={isDisabled}
+				onPress={onPress}
+				className={className}
+			>
+				<Icon icon={icon} size={iconSize} />
+			</Link>
+		);
+	}
 
 	if (isToggle && !isLoading) {
 		return (

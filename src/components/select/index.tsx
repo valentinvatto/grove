@@ -1,8 +1,9 @@
-import { Check, ChevronDown } from 'lucide-react';
-import { Button, ListBox, ListBoxItem, Popover, Select as AriaSelect, SelectValue, Text } from 'react-aria-components';
+import { ChevronDown } from 'lucide-react';
+import { Button, ListBox, Popover, Select as AriaSelect, SelectValue } from 'react-aria-components';
 import { Icon } from '../icon';
+import type { SelectProps } from './types';
 import { classNames } from '../../lib/classNames';
-import type { SelectItem, SelectProps } from './types';
+import { ListOption } from '../../lib/listOption';
 import { FIELD_STACK, FieldHeader, FieldMessage, fieldClasses } from '../../lib/fieldParts';
 
 export type { SelectItem, SelectOwnProps, SelectProps } from './types';
@@ -52,45 +53,17 @@ export function Select({
 						</span>
 					</Button>
 					<FieldMessage errorMessage={errorMessage} />
-					<Popover offset={8} className="gr-floating gr-select__popover">
+					<Popover offset={8} className="gr-floating gr-list-box__popover">
 						<ListBox
 							items={items}
 							renderEmptyState={() => <p className="px-4 py-3 text-label text-ink-muted">No options</p>}
-							className="gr-select__list"
+							className="gr-list-box"
 						>
-							{(item) => <Option item={item} />}
+							{(item) => <ListOption id={item.id} item={item} />}
 						</ListBox>
 					</Popover>
 				</>
 			)}
 		</AriaSelect>
-	);
-}
-
-// Internals
-function Option({ item }: { item: SelectItem }) {
-	return (
-		<ListBoxItem id={item.id} textValue={item.label} isDisabled={item.isDisabled} className="gr-option">
-			{({ isSelected }) => (
-				<>
-					{item.icon && <Icon icon={item.icon} />}
-					<span className="flex min-w-0 flex-1 flex-col">
-						<Text slot="label" className="wrap-anywhere">
-							{item.label}
-						</Text>
-						{item.description && (
-							<Text slot="description" className="text-caption font-medium text-ink-muted">
-								{item.description}
-							</Text>
-						)}
-					</span>
-					{isSelected && (
-						<span className="inline-flex text-primary-text">
-							<Icon icon={Check} />
-						</span>
-					)}
-				</>
-			)}
-		</ListBoxItem>
 	);
 }

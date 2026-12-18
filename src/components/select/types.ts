@@ -1,13 +1,7 @@
-import type { LucideIcon } from 'lucide-react';
+import type { ListOptionItem } from '../../lib/listOption';
 import type { FieldBaseProps, WithName } from '../../lib/fieldTypes';
 
-export type SelectItem = {
-	id: string;
-	label: string;
-	description?: string;
-	icon?: LucideIcon;
-	isDisabled?: boolean;
-};
+export type SelectItem = ListOptionItem;
 
 export type SelectOwnProps = Omit<FieldBaseProps, 'isReadOnly'> & {
 	// Browsers have no read-only list

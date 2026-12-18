@@ -1,0 +1,9 @@
+/* The short bar at the start of the current row, clear of its round corners. The row is positioned */
+.gr-marker::before {
+	content: '';
+	position: absolute;
+	inset: --spacing(3) auto --spacing(3) --spacing(1);
+	width: 3px;
+	border-radius: var(--radius-pill);
+	background: var(--color-primary-text);
+}

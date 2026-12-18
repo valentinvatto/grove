@@ -23,3 +23,7 @@
 .gr-container--text {
 	width: min(100% - 2 * var(--gutter), var(--container-text));
 }
+
+.gr-container--full {
+	width: calc(100% - 2 * var(--gutter));
+}

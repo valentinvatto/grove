@@ -8,9 +8,9 @@ export default defineLoupe({
 	component: Container,
 	props: {
 		size: {
-			description: 'The most it grows to: 1280 px, 1536 px or 68 characters.',
+			description: 'The most it grows to: 1280 px, 1536 px, 68 characters, or with full all there is.',
 			default: "'content'",
-			options: ['content', 'wide', 'text'],
+			options: ['content', 'wide', 'text', 'full'],
 		},
 		as: {
 			description: 'The HTML element it renders.',

@@ -13,6 +13,21 @@ describe('TextField', () => {
 		expect(screen.getByText('8 / 5')).toBeVisible();
 	});
 
+	it('shows a password only while its eye is on', async () => {
+		render(<TextField label="Password" type="password" />);
+		const input = screen.getByLabelText('Password');
+
+		await userEvent.type(input, 'oak tree');
+		expect(input).toHaveAttribute('type', 'password');
+
+		await userEvent.click(screen.getByRole('button', { name: 'Show password' }));
+		expect(input).toHaveAttribute('type', 'text');
+		expect(input).toHaveValue('oak tree');
+
+		await userEvent.click(screen.getByRole('button', { name: 'Hide password' }));
+		expect(input).toHaveAttribute('type', 'password');
+	});
+
 	it('ties its hint and its error to the input', () => {
 		render(<TextField label="Email" description="We never share it." isInvalid errorMessage="Enter an email." />);
 

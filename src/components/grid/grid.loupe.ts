@@ -3,7 +3,8 @@ import { Grid } from '.';
 
 export default defineLoupe({
 	title: 'Grid',
-	description: 'Columns that follow the width of the screen.',
+	description:
+		'Columns that follow the width of the screen. A GridItem takes several of them with span, one number or one per breakpoint.',
 	category: 'Layout',
 	component: Grid,
 	props: {

@@ -5,6 +5,53 @@ site can notice adds its line under **Unreleased**; a release turns them into th
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-18
+
+Grove now gives you the blocks of a page and you arrange them, so an admin panel is as easy as a home page.
+**`NavBar`, `Page` and `Footer` changed in a way that breaks your site**; the rest is new or looks better.
+
+**What you have to change**
+
+- **`NavBar` is only the bar.** `brand`, `items`, `currentId`, `actions`, `aria-label` and `menuLabel` are
+  gone. Put a `Container` with an `Inline` inside, and your links in the new `NavBarItems` and `NavBarItem`.
+  The type `NavBarItem` is now that component; its props are `NavBarItemProps`.
+- **The phone menu is yours to place.** The bar no longer makes one, nor when the links do not fit. Copy the
+  "Phone menu" demo of `NavBar`.
+- **`Page` takes children.** Instead of `header` and `footer`, put the `NavBar`, the new `PageContent` and
+  the `Footer` inside, in that order. Without a `PageContent` the skip link leads nowhere.
+- **`Footer` is only the bar,** and less tall. `brand`, `links`, `legal`, `aria-label` and the type
+  `FooterLink` are gone. Put a `Container` inside with what you want.
+
+**New components**
+
+- **`Sidebar`**, from blocks: `SidebarHeader`, `SidebarSection`, `SidebarItem`, `SidebarSubItem` and
+  `SidebarFooter`. On narrow screens it is a drawer, opened by a `SidebarButton` you place.
+- **`ActionBar`** floats over the page while something is selected.
+- **`ComboBox`** picks one of many by typing, also with a search on your server.
+- **`Stat`** and **`DescriptionList`** for numbers and facts.
+- **`Show`** shows something only on some screen widths, right from the first paint.
+- **`TitleBar`** for the window of a desktop app.
+
+**New in what you have**
+
+- **`Table`** can select rows with `selectionMode`, sit in a `Surface` with `bordered={false}`, and be
+  narrower with `minWidth`.
+- **`TextField`** takes passwords, with an eye to show them, a `prefix` and a `suffix` in their own box, and
+  `startContent`.
+- **`Sheet`** also opens from the left with `placement="start"`, and `size` limits its width.
+- **`IconButton`** can be a link with `href`.
+- **`Grid`** has a `GridItem` that takes several columns.
+- **`Stack`** and **`Inline`** can `grow`, have no gap with `gap="none"`, and take an `aria-label`.
+- **`Container`** has the size `full`.
+
+**Looks better**
+
+- The current page in a menu has a short straight bar, and a selected `List` row only its outline. Both had
+  a bent green edge.
+- A `Sheet` at the side has square corners, and an `Accordion` lights up as a whole.
+
+The gallery has an admin dashboard among its examples, ready to copy.
+
 ## 0.2.2 - 2026-12-18
 
 Nothing to change in your site. The gallery is built with Loupe 2.1.0, and Grove no longer patches any

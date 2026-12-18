@@ -1,18 +1,25 @@
 import type { ReactNode } from 'react';
 import type { LucideIcon } from 'lucide-react';
 
-export type NavBarItem = { id: string; label: string; href: string; icon?: LucideIcon };
-
 export type NavBarProps = {
-	/** The logo and site name, usually inside a link home. */
-	brand: ReactNode;
-	items: NavBarItem[];
-	/** The `id` of the page you are on. */
-	currentId?: string;
-	/** Buttons at the end. On phones they move into the menu. */
-	actions?: ReactNode;
-	/** The navigation's name for screen readers. */
-	'aria-label'?: string;
-	/** The name of the phone menu and its button. */
-	menuLabel?: string;
+	/** Anything. The bar adds no space at the sides: a `Container` does. */
+	children: ReactNode;
+};
+
+export type NavBarItemsProps = {
+	/** The navigation's name for screen readers, such as `Main`. */
+	'aria-label': string;
+	/** `NavBarItem`s, or a `Menu` opened by one. Each becomes an item of the list. */
+	children: ReactNode;
+};
+
+export type NavBarItemProps = {
+	label: string;
+	icon?: LucideIcon;
+	endIcon?: LucideIcon;
+	/** Makes it a link. Without it, it is a button, which can also open a `Menu`. */
+	href?: string;
+	/** Marks the page you are on. */
+	isCurrent?: boolean;
+	onPress?: () => void;
 };

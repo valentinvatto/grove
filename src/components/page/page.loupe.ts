@@ -3,13 +3,12 @@ import { Page } from '.';
 
 export default defineLoupe({
 	title: 'Page',
-	description: 'The outer frame of a page: a skip link, the header, the content and the footer.',
+	description:
+		'The outer frame of a page. It fills the screen, adds the skip link and connects a SidebarButton to the Sidebar. Put the main content in a PageContent: the skip link goes there, and the footer stays at the bottom. Neither adds any space.',
 	category: 'Layout',
 	component: Page,
 	props: {
-		header: { description: 'Usually a NavBar.' },
-		footer: { description: 'Usually a Footer.' },
-		children: { description: "The page's content, as Sections." },
+		children: { description: 'Everything on the page, from top to bottom: a NavBar, a PageContent, a Footer.' },
 	},
-	order: ['wholePage'],
+	order: ['simple', 'sidebar', 'sidebarBelowBar'],
 });

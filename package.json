@@ -1,6 +1,6 @@
 {
 	"name": "@valentinvatto/grove",
-	"version": "0.2.2",
+	"version": "0.3.0",
 	"license": "UNLICENSED",
 	"type": "module",
 	"description": "Grove: a dark, spacious React UI framework for multiplayer game websites and tools",

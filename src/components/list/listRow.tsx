@@ -18,7 +18,7 @@ export function ListRow({
 			aria-current={isSelected || undefined}
 			className={classNames(
 				'gr-pressable gr-row',
-				isSelected && 'gr-pressable--selected gr-row--selected',
+				isSelected && 'gr-pressable--selected',
 				isDisabled && 'gr-row--disabled'
 			)}
 		>

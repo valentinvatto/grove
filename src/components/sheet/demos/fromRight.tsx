@@ -4,7 +4,7 @@ import { Stack } from '@valentinvatto/grove/stack';
 import { Button } from '@valentinvatto/grove/button';
 import { Checkbox } from '@valentinvatto/grove/checkbox';
 
-export default function End() {
+export default function FromRight() {
 	const [isOpen, setOpen] = useState(false);
 
 	return (
