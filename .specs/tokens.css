@@ -1,0 +1,176 @@
+/*
+  Grove · tokens. Source of src/theme/tokens.css.
+  No colour VALUES here: every colour comes from the palette (palettes/grove.ts) through
+  ThemeProvider, which sets --gr-* colour variables on its root element. This file maps those
+  variables to Tailwind 4 utilities and defines everything that is not a colour.
+  Apps never write Tailwind classes; the components use these utilities internally.
+  1rem = 16px. Never use a Tailwind default palette colour or an arbitrary value like w-[13px].
+*/
+
+/* ---------- Fonts (self-hosted, see foundations/typography.md) ---------- */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  src: url('../fonts/BigShouldersDisplay-Variable.woff2') format('woff2');
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Figtree';
+  src: url('../fonts/Figtree-Variable.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Colour utilities: bg-canvas, text-ink, border-edge ... ---------- */
+@theme inline {
+  --color-*: initial; /* remove Tailwind's own palette */
+  --color-canvas: var(--gr-canvas);
+  --color-surface: var(--gr-surface);
+  --color-raised: var(--gr-raised);
+  --color-edge: var(--gr-edge);
+  --color-edge-strong: var(--gr-edge-strong);
+  --color-ink: var(--gr-ink);
+  --color-ink-soft: var(--gr-ink-soft);
+  --color-ink-muted: var(--gr-ink-muted);
+  --color-ink-disabled: var(--gr-ink-disabled);
+  --color-primary: var(--gr-primary);
+  --color-primary-hover: var(--gr-primary-hover);
+  --color-primary-pressed: var(--gr-primary-pressed);
+  --color-on-primary: var(--gr-on-primary);
+  --color-primary-text: var(--gr-primary-text);
+  --color-primary-text-hover: var(--gr-primary-text-hover);
+  --color-primary-text-pressed: var(--gr-primary-text-pressed);
+  --color-danger: var(--gr-danger);
+  --color-warning: var(--gr-warning);
+  --color-success: var(--gr-success);
+  --color-info: var(--gr-info);
+  --color-on-status: var(--gr-on-status);
+  --color-focus-ring: var(--gr-focus-ring);
+  --color-scrim: var(--gr-scrim);
+  --color-danger-soft: var(--gr-danger-soft);
+  --color-warning-soft: var(--gr-warning-soft);
+  --color-success-soft: var(--gr-success-soft);
+  --color-info-soft: var(--gr-info-soft);
+  --color-primary-soft: var(--gr-primary-soft);
+}
+
+/* ---------- Non-colour tokens ---------- */
+@theme {
+  /* Fonts */
+  --font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --font-text: 'Figtree', system-ui, sans-serif;
+
+  /* Type scale (rem). Display sizes are fluid: smallest at 360px wide, largest at 1440px. */
+  --text-display: clamp(2.75rem, 1.667rem + 4.815vw, 6rem);
+  --text-display--line-height: 0.95;
+  --text-h1: clamp(2.25rem, 1.833rem + 1.852vw, 3.5rem);
+  --text-h1--line-height: 1;
+  --text-h2: clamp(1.875rem, 1.667rem + 0.926vw, 2.5rem);
+  --text-h2--line-height: 1.05;
+  --text-h3: clamp(1.5rem, 1.417rem + 0.37vw, 1.75rem);
+  --text-h3--line-height: 1.1;
+  --text-title: 1.375rem; /* 22px; 1.25rem under sm */
+  --text-title--line-height: 1.3;
+  --text-body-lg: 1.25rem; /* 20px */
+  --text-body-lg--line-height: 1.6;
+  --text-body: 1.125rem; /* 18px; 1rem under sm */
+  --text-body--line-height: 1.6;
+  --text-body-sm: 1rem; /* 16px: secondary text in cards, toasts, tables, menus */
+  --text-body-sm--line-height: 1.5;
+  --text-label: 1.0625rem; /* 17px */
+  --text-label--line-height: 1.25;
+  --text-caption: 0.875rem; /* 14px: the smallest text anywhere */
+  --text-caption--line-height: 1.45;
+
+  /* Spacing: Tailwind's 0.25rem step. Components may use only these multipliers:
+     1 2 3 4 6 8 12 16 24 32  (4 8 12 16 24 32 48 64 96 128 px) */
+  --spacing: 0.25rem;
+
+  /* Breakpoints (min-width). Phone is the base (design floor 360px). */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 40rem; /* 640 */
+  --breakpoint-md: 64rem; /* 1024 */
+  --breakpoint-lg: 90rem; /* 1440 */
+  --breakpoint-xl: 120rem; /* 1920 */
+
+  /* Container widths */
+  --container-content: 80rem; /* 1280 */
+  --container-wide: 96rem; /* 1536 */
+  --container-text: 68ch;
+
+  /* Control heights: Tailwind generates h-control-md, size-control-md, min-h-control-md from the spacing namespace */
+  --spacing-control-sm: 2.5rem; /* 40 (2.75rem / 44 under a coarse pointer, see base layer) */
+  --spacing-control-md: 3rem; /* 48, the default */
+  --spacing-control-lg: 3.5rem; /* 56 */
+
+  /* Shape */
+  --radius-control: 0.375rem; /* 6: buttons, inputs, tabs */
+  --radius-card: 0.5rem; /* 8: cards, panels, images */
+  --radius-dialog: 0.75rem; /* 12: dialogs, sheets, menus, popovers, toasts */
+  --radius-pill: 9999px; /* badges, chips */
+
+  /* Depth: only floating layers get a shadow */
+  --shadow-float: 0 1rem 3rem var(--gr-shadow);
+
+  /* Motion. Tailwind has no duration namespace here: use the variable form, e.g. duration-(--duration-fast), or var() in a component style.css */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --ease-gr: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* ---------- Derived colours (rule, not palette values) ---------- */
+:root,
+.gr-root {
+  --gr-primary-text-hover: color-mix(in srgb, var(--gr-primary-text) 75%, white);
+  --gr-primary-text-pressed: color-mix(in srgb, var(--gr-primary-text) 88%, black);
+  --gr-primary-soft: color-mix(in srgb, var(--gr-primary) 14%, var(--gr-surface));
+  --gr-danger-soft: color-mix(in srgb, var(--gr-danger) 14%, var(--gr-surface));
+  --gr-warning-soft: color-mix(in srgb, var(--gr-warning) 14%, var(--gr-surface));
+  --gr-success-soft: color-mix(in srgb, var(--gr-success) 14%, var(--gr-surface));
+  --gr-info-soft: color-mix(in srgb, var(--gr-info) 14%, var(--gr-surface));
+}
+
+/* ---------- Base layer ---------- */
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-canvas);
+    color: var(--color-ink-soft);
+    font-family: var(--font-text);
+    font-weight: 500;
+    font-size: 100%; /* never fix the root size: the user's text size must work */
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+  @media (width < 40rem) {
+    body {
+      font-size: 1rem;
+    }
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 2px;
+  }
+  @media (pointer: coarse) {
+    :root {
+      --spacing-control-sm: 2.75rem; /* touch targets never below 44px */
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

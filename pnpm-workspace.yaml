@@ -1,0 +1,6 @@
+# Where Loupe (the gallery) is installed from. Here and not in .npmrc: npm reads .npmrc, and a
+# scope there could redirect a publish.
+registries:
+    '@warstones': https://gitlab.com/api/v4/projects/89629546/packages/npm/
+allowBuilds:
+    '@parcel/watcher': true

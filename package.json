@@ -1,0 +1,87 @@
+{
+	"name": "@hurdock/grove",
+	"version": "0.1.0",
+	"license": "UNLICENSED",
+	"type": "module",
+	"description": "Grove: a dark, spacious React component library for GTA tools websites",
+	"packageManager": "pnpm@12.23.0",
+	"engines": {
+		"node": ">=22.18"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/hurdock/grove.git"
+	},
+	"publishConfig": {
+		"registry": "https://npm.pkg.github.com"
+	},
+	"sideEffects": [
+		"**/*.css"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./theme.css": "./dist/theme/grove.css",
+		"./icons": {
+			"types": "./dist/icons.d.ts",
+			"import": "./dist/icons.js"
+		},
+		"./*": {
+			"types": "./dist/components/*/index.d.ts",
+			"import": "./dist/components/*/index.js"
+		}
+	},
+	"files": [
+		"dist",
+		"docs",
+		"CHANGELOG.md"
+	],
+	"scripts": {
+		"dev": "node scripts/dev/index.mjs",
+		"build": "node scripts/build/index.mjs",
+		"loupe": "pnpm dev",
+		"loupe:build": "node scripts/build/index.mjs theme && loupe build",
+		"lint": "oxlint --type-aware --deny-warnings",
+		"format": "prettier --write .",
+		"format:check": "prettier --check .",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm build && loupe build",
+		"bump": "node scripts/version/index.mjs bump",
+		"version:check": "node scripts/version/index.mjs check",
+		"ship": "node scripts/ship/index.mjs"
+	},
+	"dependencies": {
+		"lucide-react": "1.84.0",
+		"react-aria": "3.53.1",
+		"react-aria-components": "1.22.1"
+	},
+	"peerDependencies": {
+		"react": ">=19",
+		"react-dom": ">=19"
+	},
+	"devDependencies": {
+		"@tailwindcss/postcss": "4.3.5",
+		"@testing-library/jest-dom": "8.0.0",
+		"@testing-library/react": "16.3.3",
+		"@testing-library/user-event": "14.6.13",
+		"@types/node": "22.20.7",
+		"@types/react": "19.3.3",
+		"@types/react-dom": "19.3.0",
+		"@warstones/loupe": "2.0.1",
+		"axe-core": "4.14.1",
+		"jsdom": "31.0.1",
+		"oxlint": "1.97.0",
+		"oxlint-tsgolint": "7.0.2009",
+		"postcss": "8.5.34",
+		"prettier": "3.10.1",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
+		"tailwindcss": "4.3.5",
+		"typescript": "5.9.3",
+		"vite": "8.4.0",
+		"vitest": "5.1.2"
+	}
+}

@@ -1,0 +1,8 @@
+node_modules/
+# Built by the release and shipped inside the package, never committed
+dist/
+dist-loupe/
+.theme/
+*.tsbuildinfo
+*.tgz
+.env*

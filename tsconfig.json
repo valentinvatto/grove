@@ -1,0 +1,26 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"lib": ["ES2023", "DOM", "DOM.Iterable"],
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"jsx": "react-jsx",
+		"strict": true,
+		"noEmit": true,
+		"allowJs": true,
+		"checkJs": true,
+		"isolatedModules": true,
+		"verbatimModuleSyntax": true,
+		"skipLibCheck": true,
+		"types": ["node", "vite/client", "@testing-library/jest-dom/vitest"],
+		// Demos and tests import the package by name; inside this repo that is the source, so nothing
+		// waits for a build in dist/
+		"paths": {
+			"@hurdock/grove": ["./src/index.ts"],
+			"@hurdock/grove/icons": ["./src/icons.ts"],
+			"@hurdock/grove/*": ["./src/components/*/index.tsx"]
+		}
+	},
+	"include": ["src", "examples", "tests", "scripts", ".claude/hooks", "*.mjs", "*.ts"],
+	"exclude": ["**/node_modules", "dist", "dist-loupe"]
+}

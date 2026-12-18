@@ -1,0 +1,15 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"noEmit": false,
+		"declaration": true,
+		"emitDeclarationOnly": true,
+		"allowJs": false,
+		"checkJs": false,
+		"rootDir": "src",
+		"outDir": "dist",
+		"types": []
+	},
+	"include": ["src"],
+	"exclude": ["src/**/*.loupe.ts", "src/**/demos/**", "src/**/*.test.ts", "src/**/*.test.tsx"]
+}
