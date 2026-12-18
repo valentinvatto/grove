@@ -5,6 +5,8 @@ site can notice adds its line under **Unreleased**; a release turns them into th
 
 ## Unreleased
 
+## 0.2.0 - 2026-12-18
+
 - **Your own palette now reaches everything.** Tabs, sliders, selected cards and other parts kept Grove's
   green whatever palette you passed to `ThemeProvider`. If you copied your colours to `:root` to get
   around that, you can remove it.
