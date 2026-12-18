@@ -1,0 +1,1 @@
+import{t as e}from"./switch-DpI8cttn.js";import{n as t}from"./index-Dm16HlUR.js";var n=t();function r(){return(0,n.jsx)(e,{defaultSelected:!0,description:`Plays the next song by itself.`,children:`Autoplay`})}export{r as default};

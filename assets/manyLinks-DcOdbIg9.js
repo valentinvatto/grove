@@ -1,0 +1,1 @@
+import{t as e}from"./text-BPELzbFk.js";import{t}from"./navBar-DDjsCBc_.js";import{n}from"./index-Dm16HlUR.js";var r=n(),i=Array.from({length:20},(e,t)=>({id:`page-${t+1}`,label:`Page ${t+1}`,href:`#page-${t+1}`}));function a(){return(0,r.jsx)(t,{brand:(0,r.jsx)(e,{variant:`title`,children:`Grove Tools`}),items:i,currentId:`page-1`})}export{a as default};

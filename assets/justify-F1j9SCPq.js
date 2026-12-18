@@ -1,0 +1,1 @@
+import{t as e}from"./text-BPELzbFk.js";import{t}from"./button-CBZMhLb7.js";import{t as n}from"./inline-OWmQFipI.js";import{n as r}from"./index-Dm16HlUR.js";var i=r();function a(){return(0,i.jsxs)(n,{justify:`between`,children:[(0,i.jsx)(e,{variant:`h3`,children:`Favourites`}),(0,i.jsx)(t,{variant:`outlined`,size:`sm`,children:`Clear`})]})}export{a as default};

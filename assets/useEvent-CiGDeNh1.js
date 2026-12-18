@@ -1,0 +1,1 @@
+import{y as e}from"./utils-CJZiNXe7.js";import{r as t}from"./useHover-CLV17eXW.js";import{i as n,s as r}from"./index-Dm16HlUR.js";var i=r(n(),1);function a(n,r,a,o){let s=t(a),c=a==null;(0,i.useEffect)(()=>{if(!(c||n.current==null))return e(n.current,r,s,o)},[n,r,o,c])}export{a as t};

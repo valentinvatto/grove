@@ -1,0 +1,1 @@
+import{t as e}from"./text-BPELzbFk.js";import{t}from"./VisuallyHidden-B_NfO9gX.js";import{n}from"./index-Dm16HlUR.js";var r=n();function i({children:e}){return(0,r.jsx)(t,{elementType:`span`,children:e})}function a(){return(0,r.jsxs)(e,{children:[`4.8 `,(0,r.jsx)(i,{children:`out of 5 stars`})]})}export{a as default};

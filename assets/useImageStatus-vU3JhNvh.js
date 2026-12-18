@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./index-Dm16HlUR.js";var n=t(e(),1);function r(e,t,r){let[i,a]=(0,n.useState)(null),o=(0,n.useCallback)(t=>{t?.complete&&t.naturalWidth>0&&a({src:e,status:`loaded`})},[e]);return{status:i?.src===e&&i?i.status:`loading`,imageProps:{ref:o,src:e,onLoad:()=>{a({src:e,status:`loaded`}),t?.()},onError:()=>{a({src:e,status:`failed`}),r?.()}}}}export{r as t};

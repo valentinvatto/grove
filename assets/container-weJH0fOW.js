@@ -1,0 +1,1 @@
+import{n as e}from"./index-Dm16HlUR.js";var t=e();function n({size:e=`content`,as:n=`div`,children:r}){return(0,t.jsx)(n,{className:`gr-container gr-container--${e}`,children:r})}export{n as t};

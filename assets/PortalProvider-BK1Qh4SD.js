@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./index-Dm16HlUR.js";var n=t(e(),1),r=(0,n.createContext)({});function i(e){let{getContainer:t}=e,{getContainer:i}=a();return n.createElement(r.Provider,{value:{getContainer:t===null?void 0:t??i}},e.children)}function a(){return(0,n.useContext)(r)??{}}export{a as n,i as t};

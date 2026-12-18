@@ -1,0 +1,1 @@
+import{t as e}from"./numberField-Dhv_XWNN.js";import{n as t}from"./index-Dm16HlUR.js";var n=t();function r(){return(0,n.jsx)(e,{label:`Players`,defaultValue:32,minValue:1,maxValue:128,description:`From 1 to 128.`})}export{r as default};
