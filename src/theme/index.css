@@ -1,0 +1,23 @@
+@import 'tailwindcss' source(none);
+@import './tokens.css';
+@import '../../.theme/palettes.css';
+@import './field.css' layer(components);
+@import './choice.css' layer(components);
+@import './floating.css' layer(components);
+@import './overlay.css' layer(components);
+@import './pressable.css' layer(components);
+@import '../../.theme/components.css';
+
+@source '../components/**/*.tsx';
+@source '../lib/*.{ts,tsx}';
+@source '../provider/*.tsx';
+@source not '../components/**/demos';
+@source not '../**/*.test.tsx';
+
+@layer base {
+	.gr-root {
+		min-height: 100dvh;
+		background: var(--color-canvas);
+		color: var(--color-ink-soft);
+	}
+}

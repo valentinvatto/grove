@@ -1,0 +1,16 @@
+/* The theme as the gallery loads it: room around each demo, which apps do not get */
+@import './index.css';
+
+/* Loupe's light mode has no meaning here: Grove is dark only */
+html {
+	color-scheme: dark !important;
+}
+
+body {
+	padding: 1.5rem;
+}
+
+/* A whole page fills the frame edge to edge, as it would in an app */
+body:has(> :is(#root, #app) > :is(.gr-page, .gr-nav-bar, .gr-footer, .gr-root)) {
+	padding: 0;
+}

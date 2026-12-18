@@ -1,0 +1,106 @@
+/* The box every field types into. States follow in order of weight: a later one wins */
+.gr-field {
+	--field-border: var(--color-edge-strong);
+
+	display: flex;
+	align-items: center;
+	width: 100%;
+	min-height: var(--spacing-control-md);
+	border: 1px solid var(--field-border);
+	border-radius: var(--radius-control);
+	background: var(--color-canvas);
+	color: var(--color-ink);
+	font-size: var(--text-body);
+	line-height: var(--text-body--line-height);
+	outline: none;
+	transition: border-color var(--duration-fast) var(--ease-gr);
+}
+
+.gr-field--lg {
+	min-height: var(--spacing-control-lg);
+}
+
+.gr-field[data-hovered] {
+	--field-border: var(--color-ink-soft);
+}
+
+.gr-field--readonly {
+	--field-border: var(--color-edge);
+
+	background: var(--color-surface);
+}
+
+/* The half pixel makes the border 1.5px without moving the text */
+.gr-field:is([data-focus-within], [data-focused], [data-open]) {
+	--field-border: var(--color-primary-text);
+
+	box-shadow: 0 0 0 0.5px var(--field-border);
+}
+
+.gr-field[data-invalid] {
+	--field-border: var(--color-danger);
+
+	box-shadow: 0 0 0 0.5px var(--field-border);
+}
+
+/* Red hides the focused border, so an invalid field shows the ring as well */
+.gr-field[data-invalid]:is([data-focus-within], [data-focused]) {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: 2px;
+}
+
+.gr-field[data-disabled] {
+	--field-border: var(--color-edge);
+
+	background: var(--color-raised);
+	color: var(--color-ink-disabled);
+	cursor: not-allowed;
+}
+
+/* The bare input inside the box; a text area is the box itself */
+.gr-field__input {
+	flex: 1;
+	align-self: stretch;
+	min-width: 0;
+	padding-inline: --spacing(4);
+	background: transparent;
+	color: inherit;
+	outline: none;
+}
+
+.gr-field__input:disabled {
+	cursor: not-allowed;
+}
+
+.gr-field__icon {
+	display: inline-flex;
+	align-items: center;
+}
+
+.gr-field :is(.gr-field__icon, [data-placeholder]),
+.gr-field__input::placeholder,
+textarea.gr-field::placeholder {
+	color: var(--color-ink-muted);
+	opacity: 1;
+}
+
+.gr-field[data-disabled] :is(.gr-field__icon, [data-placeholder]),
+.gr-field[data-disabled] .gr-field__input::placeholder,
+textarea.gr-field[data-disabled]::placeholder {
+	color: inherit;
+}
+
+/* The field draws its own clear button */
+.gr-field__input::-webkit-search-cancel-button {
+	appearance: none;
+}
+
+.gr-appear {
+	animation: gr-appear var(--duration-fast) var(--ease-gr);
+}
+
+@keyframes gr-appear {
+	from {
+		opacity: 0;
+	}
+}

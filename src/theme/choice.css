@@ -1,0 +1,43 @@
+/* The row of a checkbox, radio or switch: the mark and its label are one 44px target */
+.gr-choice {
+	display: flex;
+	align-items: center;
+	gap: --spacing(3);
+	width: fit-content;
+	min-height: 2.75rem;
+	color: var(--color-ink-soft);
+	font-size: var(--text-body);
+	line-height: var(--text-body--line-height);
+	cursor: pointer;
+}
+
+.gr-choice[data-selected] {
+	color: var(--color-ink);
+}
+
+.gr-choice[data-disabled] {
+	color: var(--color-ink-disabled);
+	cursor: not-allowed;
+}
+
+.gr-choice__mark {
+	display: inline-grid;
+	flex-shrink: 0;
+	place-items: center;
+	width: --spacing(6);
+	height: --spacing(6);
+	border: 1.5px solid var(--color-edge-strong);
+	background: var(--color-canvas);
+	transition:
+		border-color var(--duration-fast) var(--ease-gr),
+		background-color var(--duration-fast) var(--ease-gr);
+}
+
+.gr-choice[data-hovered] .gr-choice__mark {
+	border-color: var(--color-ink-soft);
+}
+
+.gr-choice[data-focus-visible] .gr-choice__mark {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: 2px;
+}

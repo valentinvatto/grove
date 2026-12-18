@@ -1,0 +1,49 @@
+/* The dim layer behind dialogs and sheets. Leaving is 30% faster than arriving, here and below */
+.gr-scrim {
+	position: fixed;
+	inset: 0;
+	z-index: 40;
+	background: var(--color-scrim);
+	transition: opacity var(--duration-slow) var(--ease-gr);
+}
+
+.gr-scrim:is([data-entering], [data-exiting]) {
+	opacity: 0;
+}
+
+.gr-scrim[data-exiting],
+.gr-scrim[data-exiting] > * {
+	transition-duration: calc(var(--duration-slow) * 0.7);
+}
+
+/* Header, body and footer of a dialog or a sheet: only the body scrolls */
+.gr-overlay {
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+	max-height: inherit;
+	outline: none;
+}
+
+.gr-overlay__header {
+	display: flex;
+	flex-shrink: 0;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: --spacing(4);
+}
+
+/* The button is bigger than its icon, so it moves out until the icon sits on the padding */
+.gr-overlay__close {
+	flex-shrink: 0;
+	margin: --spacing(-3);
+}
+
+/* The inner space keeps focus rings at the edge from being cut off */
+.gr-overlay__body {
+	min-height: 0;
+	margin: calc(--spacing(6) - --spacing(1)) --spacing(-1) --spacing(-1);
+	padding: --spacing(1);
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
