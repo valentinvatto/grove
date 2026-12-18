@@ -1,0 +1,1 @@
+import{n as e}from"./index-DEc_R16o.js";var t=e(),n={16:`size-4`,20:`size-5`,24:`size-6`,32:`size-8`};function r({icon:e,size:r=20,label:i}){return(0,t.jsx)(e,{strokeWidth:2,focusable:`false`,className:`shrink-0 ${n[r]}`,role:i?`img`:void 0,"aria-label":i,"aria-hidden":!i||void 0})}export{r as t};

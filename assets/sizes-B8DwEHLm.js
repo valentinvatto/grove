@@ -1,1 +1,0 @@
-import{t as e}from"./inline-OWmQFipI.js";import{t}from"./spinner-GOb2p_Zj.js";import{n}from"./index-Dm16HlUR.js";var r=n();function i(){return(0,r.jsxs)(e,{gap:`lg`,children:[(0,r.jsx)(t,{size:16}),(0,r.jsx)(t,{size:20}),(0,r.jsx)(t,{size:24}),(0,r.jsx)(t,{size:32,label:`Loading stations`}),(0,r.jsx)(t,{size:32,tone:`current`})]})}export{i as default};

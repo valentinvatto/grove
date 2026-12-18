@@ -1,1 +1,0 @@
-import{t as e}from"./pagination-DOuCQGlK.js";import{n as t}from"./index-Dm16HlUR.js";var n=t();function r(){return(0,n.jsx)(e,{page:3,pageCount:9,siblingCount:2,getHref:e=>`#page-${e}`,onPageChange:()=>{}})}export{r as default};

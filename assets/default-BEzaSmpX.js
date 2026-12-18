@@ -1,0 +1,1 @@
+import{t as e}from"./container-Dk1eAdl-.js";import{t}from"./textField-CAbURftm.js";import{n}from"./index-DEc_R16o.js";var r=n();function i(){return(0,r.jsx)(e,{size:`text`,children:(0,r.jsx)(t,{label:`Server name`,description:`Players see this in the list.`,placeholder:`Oakwood Survival`})})}export{i as default};

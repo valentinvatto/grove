@@ -1,1 +1,0 @@
-import{i as e,n as t,s as n}from"./index-Dm16HlUR.js";import{t as r}from"./button-CBZMhLb7.js";var i=n(e(),1),a=t();function o(){let[e,t]=(0,i.useState)(!1);return(0,a.jsx)(r,{isLoading:e,onPress:()=>{t(!0),setTimeout(()=>t(!1),2e3)},children:`Join the server`})}export{o as default};

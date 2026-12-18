@@ -1,1 +1,0 @@
-import{n as e}from"./index-Dm16HlUR.js";var t=e();function n({spacing:e=`lg`,as:n=`section`,children:r,...i}){return(0,t.jsx)(n,{className:`gr-section gr-section--${e}`,...i,children:r})}export{n as t};

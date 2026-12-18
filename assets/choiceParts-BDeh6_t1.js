@@ -1,0 +1,1 @@
+import{t as e}from"./Text-CPdvbzFy.js";import{n as t}from"./index-DEc_R16o.js";var n=t();function r({children:t,isWide:r=!1}){return t?(0,n.jsx)(e,{slot:`description`,className:`text-caption text-ink-muted ${r?`ps-15`:`ps-9`}`,children:t}):null}export{r as t};

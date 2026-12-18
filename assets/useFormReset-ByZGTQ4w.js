@@ -1,1 +1,0 @@
-import{r as e}from"./useHover-CLV17eXW.js";import{i as t,s as n}from"./index-Dm16HlUR.js";var r=n(t(),1);function i(t,n,i){let a=e(e=>{i&&!e.defaultPrevented&&i(n)});(0,r.useEffect)(()=>{let e=t?.current?.form;return e?.addEventListener(`reset`,a),()=>{e?.removeEventListener(`reset`,a)}},[t])}export{i as t};

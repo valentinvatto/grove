@@ -1,0 +1,1 @@
+import{t as e}from"./badge-doOwgVTE.js";import{t}from"./inline-BhjNOGHM.js";import{n}from"./index-DEc_R16o.js";var r=n(),i=[`Racing`,`Survival`,`Building`,`Strategy`,`Puzzle`,`Platformer`,`Role-playing`];function a(){return(0,r.jsx)(t,{gap:`sm`,as:`ul`,children:i.map(t=>(0,r.jsx)(`li`,{children:(0,r.jsx)(e,{children:t})},t))})}export{a as default};

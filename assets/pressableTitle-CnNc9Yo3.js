@@ -1,0 +1,1 @@
+import{n as e}from"./Button-X8s2x5CR.js";import{t}from"./Link-Bws0E2Hh.js";import{n}from"./index-DEc_R16o.js";var r=n();function i({title:n,href:i,onPress:a,isDisabled:o=!1}){return o||!i&&!a?n:i?(0,r.jsx)(t,{href:i,onPress:a,className:`gr-pressable__link`,children:n}):(0,r.jsx)(e,{onPress:a,className:`gr-pressable__link`,children:n})}export{i as t};

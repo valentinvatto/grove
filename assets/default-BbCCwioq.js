@@ -1,1 +1,0 @@
-import{t as e}from"./checkbox-BIBSY3CU.js";import{n as t}from"./index-Dm16HlUR.js";var n=t();function r(){return(0,n.jsx)(e,{defaultSelected:!0,description:`You can turn this off again later.`,children:`Email me about new servers`})}export{r as default};

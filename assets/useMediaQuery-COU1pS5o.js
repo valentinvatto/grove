@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./index-DEc_R16o.js";var n=t(e(),1),r={sm:640,md:1024,lg:1440,xl:1920};function i(e){let t=(0,n.useCallback)(t=>{let n=window.matchMedia(e);return n.addEventListener(`change`,t),()=>n.removeEventListener(`change`,t)},[e]);return(0,n.useSyncExternalStore)(t,()=>window.matchMedia(e).matches,()=>!1)}export{i as n,r as t};

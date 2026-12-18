@@ -1,0 +1,1 @@
+import{t as e}from"./text-Bxrhd31J.js";import{t}from"./stack-2Wzu7sHP.js";import{n}from"./index-DEc_R16o.js";var r=n();function i(){return(0,r.jsxs)(t,{gap:`sm`,children:[(0,r.jsx)(e,{tone:`ink`,children:`ink: titles and labels`}),(0,r.jsx)(e,{tone:`soft`,children:`soft: body text`}),(0,r.jsx)(e,{tone:`muted`,children:`muted: captions and hints`})]})}export{i as default};

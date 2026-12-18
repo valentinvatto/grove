@@ -1,1 +1,0 @@
-import{t as e}from"./container-weJH0fOW.js";import{t}from"./textField-DcdAfF_y.js";import{n}from"./index-Dm16HlUR.js";var r=n();function i(){return(0,r.jsx)(e,{size:`text`,children:(0,r.jsx)(t,{label:`Server name`,description:`Players see this in the list.`,placeholder:`Grove Street RP`})})}export{i as default};

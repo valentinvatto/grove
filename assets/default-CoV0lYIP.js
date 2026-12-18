@@ -1,0 +1,1 @@
+import{t as e}from"./switch-CnnaU7SJ.js";import{n as t}from"./index-DEc_R16o.js";var n=t();function r(){return(0,n.jsx)(e,{defaultSelected:!0,description:`Starts the next match by itself.`,children:`Keep playing`})}export{r as default};

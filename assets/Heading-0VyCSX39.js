@@ -1,1 +1,0 @@
-import{r as e,s as t}from"./filterDOMProps-zgBWn6iW.js";import{i as n,s as r}from"./index-Dm16HlUR.js";var i=r(n(),1),a=(0,i.createContext)({}),o=(0,i.forwardRef)(function(n,r){[n,r]=e(n,r,a);let{children:o,level:s=3,className:c,...l}=n,u=t[`h${s}`];return i.createElement(u,{...l,ref:r,className:c??`react-aria-Heading`},o)});export{a as n,o as t};

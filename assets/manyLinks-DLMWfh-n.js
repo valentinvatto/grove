@@ -1,0 +1,1 @@
+import{t as e}from"./text-Bxrhd31J.js";import{t}from"./navBar-C2nJugdL.js";import{n}from"./index-DEc_R16o.js";var r=n(),i=Array.from({length:20},(e,t)=>({id:`page-${t+1}`,label:`Page ${t+1}`,href:`#page-${t+1}`}));function a(){return(0,r.jsx)(t,{brand:(0,r.jsx)(e,{variant:`title`,children:`Open Lobby`}),items:i,currentId:`page-1`})}export{a as default};
