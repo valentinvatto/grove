@@ -32,7 +32,7 @@ patches/          our changes to installed packages, applied by pnpm
 ```
 
 - Use `pnpm` (never npm/yarn). Pin every dependency to an exact version. React and React DOM are peer
-  dependencies.
+  dependencies. Add a dependency only for a real need, and say why in your report.
 - Style with **Tailwind utility classes first**, and one `style.css` per component where they fall
   short. No CSS-in-JS, no Sass. The detailed rules are in the `guidebook-components` skill.
 - Generated output (`dist/`, `dist-loupe/`, `.theme/`) is never edited and always ignored by git.
@@ -61,6 +61,7 @@ Test enough to trust Grove, not to prove every detail of it. These rules win ove
 - Test what a component does, never how it looks, or that a library does its own job.
 - Every demo is checked for accessibility and every palette for contrast. Fix the component or the
   palette; never exclude one from the check.
+- When something that worked breaks, first add the test that fails because of it, then fix it.
 
 **Required:** before you write, change, fix, debug, review or run any test (anything under `tests/`, a
 `*.test.*` file), load the `guidebook-tests` skill first. Do not work from memory.
@@ -122,7 +123,7 @@ Universal principles. The skills in "Skills" make them concrete.
   and helpers only this file needs. Functions a file offers are headed `// Functions` when it also has
   internals; a component needs no heading.
 - Component: `// State` (state, refs, ids, custom hooks), `// Derived values`, `// Effects`,
-  `// Handlers`, then the `return`. Skip a heading with nothing under it, and all of them in a component
+  `// Handlers`, then the `return` after a blank line. Skip a heading with nothing under it, and all of them in a component
   with only a line or two before its `return`.
 - Functions inside a component are `handleSomething`; the props they are passed to are `onSomething`.
 - Never nest one ternary in another. Use separate conditions, an early `return`, or a small function.
@@ -179,6 +180,7 @@ Universal principles. The skills in "Skills" make them concrete.
   - One exception: a cast, or a `@ts-expect-error`, is allowed where TypeScript cannot express something
     the code guarantees. Keep it to one place and comment why it is true.
 - Say plainly what failed or could not be verified. Never end work with a free-form "all done".
+- Never touch git state (commits, branches, tags, remotes) unless asked.
 
 ## Skills
 

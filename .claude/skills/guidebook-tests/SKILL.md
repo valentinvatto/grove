@@ -59,6 +59,7 @@ Add another suite (a browser, screenshots) only with the developer's yes.
 - Cover one behaviour per test, and check only what that behaviour promises.
 - Let each test render what it needs. It never relies on another test, or on the order they run.
 - Wait for a result, never for a duration. Move time by hand where time is part of the behaviour.
+- Tests never call the network.
 - Expected values come from the requirement, never from copying what the code returned.
 - For something that opens, run the accessibility check once with it open: the demos only see it closed.
 

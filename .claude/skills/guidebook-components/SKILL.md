@@ -55,6 +55,7 @@ src/components/<name>/
   the app's typecheck.
 - Sizes, spaces and tones are names from a short list, never pixels or colours. A boolean that could get
   a third answer is a list from the start.
+- A state is `isX`; an option that shows or hides a part is `showX` or `hideX`.
 - Defaults are written where the component takes its props apart.
 - Text Grove itself says is short plain English, and a prop when an app may need to replace it.
 - `ReactNode` for content, `string` for text that is measured, announced or cut off. An icon is passed
@@ -69,7 +70,7 @@ The order in the root `AGENTS.md` always holds. On top of it:
 - Class lists that depend on props are lookup tables under `// Constants`, one line per value. Never
   build a class name from pieces: Tailwind only finds names written out in full.
 - Compute while rendering rather than in an effect. An effect is for the browser (measuring, focus,
-  listening).
+  listening) and cleans up what it starts.
 - What depends on the width of the screen is CSS, so the server's first paint is right.
 
 ## React Aria
@@ -85,10 +86,12 @@ The order in the root `AGENTS.md` always holds. On top of it:
 ## Colour
 
 - A colour value is written only in `src/palettes/`. A test fails otherwise.
-- Use a role for what it means, never for how it happens to look.
+- Use a role for what it means, never for how it happens to look. The palette type says what
+  each one is for.
 - **The green rule.** `primary` is a fill with `on-primary` on it, and too dark to be seen as a thin mark.
   Everything thin and green uses `primary-text`: text, icons, underlines, selected borders, progress and
   slider fills.
+- At most one `primary` action per view.
 - Status colours are for statuses, always with an icon or words that say the same.
 - A tint is mixed from palette roles in the tokens, so every palette gets it.
 
@@ -97,6 +100,8 @@ The order in the root `AGENTS.md` always holds. On top of it:
 - Colours by role, type, space, control heights, radii, motion, widths and breakpoints live in the
   theme's tokens file as Tailwind theme values. Tailwind's own palette and breakpoints are switched off:
   a class that does nothing is usually one of those.
+- Space uses only the steps in that file. Text uses only the type scale, each size with its own line
+  height; the display font is for titles.
 - A value only one component needs is a custom property in its stylesheet. It becomes a token when a
   second component needs it.
 
@@ -113,7 +118,8 @@ The order in the root `AGENTS.md` always holds. On top of it:
 - A style several components share lives in `src/theme/`, one file per idea. Look there before writing a
   new one.
 - Animate only opacity, translate, scale and rotate, with the duration and easing tokens. Leaving is
-  faster than arriving.
+  faster than arriving. The base layer turns motion off for people who ask for less; anything that would
+  still jump gets its own rule.
 - Controls use the control heights as a minimum, so longer or larger text makes them grow. One that looks
   smaller than 44 px grows its touch area without changing its look.
 - Anything with a background or a border has inner space. Between two steps, take the larger.
@@ -148,6 +154,7 @@ Every interactive component has all that apply, and a demo shows them:
   header and the body, which scrolls while the title and the buttons stay.
 - Focus moves in, stays in while the page is blocked, and returns to the trigger. When what had the
   focus is removed, decide where it goes next.
+- The layers, from low to high: the sticky header, windows over the page, toasts.
 - Escape and a press outside close it, unless the app says it has to be answered.
 
 ## Gallery
