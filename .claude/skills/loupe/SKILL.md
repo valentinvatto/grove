@@ -10,6 +10,12 @@ gallery finds entries on its own: there is no registry, index or route file to u
 reads this repo, never writes to it; the one exception is `loupe init`, which creates
 `loupe.config.json` (never over an existing one) and refreshes this skill.
 
+`loupe build` expects the gallery at the root of a domain. When the host serves it from a folder
+(GitHub Pages serves a repo from `/<repo>/`), build it with that folder, a slash at both ends:
+`loupe build --base /my-ui/`. Never patch Loupe or rewrite its output for this. The host must also
+answer unknown addresses with `index.html`; on GitHub Pages, copy it to `404.html`. `loupe dev`
+always serves from the root.
+
 After updating Loupe, read `node_modules/@warstones/loupe/CHANGELOG.md`: it says what changed in
 each version and, for a major one, what this repo must change.
 

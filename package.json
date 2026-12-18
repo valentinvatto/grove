@@ -1,6 +1,6 @@
 {
 	"name": "@valentinvatto/grove",
-	"version": "0.2.1",
+	"version": "0.2.2",
 	"license": "UNLICENSED",
 	"type": "module",
 	"description": "Grove: a dark, spacious React UI framework for multiplayer game websites and tools",
@@ -70,7 +70,7 @@
 		"@types/node": "22.20.7",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
-		"@warstones/loupe": "2.0.1",
+		"@warstones/loupe": "2.1.0",
 		"axe-core": "4.14.1",
 		"jsdom": "31.0.1",
 		"oxlint": "1.97.0",

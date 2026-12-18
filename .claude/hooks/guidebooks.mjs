@@ -7,7 +7,7 @@ const RULES = [
 	{ skill: 'guidebook-tests', paths: /^tests\/|\.test\.tsx?$/ },
 	{ skill: 'loupe', paths: /\.loupe\.ts$|\/demos\/|^examples\/|^loupe\.config\.json$/ },
 	{ skill: 'guidebook-components', paths: /^(src|examples)\/(?!.*\.test\.tsx?$)/ },
-	{ skill: 'guidebook-scripts', paths: /^(scripts|\.github|patches)\// },
+	{ skill: 'guidebook-scripts', paths: /^(scripts|\.github)\// },
 ];
 
 // Main

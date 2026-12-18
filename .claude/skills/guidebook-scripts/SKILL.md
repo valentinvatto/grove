@@ -1,6 +1,6 @@
 ---
 name: guidebook-scripts
-description: How to write and change the repo's own commands in scripts/ (building, the dev server, versions, releasing, putting the gallery online), the GitHub workflows in .github/ and the package patches in patches/. MUST be loaded before you create, change, fix, debug, explain or review anything under scripts/, .github/ or patches/, the scripts and exports in package.json, or the way the package is built, versioned or published. Also load it before answering how dist/ is made, how a release works, or why a build, a pack or a publish fails.
+description: How to write and change the repo's own commands in scripts/ (building, the dev server, versions, releasing, putting the gallery online) and the GitHub workflows in .github/. MUST be loaded before you create, change, fix, debug, explain or review anything under scripts/ or .github/, the scripts and exports in package.json, or the way the package is built, versioned or published. Also load it before answering how dist/ is made, how a release works, or why a build, a pack or a publish fails.
 ---
 
 # Scripts guidebook
@@ -61,12 +61,6 @@ force-pushes.
 - Each job gets only the permissions it needs, and GitHub's own token rather than a new secret.
 - Text from a pull request (a title, a branch name) is untrusted: never put it into a command line.
 - Actions are pinned to a commit, and installs use the frozen lockfile.
-
-## Patches
-
-A patch is the last resort, for what a package cannot do and Grove needs. Keep it small, make it with
-`pnpm patch`, and propose the change to the package itself. When the package is updated, check whether
-the patch can go.
 
 ## Checklist before you finish
 

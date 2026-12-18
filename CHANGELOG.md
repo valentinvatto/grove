@@ -5,6 +5,11 @@ site can notice adds its line under **Unreleased**; a release turns them into th
 
 ## Unreleased
 
+## 0.2.2 - 2026-12-18
+
+Nothing to change in your site. The gallery is built with Loupe 2.1.0, and Grove no longer patches any
+package.
+
 ## 0.2.1 - 2026-12-18
 
 Nothing to change in your site.

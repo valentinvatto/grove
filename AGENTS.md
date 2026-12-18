@@ -31,7 +31,6 @@ examples/         whole screens for the gallery, never shipped
 scripts/          repo-wide commands run from the root
 tests/            checks across the whole repo
 assets/           the logos, for the README and wherever Grove is shown; never shipped
-patches/          our changes to installed packages, applied by pnpm
 ```
 
 - Use `pnpm` (never npm/yarn). Pin every dependency to an exact version. React and React DOM are peer
@@ -193,5 +192,5 @@ rules are too long to hold from memory.
 - Work in `src/` or `examples/`, except tests: load the `guidebook-components` skill first. Required.
 - Work on a gallery entry, a demo, an example or `loupe.config.json`: also load the `loupe` skill first.
   Required. It ships with Loupe and `pnpm exec loupe init` refreshes it; never edit it.
-- Work in `scripts/`, `.github/` or `patches/`: load the `guidebook-scripts` skill first. Required.
+- Work in `scripts/` or `.github/`: load the `guidebook-scripts` skill first. Required.
 - Any test work: load the `guidebook-tests` skill first. Required.
