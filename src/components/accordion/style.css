@@ -1,0 +1,44 @@
+.gr-accordion__item {
+	border: 1px solid var(--color-edge);
+	border-radius: var(--radius-card);
+	background: var(--color-surface);
+}
+
+.gr-accordion__trigger {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: --spacing(4);
+	width: 100%;
+	min-height: --spacing(16);
+	padding: --spacing(4) --spacing(6);
+	border-radius: var(--radius-card);
+	color: var(--color-ink);
+	font-size: var(--text-body-lg);
+	font-weight: 700;
+	line-height: var(--text-title--line-height);
+	text-align: start;
+	cursor: pointer;
+	transition: background-color var(--duration-fast) var(--ease-gr);
+}
+
+.gr-accordion__trigger[data-hovered] {
+	background: var(--color-raised);
+}
+
+.gr-accordion__chevron {
+	display: inline-flex;
+	color: var(--color-ink-soft);
+	transition: rotate var(--duration-base) var(--ease-gr);
+}
+
+.gr-accordion__item[data-expanded] .gr-accordion__chevron {
+	rotate: 180deg;
+}
+
+/* React Aria measures the content into this variable, and hides the panel once it has closed */
+.gr-accordion__panel {
+	height: var(--disclosure-panel-height);
+	overflow: clip;
+	transition: height var(--duration-base) var(--ease-gr);
+}

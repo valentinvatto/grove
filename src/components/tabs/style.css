@@ -1,0 +1,99 @@
+.gr-tabs {
+	min-width: 0;
+}
+
+.gr-tabs--underline > .gr-tabs__bar {
+	box-shadow: inset 0 -1px 0 var(--color-edge);
+}
+
+.gr-tabs__list {
+	--fade: --spacing(6);
+	--fade-before: 0px;
+	--fade-after: 0px;
+
+	position: relative;
+	display: flex;
+	overflow-x: auto;
+	scroll-snap-type: x proximity;
+	scrollbar-width: none;
+	mask-image: linear-gradient(
+		to right,
+		transparent,
+		black var(--fade-before),
+		black calc(100% - var(--fade-after)),
+		transparent
+	);
+}
+
+.gr-tabs__list[data-more-before] {
+	--fade-before: var(--fade);
+}
+
+.gr-tabs__list[data-more-after] {
+	--fade-after: var(--fade);
+}
+
+/* Room for the focus ring of the tabs, which the scrolling list would cut off */
+.gr-tabs--pill .gr-tabs__list {
+	gap: --spacing(3);
+	margin: --spacing(-1);
+	padding: --spacing(1);
+}
+
+.gr-tabs__tab {
+	position: relative;
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	gap: --spacing(2);
+	height: var(--spacing-control-md);
+	padding-inline: 1.25rem;
+	color: var(--color-ink-muted);
+	font-size: var(--text-label);
+	font-weight: 700;
+	line-height: var(--text-label--line-height);
+	white-space: nowrap;
+	cursor: pointer;
+	scroll-snap-align: center;
+	transition:
+		color var(--duration-fast) var(--ease-gr),
+		background-color var(--duration-fast) var(--ease-gr);
+}
+
+.gr-tabs__tab:is([data-hovered], [data-selected]) {
+	color: var(--color-ink);
+}
+
+.gr-tabs--underline .gr-tabs__tab[data-focus-visible] {
+	outline-offset: -2px;
+	border-radius: var(--radius-control);
+}
+
+/* One line that slides from tab to tab: React Aria moves it, this sets the pace */
+.gr-tabs__line {
+	position: absolute;
+	inset: auto 0 0;
+	height: 3px;
+	border-radius: var(--radius-pill);
+	background: var(--color-primary-text);
+	transition:
+		translate var(--duration-base) var(--ease-gr),
+		width var(--duration-base) var(--ease-gr);
+}
+
+.gr-tabs--pill .gr-tabs__tab {
+	border: 1.5px solid var(--color-edge-strong);
+	border-radius: var(--radius-control);
+	color: var(--color-ink);
+}
+
+.gr-tabs--pill .gr-tabs__tab[data-hovered] {
+	background: var(--color-raised);
+}
+
+.gr-tabs--pill .gr-tabs__tab[data-selected] {
+	border-color: var(--color-primary);
+	background: var(--color-primary);
+	color: var(--color-on-primary);
+}

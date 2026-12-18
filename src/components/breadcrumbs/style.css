@@ -1,0 +1,41 @@
+.gr-breadcrumbs {
+	display: flex;
+	flex-wrap: wrap;
+	color: var(--color-ink-soft);
+	font-size: var(--text-body-sm);
+	line-height: var(--text-body-sm--line-height);
+}
+
+.gr-breadcrumbs__item {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+}
+
+/* Drawn in CSS with an empty spoken form, so screen readers never read a slash */
+.gr-breadcrumbs__item + .gr-breadcrumbs__item::before {
+	content: '/';
+	content: '/' / '';
+	margin-inline: --spacing(2);
+	color: var(--color-ink-muted);
+}
+
+.gr-breadcrumbs__link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	border-radius: var(--radius-control);
+	text-underline-offset: 0.2em;
+}
+
+.gr-breadcrumbs__link:is([data-hovered], [data-focus-visible]) {
+	color: var(--color-ink);
+	text-decoration: underline;
+}
+
+.gr-breadcrumbs__label {
+	max-width: 12rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}

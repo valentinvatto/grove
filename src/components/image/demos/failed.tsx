@@ -1,0 +1,19 @@
+import { ImageOff } from 'lucide-react';
+import { Grid } from '@hurdock/grove/grid';
+import { Image } from '@hurdock/grove/image';
+import { EmptyState } from '@hurdock/grove/emptyState';
+
+export default function Failed() {
+	return (
+		<Grid columns={{ base: 1, sm: 2 }} gap="md">
+			<Image src="data:image/png,broken" alt="A map of San Andreas" aspectRatio="4/3" priority />
+			<Image
+				src="data:image/png,broken"
+				alt="A map of Vice City"
+				aspectRatio="4/3"
+				priority
+				fallback={<EmptyState icon={ImageOff} title="No map yet" />}
+			/>
+		</Grid>
+	);
+}

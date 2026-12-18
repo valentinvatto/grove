@@ -1,0 +1,76 @@
+.gr-row {
+	display: flex;
+	align-items: center;
+	gap: --spacing(4);
+	min-height: 5rem;
+	padding: --spacing(3) --spacing(4);
+
+	@variant md {
+		padding: --spacing(4) --spacing(6);
+	}
+}
+
+.gr-row__media {
+	display: grid;
+	flex-shrink: 0;
+	place-items: center;
+	width: 3.5rem;
+	height: 3.5rem;
+	border-radius: var(--radius-control);
+	overflow: hidden;
+
+	@variant md {
+		width: --spacing(16);
+		height: --spacing(16);
+	}
+}
+
+.gr-row :is(.gr-row__title, .gr-row__description) {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.gr-row__title {
+	color: var(--color-ink);
+	font-size: var(--text-title);
+	font-weight: 700;
+	line-height: var(--text-title--line-height);
+}
+
+.gr-row__description,
+.gr-row__meta {
+	color: var(--color-ink-soft);
+	font-size: var(--text-body-sm);
+	line-height: var(--text-body-sm--line-height);
+}
+
+.gr-row__meta {
+	flex-shrink: 0;
+	color: var(--color-ink-muted);
+	white-space: nowrap;
+}
+
+/* No room on phones for anything but a badge, which is a status worth keeping */
+.gr-row__meta:not(:has(.gr-badge)) {
+	@variant max-sm {
+		display: none;
+	}
+}
+
+.gr-row--selected::before {
+	content: '';
+	position: absolute;
+	inset: 0 auto 0 0;
+	width: --spacing(1);
+	border-radius: var(--radius-card) 0 0 var(--radius-card);
+	background: var(--color-primary-text);
+}
+
+.gr-row--disabled :is(.gr-row__title, .gr-row__description, .gr-row__meta) {
+	color: var(--color-ink-disabled);
+}
+
+.gr-row--disabled .gr-row__media {
+	opacity: 0.5;
+}

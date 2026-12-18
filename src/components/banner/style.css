@@ -1,0 +1,71 @@
+.gr-banner {
+	--shade: color-mix(in srgb, var(--color-canvas) 90%, transparent);
+
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+	min-height: 24rem;
+	border: 1px solid var(--color-edge);
+	border-radius: var(--radius-card);
+	background: var(--color-canvas);
+	overflow: hidden;
+
+	@variant md {
+		min-height: 32rem;
+	}
+	@variant lg {
+		min-height: 36rem;
+	}
+}
+
+.gr-banner--md {
+	min-height: 20rem;
+}
+
+.gr-banner--center {
+	justify-content: center;
+	text-align: center;
+}
+
+/* Between the picture and the text, so the text reads on any picture */
+.gr-banner::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to top, var(--shade), color-mix(in srgb, var(--color-canvas) 20%, transparent));
+}
+
+.gr-banner--start::after {
+	@variant md {
+		background: linear-gradient(to right, var(--shade) 30%, transparent 70%);
+	}
+}
+
+.gr-banner__content {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	gap: --spacing(4);
+	max-width: 36rem;
+	padding: --spacing(6);
+
+	@variant sm {
+		padding: --spacing(8);
+	}
+	@variant md {
+		max-width: 44rem;
+		padding: --spacing(16);
+	}
+}
+
+.gr-banner__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: --spacing(3);
+	margin-top: --spacing(4);
+}
+
+.gr-banner--center .gr-banner__actions {
+	justify-content: center;
+}

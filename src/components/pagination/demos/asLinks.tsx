@@ -1,0 +1,13 @@
+import { Pagination } from '@hurdock/grove/pagination';
+
+export default function AsLinks() {
+	return (
+		<Pagination
+			page={3}
+			pageCount={9}
+			siblingCount={2}
+			getHref={(page) => `#page-${page}`}
+			onPageChange={() => {}}
+		/>
+	);
+}

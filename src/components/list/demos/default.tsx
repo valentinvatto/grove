@@ -1,0 +1,29 @@
+import { Heart } from 'lucide-react';
+import { Badge } from '@hurdock/grove/badge';
+import { Avatar } from '@hurdock/grove/avatar';
+import { List, ListRow } from '@hurdock/grove/list';
+import { IconButton } from '@hurdock/grove/iconButton';
+
+const servers = [
+	{ id: 'grove', name: 'Grove Street RP', about: 'Roleplay, English', players: '98 of 128' },
+	{ id: 'racing', name: 'San Fierro Racing', about: 'Racing, German', players: '32 of 32' },
+];
+
+export default function Default() {
+	return (
+		<List aria-label="Servers">
+			{servers.map((server) => (
+				<ListRow
+					key={server.id}
+					media={<Avatar name={server.name} size={64} shape="square" />}
+					title={server.name}
+					description={server.about}
+					meta={server.players}
+					href={`#${server.id}`}
+					actions={<IconButton icon={Heart} aria-label={`Favourite ${server.name}`} />}
+				/>
+			))}
+			<ListRow title="Las Venturas Casino" description="Opens soon" meta={<Badge tone="info">Soon</Badge>} />
+		</List>
+	);
+}

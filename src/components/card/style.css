@@ -1,0 +1,11 @@
+/* The card shapes the picture: a nested corner is smaller than the one around it */
+.gr-card__media {
+	flex-shrink: 0;
+	width: 100%;
+	border-radius: var(--radius-control);
+	overflow: hidden;
+}
+
+.gr-card--disabled .gr-card__media {
+	opacity: 0.5;
+}

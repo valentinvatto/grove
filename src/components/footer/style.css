@@ -1,0 +1,16 @@
+.gr-footer__link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	border-radius: var(--radius-control);
+	color: var(--color-ink-soft);
+	font-size: var(--text-label);
+	font-weight: 600;
+	line-height: var(--text-label--line-height);
+	text-underline-offset: 0.2em;
+}
+
+.gr-footer__link[data-hovered] {
+	color: var(--color-ink);
+	text-decoration: underline;
+}

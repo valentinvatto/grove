@@ -1,0 +1,13 @@
+.gr-badge__dot {
+	width: --spacing(2);
+	height: --spacing(2);
+	border-radius: var(--radius-pill);
+	background: currentColor;
+	animation: gr-pulse 2s var(--ease-gr) infinite;
+}
+
+@keyframes gr-pulse {
+	50% {
+		opacity: 0.4;
+	}
+}

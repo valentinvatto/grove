@@ -1,0 +1,32 @@
+/* The initials are 40% of the size, and never under 14px */
+.gr-avatar {
+	--avatar-size: 2.5rem;
+
+	display: inline-grid;
+	flex-shrink: 0;
+	place-items: center;
+	width: var(--avatar-size);
+	height: var(--avatar-size);
+	background: var(--color-raised);
+	color: var(--color-ink);
+	font-size: max(var(--text-caption), var(--avatar-size) * 0.4);
+	font-weight: 700;
+	line-height: 1;
+	overflow: hidden;
+}
+
+.gr-avatar--32 {
+	--avatar-size: 2rem;
+}
+
+.gr-avatar--48 {
+	--avatar-size: 3rem;
+}
+
+.gr-avatar--64 {
+	--avatar-size: 4rem;
+}
+
+.gr-avatar--96 {
+	--avatar-size: 6rem;
+}
