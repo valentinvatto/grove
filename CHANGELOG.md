@@ -5,6 +5,17 @@ site can notice adds its line under **Unreleased**; a release turns them into th
 
 ## Unreleased
 
+## 0.1.1 - 2026-12-18
+
+Nothing to change in your site.
+
+- **The gallery goes online with every release**, so you can try each component and copy its code
+  without cloning the repo.
+- **One README instead of a docs folder.** Installing, your own colours, routers and Next.js are all in
+  there, and the package no longer carries `docs/`.
+- **Shorter hints in your editor.** Hovering a component no longer shows a description; hovering a prop
+  still does. What each component is for is in the gallery.
+
 ## 0.1.0 - 2026-12-18
 
 The first version: a dark, spacious theme in Grove Street green, and all the components a tools
