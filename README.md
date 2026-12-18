@@ -4,16 +4,15 @@
   <p>A dark, spacious React UI framework for <strong>GTA websites and tools</strong>.</p>
   <p>
     <a href="https://github.com/valentinvatto/grove/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/valentinvatto/grove/actions/workflows/check.yml/badge.svg?branch=main"></a><br>
-    <sub>Every demo checked for accessibility and every palette for contrast, on every change.</sub>
   </p>
   <br>
 </div>
 
-Wrap your site in Grove and put your pages together from its components: layout, text, forms, dialogs,
+Wrap your application in Grove and put your pages together from its components: layout, text, forms, dialogs,
 menus, navigation, cards and tables. They share one look in Grove Street green, fit a phone as well as
 a 4K screen, and work by mouse, touch, keyboard and screen reader.
 
-You need React 19. You don't need Tailwind, and you never write CSS for Grove's components.
+You need React 19. It comes pre-packaged with Tailwind too.
 
 ## How it's built
 
