@@ -1,0 +1,28 @@
+.gr-section {
+	padding-block: --spacing(16);
+
+	@variant md {
+		padding-block: --spacing(24);
+	}
+}
+
+.gr-section--md {
+	padding-block: --spacing(12);
+
+	@variant md {
+		padding-block: --spacing(16);
+	}
+}
+
+.gr-section--xl {
+	padding-block: --spacing(24);
+
+	@variant md {
+		padding-block: --spacing(32);
+	}
+}
+
+/* Neighbours share one space instead of doubling it */
+.gr-section + .gr-section {
+	padding-block-start: 0;
+}

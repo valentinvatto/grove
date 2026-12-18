@@ -1,0 +1,14 @@
+import { Grid } from '@hurdock/grove/grid';
+import { Surface } from '@hurdock/grove/surface';
+
+export default function MinItemWidth() {
+	return (
+		<Grid minItemWidth="sm" gap="md" as="ul">
+			{Array.from({ length: 8 }, (_, index) => (
+				<li key={index}>
+					<Surface>Item {index + 1}</Surface>
+				</li>
+			))}
+		</Grid>
+	);
+}

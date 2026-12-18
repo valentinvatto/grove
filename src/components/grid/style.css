@@ -1,0 +1,20 @@
+/* A long word or a wide image must shrink with its column, not push the grid wider */
+.gr-grid > * {
+	min-width: 0;
+}
+
+.gr-grid--auto {
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--min-item-width)), 1fr));
+}
+
+.gr-grid--sm {
+	--min-item-width: 12rem;
+}
+
+.gr-grid--md {
+	--min-item-width: 16rem;
+}
+
+.gr-grid--lg {
+	--min-item-width: 22rem;
+}

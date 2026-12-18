@@ -1,0 +1,16 @@
+import { Badge } from '@hurdock/grove/badge';
+import { Inline } from '@hurdock/grove/inline';
+
+const games = ['Vice City', 'San Andreas', 'Liberty City', 'Los Santos', 'Las Venturas', 'San Fierro', 'Blaine County'];
+
+export default function Wrapping() {
+	return (
+		<Inline gap="sm" as="ul">
+			{games.map((game) => (
+				<li key={game}>
+					<Badge>{game}</Badge>
+				</li>
+			))}
+		</Inline>
+	);
+}

@@ -1,0 +1,25 @@
+/* The gutter sits outside the maximum, so a wide screen shows the full 1280 or 1536 px */
+.gr-container {
+	--gutter: --spacing(4);
+
+	width: min(100% - 2 * var(--gutter), var(--container-content));
+	margin-inline: auto;
+
+	@variant sm {
+		--gutter: --spacing(6);
+	}
+	@variant md {
+		--gutter: --spacing(8);
+	}
+	@variant lg {
+		--gutter: --spacing(12);
+	}
+}
+
+.gr-container--wide {
+	width: min(100% - 2 * var(--gutter), var(--container-wide));
+}
+
+.gr-container--text {
+	width: min(100% - 2 * var(--gutter), var(--container-text));
+}
