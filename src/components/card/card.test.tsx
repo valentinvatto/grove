@@ -10,14 +10,14 @@ describe('Card', () => {
 		const handleAction = vi.fn();
 		render(
 			<Card
-				title="Radio Los Santos"
-				description="Hip hop"
-				href="#radio"
+				title="Harbour Racing"
+				description="Racing"
+				href="#racing"
 				onPress={handlePress}
 				actions={<Button onPress={handleAction}>Like</Button>}
 			/>
 		);
-		expect(screen.getByRole('link', { name: 'Radio Los Santos' })).toHaveAttribute('href', '#radio');
+		expect(screen.getByRole('link', { name: 'Harbour Racing' })).toHaveAttribute('href', '#racing');
 
 		await userEvent.click(screen.getByRole('button', { name: 'Like' }));
 		expect(handleAction).toHaveBeenCalled();

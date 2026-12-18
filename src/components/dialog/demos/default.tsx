@@ -23,7 +23,7 @@ export default function Default() {
 					</>
 				}
 			>
-				<TextField label="Name" defaultValue="Grove Street RP" />
+				<TextField label="Name" defaultValue="Oakwood Survival" />
 			</Dialog>
 		</>
 	);

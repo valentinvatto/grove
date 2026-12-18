@@ -1,18 +1,27 @@
 <div align="center">
   <img src=".github/grove.svg" alt="" width="96" height="96">
   <h1>Grove</h1>
-  <p>A dark, spacious React UI framework for <strong>GTA websites and tools</strong>.</p>
+  <p>A dark, spacious React UI framework for <strong>multiplayer game websites and tools</strong>.</p>
   <p>
     <a href="https://github.com/valentinvatto/grove/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/valentinvatto/grove/actions/workflows/check.yml/badge.svg?branch=main"></a><br>
   </p>
   <br>
 </div>
 
-Wrap your application in Grove and put your pages together from its components: layout, text, forms, dialogs,
-menus, navigation, cards and tables. They share one look in Grove Street green, fit a phone as well as
-a 4K screen, and work by mouse, touch, keyboard and screen reader.
+Grove gives your site a finished look and the parts to build it from: layout, text, forms, dialogs,
+menus, navigation, cards and tables. They share one dark theme, fit a phone as well as a 4K screen, and
+work by mouse, touch, keyboard and screen reader.
 
-You need React 19. It comes pre-packaged with Tailwind too.
+Use it for a server list, a community page, a stats tracker, an admin panel, or whatever your game needs
+next.
+
+You need React 19. The stylesheet comes ready-made, so your site needs no Tailwind of its own.
+
+## Why "Grove"?
+
+The name and the green come from Grove Street, the well-known street in *Grand Theft Auto: San Andreas*.
+Grove is our love letter to the small multiplayer games, and to the websites and tools their players build
+around them. It isn't tied to any one game.
 
 ## How it's built
 
@@ -80,9 +89,9 @@ Start from Grove's palette, change what you like, and pass it to `ThemeProvider`
 import { grove, ThemeProvider } from '@valentinvatto/grove';
 import type { Palette } from '@valentinvatto/grove';
 
-const ballas: Palette = {
-	id: 'ballas',
-	name: 'Ballas',
+const violet: Palette = {
+	id: 'violet',
+	name: 'Violet',
 	colors: {
 		...grove.colors,
 		primary: '#7B2FBE',
@@ -93,7 +102,7 @@ const ballas: Palette = {
 };
 
 export function App() {
-	return <ThemeProvider palette={ballas}>…</ThemeProvider>;
+	return <ThemeProvider palette={violet}>…</ThemeProvider>;
 }
 ```
 

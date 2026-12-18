@@ -8,7 +8,7 @@ export default function Default() {
 			<Stack gap="lg">
 				<ProgressBar label="Uploading the map" value={64} showValue />
 				<ProgressBar label="Looking for players" isIndeterminate />
-				<ProgressBar label="Song" hideLabel value={30} size="sm" />
+				<ProgressBar label="Match" hideLabel value={30} size="sm" />
 				<ProgressBar
 					label="Slots"
 					value={48}

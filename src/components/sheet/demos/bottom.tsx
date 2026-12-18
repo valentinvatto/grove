@@ -15,7 +15,7 @@ export default function Bottom() {
 			<Sheet isOpen={isOpen} onOpenChange={setOpen} title="Up next">
 				<Stack gap="md">
 					{Array.from({ length: 15 }, (_, index) => (
-						<Text key={index}>Song {index + 1}</Text>
+						<Text key={index}>Match {index + 1}</Text>
 					))}
 				</Stack>
 			</Sheet>

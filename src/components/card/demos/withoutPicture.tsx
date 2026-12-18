@@ -7,14 +7,14 @@ export default function WithoutPicture() {
 	return (
 		<Grid minItemWidth="md" gap="md">
 			<Card
-				title="Grove Street RP"
-				description="Roleplay in Los Santos, with whitelist."
+				title="Oakwood Survival"
+				description="Build, trade and make it through the winter."
 				meta={<Badge tone="success">98 players</Badge>}
 				actions={<Button size="sm">Join</Button>}
 			/>
 			<Card
-				title="San Fierro Racing"
-				description="Street races every evening."
+				title="Harbour Racing"
+				description="A new track every evening."
 				meta={<Badge tone="warning">Full</Badge>}
 				actions={
 					<Button size="sm" variant="outlined">

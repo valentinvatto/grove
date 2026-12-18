@@ -4,9 +4,9 @@ import { Avatar } from '.';
 
 describe('Avatar', () => {
 	it('falls back to two initials when the picture cannot load', () => {
-		render(<Avatar src="/cj.webp" name="grove street families" alt="Grove" />);
-		fireEvent.error(screen.getByRole('img', { name: 'Grove' }));
+		render(<Avatar src="/team.webp" name="the night builders" alt="Team" />);
+		fireEvent.error(screen.getByRole('img', { name: 'Team' }));
 
-		expect(screen.getByRole('img', { name: 'Grove' })).toHaveTextContent('GS');
+		expect(screen.getByRole('img', { name: 'Team' })).toHaveTextContent('TN');
 	});
 });

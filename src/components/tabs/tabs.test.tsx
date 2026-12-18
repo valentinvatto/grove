@@ -7,35 +7,35 @@ describe('Tabs', () => {
 	it('shows the panel of the chosen tab', async () => {
 		render(
 			<Tabs
-				aria-label="Station"
+				aria-label="Server"
 				items={[
-					{ id: 'about', label: 'About', content: 'Hip hop' },
-					{ id: 'songs', label: 'Songs', content: '18 songs' },
+					{ id: 'about', label: 'About', content: 'Survival' },
+					{ id: 'rules', label: 'Rules', content: 'Be kind' },
 				]}
 			/>
 		);
-		expect(screen.getByRole('tabpanel', { name: 'About' })).toHaveTextContent('Hip hop');
+		expect(screen.getByRole('tabpanel', { name: 'About' })).toHaveTextContent('Survival');
 
-		await userEvent.click(screen.getByRole('tab', { name: 'Songs' }));
-		expect(screen.getByRole('tabpanel', { name: 'Songs' })).toHaveTextContent('18 songs');
+		await userEvent.click(screen.getByRole('tab', { name: 'Rules' }));
+		expect(screen.getByRole('tabpanel', { name: 'Rules' })).toHaveTextContent('Be kind');
 	});
 
 	it('points at no panel when it only filters', async () => {
 		const handleChange = vi.fn();
 		render(
 			<Tabs
-				aria-label="Game"
+				aria-label="Genre"
 				items={[
-					{ id: 'sa', label: 'San Andreas' },
-					{ id: 'vc', label: 'Vice City' },
+					{ id: 'racing', label: 'Racing' },
+					{ id: 'survival', label: 'Survival' },
 				]}
 				onSelectionChange={handleChange}
 			/>
 		);
 
-		await userEvent.click(screen.getByRole('tab', { name: 'Vice City' }));
-		expect(handleChange).toHaveBeenCalledWith('vc');
-		expect(screen.getByRole('tab', { name: 'Vice City' })).not.toHaveAttribute('aria-controls');
+		await userEvent.click(screen.getByRole('tab', { name: 'Survival' }));
+		expect(handleChange).toHaveBeenCalledWith('survival');
+		expect(screen.getByRole('tab', { name: 'Survival' })).not.toHaveAttribute('aria-controls');
 		expect(screen.queryByRole('tabpanel')).not.toBeInTheDocument();
 	});
 });

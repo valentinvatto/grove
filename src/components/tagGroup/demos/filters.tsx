@@ -3,9 +3,9 @@ import { TagGroup } from '@valentinvatto/grove/tagGroup';
 
 const genres = [
 	{ id: 'all', label: 'All' },
-	{ id: 'hiphop', label: 'Hip hop' },
-	{ id: 'rock', label: 'Rock' },
-	{ id: 'country', label: 'Country' },
+	{ id: 'racing', label: 'Racing' },
+	{ id: 'survival', label: 'Survival' },
+	{ id: 'building', label: 'Building' },
 ];
 
 export default function Filters() {
@@ -16,7 +16,7 @@ export default function Filters() {
 				aria-label="Genres"
 				items={genres.slice(1)}
 				selectionMode="multiple"
-				defaultSelectedKeys={['hiphop', 'rock']}
+				defaultSelectedKeys={['racing', 'survival']}
 			/>
 			<TagGroup aria-label="Genre, disabled" items={genres} isDisabled />
 		</Stack>

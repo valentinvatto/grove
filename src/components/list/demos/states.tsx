@@ -2,7 +2,7 @@ import { List, ListRow } from '@valentinvatto/grove/list';
 
 export default function States() {
 	return (
-		<List aria-label="Songs">
+		<List aria-label="Matches">
 			<ListRow title="Only text" description="Not a link" />
 			<ListRow title="Pressable" description="Calls onPress" onPress={() => {}} />
 			<ListRow title="Playing now" description="Selected" isSelected onPress={() => {}} />

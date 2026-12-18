@@ -4,9 +4,9 @@ import { Table } from '@valentinvatto/grove/table';
 import type { TableSort } from '@valentinvatto/grove/table';
 
 const servers = [
-	{ id: 'grove', name: 'Grove Street RP', players: 98, isOnline: true },
-	{ id: 'racing', name: 'San Fierro Racing', players: 32, isOnline: true },
-	{ id: 'casino', name: 'Las Venturas Casino', players: 0, isOnline: false },
+	{ id: 'oakwood', name: 'Oakwood Survival', players: 98, isOnline: true },
+	{ id: 'racing', name: 'Harbour Racing', players: 32, isOnline: true },
+	{ id: 'arena', name: 'Midnight Arena', players: 0, isOnline: false },
 ];
 
 export default function Default() {

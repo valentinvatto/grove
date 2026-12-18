@@ -24,7 +24,7 @@ export default function DangerWithLoading() {
 				isOpen={isOpen}
 				onOpenChange={setOpen}
 				title="Clear all favourites?"
-				description="This removes 12 stations from your list. It cannot be undone."
+				description="This removes 12 servers from your list. It cannot be undone."
 				confirmLabel="Clear favourites"
 				confirmIcon={Trash2}
 				tone="danger"

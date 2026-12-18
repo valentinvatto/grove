@@ -6,7 +6,7 @@ export default function InText() {
 	return (
 		<Stack gap="md">
 			<Text>
-				Every station is on the <Link href="#radio">radio page</Link>, and the rules are in the{' '}
+				Every server is on the <Link href="#servers">servers page</Link>, and the rules are in the{' '}
 				<Link href="https://example.com" isExternal>
 					handbook
 				</Link>

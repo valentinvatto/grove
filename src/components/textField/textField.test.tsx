@@ -5,8 +5,8 @@ import { TextField } from '.';
 
 describe('TextField', () => {
 	it('counts the characters and lets a long paste through', async () => {
-		render(<TextField label="Crew tag" maxLength={5} />);
-		const input = screen.getByRole('textbox', { name: 'Crew tag' });
+		render(<TextField label="Team tag" maxLength={5} />);
+		const input = screen.getByRole('textbox', { name: 'Team tag' });
 
 		await userEvent.type(input, 'families');
 		expect(input).toHaveValue('families');

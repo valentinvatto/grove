@@ -7,7 +7,7 @@ export default function Sizes() {
 			<Spinner size={16} />
 			<Spinner size={20} />
 			<Spinner size={24} />
-			<Spinner size={32} label="Loading stations" />
+			<Spinner size={32} label="Loading servers" />
 			<Spinner size={32} tone="current" />
 		</Inline>
 	);

@@ -20,7 +20,7 @@ export default function ScrollingBody() {
 			>
 				<Stack gap="md">
 					{Array.from({ length: 20 }, (_, index) => (
-						<Text key={index}>{index + 1}. Be kind, stay in character and leave the cheats at home.</Text>
+						<Text key={index}>{index + 1}. Be kind, play fair and leave the cheats at home.</Text>
 					))}
 				</Stack>
 			</Dialog>

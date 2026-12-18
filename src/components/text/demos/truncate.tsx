@@ -3,8 +3,8 @@ import { Stack } from '@valentinvatto/grove/stack';
 import { Container } from '@valentinvatto/grove/container';
 
 const story =
-	'Five years ago, Carl Johnson left the pressures of life in Los Santos, a city tearing itself apart with ' +
-	'trouble, for the east coast. Now he is back home, and nothing is the way it was.';
+	'Five friends opened this server for one long weekend, with a map they drew themselves and room for ten. ' +
+	'The weekend never really ended, and today hundreds of players call it home.';
 
 export default function Truncate() {
 	return (

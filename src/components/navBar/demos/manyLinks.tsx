@@ -8,5 +8,5 @@ const items = Array.from({ length: 20 }, (_, index) => ({
 }));
 
 export default function ManyLinks() {
-	return <NavBar brand={<Text variant="title">Grove Tools</Text>} items={items} currentId="page-1" />;
+	return <NavBar brand={<Text variant="title">Open Lobby</Text>} items={items} currentId="page-1" />;
 }

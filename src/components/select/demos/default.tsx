@@ -1,17 +1,17 @@
 import { Select } from '@valentinvatto/grove/select';
 import { Container } from '@valentinvatto/grove/container';
 
-const cities = [
-	{ id: 'ls', label: 'Los Santos' },
-	{ id: 'sf', label: 'San Fierro' },
-	{ id: 'lv', label: 'Las Venturas', isDisabled: true },
-	{ id: 'vc', label: 'Vice City' },
+const regions = [
+	{ id: 'eu', label: 'Europe' },
+	{ id: 'na', label: 'North America' },
+	{ id: 'sa', label: 'South America', isDisabled: true },
+	{ id: 'asia', label: 'Asia' },
 ];
 
 export default function Default() {
 	return (
 		<Container size="text">
-			<Select label="City" description="Where your server plays." items={cities} />
+			<Select label="Region" description="Where your server runs." items={regions} />
 		</Container>
 	);
 }
