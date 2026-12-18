@@ -11,7 +11,7 @@ and menu item uses it.
 ```tsx
 import type { ReactNode } from 'react';
 import { useHref, useNavigate } from 'react-router';
-import { ThemeProvider } from '@hurdock/grove';
+import { ThemeProvider } from '@valentinvatto/grove';
 
 export function Root({ children }: { children: ReactNode }) {
 	const navigate = useNavigate();
@@ -37,8 +37,8 @@ Call it `app/providers.tsx`:
 
 import type { ReactNode } from 'react';
 import { useRouter } from 'next/navigation';
-import { ThemeProvider } from '@hurdock/grove';
-import { ToastRegion } from '@hurdock/grove/toast';
+import { ThemeProvider } from '@valentinvatto/grove';
+import { ToastRegion } from '@valentinvatto/grove/toast';
 
 export function Providers({ children }: { children: ReactNode }) {
 	const router = useRouter();
@@ -55,7 +55,7 @@ export function Providers({ children }: { children: ReactNode }) {
 And in `app/layout.tsx`:
 
 ```tsx
-import '@hurdock/grove/theme.css';
+import '@valentinvatto/grove/theme.css';
 import type { ReactNode } from 'react';
 import { Providers } from './providers';
 

@@ -1,6 +1,6 @@
-import { Badge } from '@hurdock/grove/badge';
-import { Stack } from '@hurdock/grove/stack';
-import { Inline } from '@hurdock/grove/inline';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Inline } from '@valentinvatto/grove/inline';
 
 const tones = ['neutral', 'primary', 'info', 'success', 'warning', 'danger'] as const;
 

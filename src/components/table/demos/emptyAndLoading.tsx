@@ -1,7 +1,7 @@
 import { Server } from 'lucide-react';
-import { Stack } from '@hurdock/grove/stack';
-import { Table } from '@hurdock/grove/table';
-import { EmptyState } from '@hurdock/grove/emptyState';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Table } from '@valentinvatto/grove/table';
+import { EmptyState } from '@valentinvatto/grove/emptyState';
 
 const columns = [
 	{ id: 'name', header: 'Server' },

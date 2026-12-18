@@ -1,5 +1,5 @@
-import { Alert } from '@hurdock/grove/alert';
-import { Stack } from '@hurdock/grove/stack';
+import { Alert } from '@valentinvatto/grove/alert';
+import { Stack } from '@valentinvatto/grove/stack';
 
 export default function Tones() {
 	return (

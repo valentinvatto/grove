@@ -1,5 +1,5 @@
-import { TextArea } from '@hurdock/grove/textArea';
-import { Container } from '@hurdock/grove/container';
+import { TextArea } from '@valentinvatto/grove/textArea';
+import { Container } from '@valentinvatto/grove/container';
 
 export default function Default() {
 	return (

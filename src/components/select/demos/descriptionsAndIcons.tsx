@@ -1,6 +1,6 @@
 import { Globe, Lock, Users } from 'lucide-react';
-import { Select } from '@hurdock/grove/select';
-import { Container } from '@hurdock/grove/container';
+import { Select } from '@valentinvatto/grove/select';
+import { Container } from '@valentinvatto/grove/container';
 
 const access = [
 	{ id: 'public', label: 'Public', description: 'Anyone can join.', icon: Globe },

@@ -1,8 +1,8 @@
 import { SlidersHorizontal } from 'lucide-react';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Switch } from '@hurdock/grove/switch';
-import { Popover } from '@hurdock/grove/popover';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Switch } from '@valentinvatto/grove/switch';
+import { Popover } from '@valentinvatto/grove/popover';
 
 export default function Default() {
 	return (

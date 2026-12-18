@@ -1,6 +1,6 @@
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
-import { Tooltip } from '@hurdock/grove/tooltip';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Tooltip } from '@valentinvatto/grove/tooltip';
 
 export default function Placements() {
 	return (

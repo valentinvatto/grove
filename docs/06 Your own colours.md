@@ -22,8 +22,8 @@ A palette is an object with every colour in it. Start from `grove`, and change w
 
 ```tsx
 import type { ReactNode } from 'react';
-import type { Palette } from '@hurdock/grove';
-import { grove, ThemeProvider } from '@hurdock/grove';
+import type { Palette } from '@valentinvatto/grove';
+import { grove, ThemeProvider } from '@valentinvatto/grove';
 
 const ballas: Palette = {
 	id: 'ballas',

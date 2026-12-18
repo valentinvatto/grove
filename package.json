@@ -1,5 +1,5 @@
 {
-	"name": "@hurdock/grove",
+	"name": "@valentinvatto/grove",
 	"version": "0.1.0",
 	"license": "UNLICENSED",
 	"type": "module",
@@ -10,7 +10,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/hurdock/grove.git"
+		"url": "git+https://github.com/valentinvatto/grove.git"
 	},
 	"publishConfig": {
 		"registry": "https://npm.pkg.github.com"

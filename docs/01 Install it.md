@@ -28,13 +28,13 @@ Add this line to a file called `.npmrc` next to your `package.json` (create it i
 It holds no secrets, so it's fine to commit:
 
 ```text
-@hurdock:registry=https://npm.pkg.github.com
+@valentinvatto:registry=https://npm.pkg.github.com
 ```
 
 ## 3. Install it
 
 ```sh
-pnpm add @hurdock/grove lucide-react
+pnpm add @valentinvatto/grove lucide-react
 ```
 
 `lucide-react` has the icons. You choose one by name and hand it to a component.
@@ -45,10 +45,10 @@ At the very top of your site, load the stylesheet and put `ThemeProvider` around
 project, that's `src/main.tsx`:
 
 ```tsx
-import '@hurdock/grove/theme.css';
+import '@valentinvatto/grove/theme.css';
 import { createRoot } from 'react-dom/client';
-import { Text } from '@hurdock/grove/text';
-import { ThemeProvider } from '@hurdock/grove';
+import { Text } from '@valentinvatto/grove/text';
+import { ThemeProvider } from '@valentinvatto/grove';
 
 const root = document.getElementById('root');
 

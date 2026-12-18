@@ -1,7 +1,7 @@
 import { Play } from 'lucide-react';
-import { Stack } from '@hurdock/grove/stack';
-import { Inline } from '@hurdock/grove/inline';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Inline } from '@valentinvatto/grove/inline';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 const variants = ['ghost', 'outlined', 'primary', 'danger'] as const;
 

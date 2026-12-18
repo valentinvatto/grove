@@ -1,5 +1,5 @@
-import { Stack } from '@hurdock/grove/stack';
-import { TagGroup } from '@hurdock/grove/tagGroup';
+import { Stack } from '@valentinvatto/grove/stack';
+import { TagGroup } from '@valentinvatto/grove/tagGroup';
 
 const genres = [
 	{ id: 'all', label: 'All' },

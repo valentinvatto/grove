@@ -1,5 +1,5 @@
-import { Stack } from '@hurdock/grove/stack';
-import { SegmentedControl } from '@hurdock/grove/segmentedControl';
+import { Stack } from '@valentinvatto/grove/stack';
+import { SegmentedControl } from '@valentinvatto/grove/segmentedControl';
 
 const periods = [
 	{ id: 'day', label: 'Day' },

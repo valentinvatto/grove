@@ -1,5 +1,5 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Checkbox } from '@hurdock/grove/checkbox';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Checkbox } from '@valentinvatto/grove/checkbox';
 
 export default function States() {
 	return (

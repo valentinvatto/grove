@@ -1,4 +1,4 @@
-import { List, ListRow } from '@hurdock/grove/list';
+import { List, ListRow } from '@valentinvatto/grove/list';
 
 export default function States() {
 	return (

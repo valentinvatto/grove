@@ -1,5 +1,5 @@
-import { Button } from '@hurdock/grove/button';
-import { toast, ToastRegion } from '@hurdock/grove/toast';
+import { Button } from '@valentinvatto/grove/button';
+import { toast, ToastRegion } from '@valentinvatto/grove/toast';
 
 export default function WithAction() {
 	const handlePress = () => {

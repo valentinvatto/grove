@@ -1,5 +1,5 @@
-import { Grid } from '@hurdock/grove/grid';
-import { Surface } from '@hurdock/grove/surface';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Surface } from '@valentinvatto/grove/surface';
 
 export default function MinItemWidth() {
 	return (

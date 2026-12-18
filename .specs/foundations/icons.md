@@ -24,7 +24,7 @@ type IconProps = {
 - Stroke width 2, `strokeLinecap="round"`, `strokeLinejoin="round"`, colour `currentColor`.
 - Decorative icon: `aria-hidden="true"`, `focusable="false"`. With `label`: `role="img"` and `aria-label`.
 - `flex-shrink: 0`. No fill.
-- Export `Icon` from `@hurdock/grove/icons` together with a re-export of the Lucide icons the library itself uses, so apps may import them from one place.
+- Export `Icon` from `@valentinvatto/grove/icons` together with a re-export of the Lucide icons the library itself uses, so apps may import them from one place.
 
 ## Sizes
 

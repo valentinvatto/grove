@@ -2,7 +2,7 @@
 
 > **Changed from the original Vinewood specs (18 December 2026, agreed with the owner)**
 >
-> - The library is **Grove**, package `@hurdock/grove`, prefix `gr-`.
+> - The library is **Grove**, package `@valentinvatto/grove`, prefix `gr-`.
 > - The accent is Grove Street green (`#008000`) with white on it, not lime. It is a fill only. A new role, `primaryText` (`#4CC24C`), is the green for text, icons and thin lines, because `#008000` is too dark to read on the dark surfaces. Tooltip text is `canvas`.
 > - The gallery is **Loupe** (`@warstones/loupe`), laid out as its skill says: `<name>.loupe.ts` and `demos/` beside `types.ts`.
 > - `dist/` is built by the release and never committed. The package is published to GitHub Packages by `pnpm ship`.
@@ -50,7 +50,7 @@ dist/                 generated; never edited by hand
 
 - File and folder names are camelCase (`iconButton/`). Fixed names: `index.tsx`, `types.ts`, `style.css`, `package.json`, `README.md`, `*.loupe.ts`.
 - One exported component per file, PascalCase, named exports. Hooks are `useXxx`. Props types live in the folder's `types.ts`.
-- Inside `src/`, import with relative paths. Apps import from `@hurdock/grove` (root: `ThemeProvider`, `useTheme`, `useMediaQuery`, `breakpoints`, `grove`), `@hurdock/grove/theme.css`, `@hurdock/grove/icons`, and `@hurdock/grove/<name>` for each component folder.
+- Inside `src/`, import with relative paths. Apps import from `@valentinvatto/grove` (root: `ThemeProvider`, `useTheme`, `useMediaQuery`, `breakpoints`, `grove`), `@valentinvatto/grove/theme.css`, `@valentinvatto/grove/icons`, and `@valentinvatto/grove/<name>` for each component folder.
 - Name files by role, never `utils.ts` or `helpers.ts`.
 - Library code builds to plain ES modules with `.d.ts` files and source maps; no CSS or asset imports from TypeScript; `react`, React Aria and Lucide stay external.
 - No `prepare` or `postinstall` scripts.

@@ -1,6 +1,6 @@
-import { Link } from '@hurdock/grove/link';
-import { Text } from '@hurdock/grove/text';
-import { Footer } from '@hurdock/grove/footer';
+import { Link } from '@valentinvatto/grove/link';
+import { Text } from '@valentinvatto/grove/text';
+import { Footer } from '@valentinvatto/grove/footer';
 
 export default function Default() {
 	return (

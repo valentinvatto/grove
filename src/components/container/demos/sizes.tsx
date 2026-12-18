@@ -1,7 +1,7 @@
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Surface } from '@hurdock/grove/surface';
-import { Container } from '@hurdock/grove/container';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Surface } from '@valentinvatto/grove/surface';
+import { Container } from '@valentinvatto/grove/container';
 
 export default function Sizes() {
 	return (

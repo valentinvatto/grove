@@ -1,4 +1,4 @@
-import { Pagination } from '@hurdock/grove/pagination';
+import { Pagination } from '@valentinvatto/grove/pagination';
 
 export default function AsLinks() {
 	return (

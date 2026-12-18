@@ -1,5 +1,5 @@
-import { Link } from '@hurdock/grove/link';
-import { Inline } from '@hurdock/grove/inline';
+import { Link } from '@valentinvatto/grove/link';
+import { Inline } from '@valentinvatto/grove/inline';
 
 export default function Standalone() {
 	return (

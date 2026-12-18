@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Button } from '@hurdock/grove/button';
-import { Dialog } from '@hurdock/grove/dialog';
-import { TextField } from '@hurdock/grove/textField';
+import { Button } from '@valentinvatto/grove/button';
+import { Dialog } from '@valentinvatto/grove/dialog';
+import { TextField } from '@valentinvatto/grove/textField';
 
 export default function Default() {
 	const [isOpen, setOpen] = useState(false);

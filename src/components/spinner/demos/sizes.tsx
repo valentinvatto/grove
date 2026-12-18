@@ -1,5 +1,5 @@
-import { Inline } from '@hurdock/grove/inline';
-import { Spinner } from '@hurdock/grove/spinner';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Spinner } from '@valentinvatto/grove/spinner';
 
 export default function Sizes() {
 	return (

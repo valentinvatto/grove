@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Button } from '@hurdock/grove/button';
-import { ConfirmDialog } from '@hurdock/grove/confirmDialog';
+import { Button } from '@valentinvatto/grove/button';
+import { ConfirmDialog } from '@valentinvatto/grove/confirmDialog';
 
 export default function Default() {
 	const [isOpen, setOpen] = useState(false);

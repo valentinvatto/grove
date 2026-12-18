@@ -1,7 +1,7 @@
-import { Card } from '@hurdock/grove/card';
-import { Grid } from '@hurdock/grove/grid';
-import { Badge } from '@hurdock/grove/badge';
-import { Button } from '@hurdock/grove/button';
+import { Card } from '@valentinvatto/grove/card';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Button } from '@valentinvatto/grove/button';
 
 export default function WithoutPicture() {
 	return (

@@ -1,5 +1,5 @@
-import { Button } from '@hurdock/grove/button';
-import { Surface } from '@hurdock/grove/surface';
+import { Button } from '@valentinvatto/grove/button';
+import { Surface } from '@valentinvatto/grove/surface';
 
 export default function FullWidth() {
 	return (

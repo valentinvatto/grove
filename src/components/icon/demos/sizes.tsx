@@ -1,6 +1,6 @@
 import { Car, Music, Play, Radio } from 'lucide-react';
-import { Icon } from '@hurdock/grove/icons';
-import { Inline } from '@hurdock/grove/inline';
+import { Icon } from '@valentinvatto/grove/icons';
+import { Inline } from '@valentinvatto/grove/inline';
 
 export default function Sizes() {
 	return (

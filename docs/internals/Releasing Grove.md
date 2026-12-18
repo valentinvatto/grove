@@ -6,13 +6,13 @@ For whoever looks after Grove. A release is two commands, and GitHub does the re
 
 ## Once, before the first release
 
-1. **Make the repo** `hurdock/grove` on GitHub, empty: no README, no licence, or the first push is refused.
-   The name before the slash matters. GitHub only accepts a package called `@hurdock/...` from the account
-   or organization called `hurdock`.
+1. **Make the repo** `valentinvatto/grove` on GitHub, empty: no README, no licence, or the first push is refused.
+   The name before the slash matters. GitHub only accepts a package called `@valentinvatto/...` from the account
+   or organization called `valentinvatto`.
 2. **Push what's here:**
 
    ```sh
-   git remote add origin https://github.com/hurdock/grove.git
+   git remote add origin https://github.com/valentinvatto/grove.git
    git push -u origin main
    ```
 

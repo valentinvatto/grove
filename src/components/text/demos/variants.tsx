@@ -1,5 +1,5 @@
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
 
 export default function Variants() {
 	return (

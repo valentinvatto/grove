@@ -1,4 +1,4 @@
-import { Radio, RadioGroup } from '@hurdock/grove/radioGroup';
+import { Radio, RadioGroup } from '@valentinvatto/grove/radioGroup';
 
 export default function Default() {
 	return (

@@ -1,9 +1,9 @@
 import { Heart } from 'lucide-react';
 import { covers } from './_pictures';
-import { Card } from '@hurdock/grove/card';
-import { Grid } from '@hurdock/grove/grid';
-import { Image } from '@hurdock/grove/image';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Card } from '@valentinvatto/grove/card';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Image } from '@valentinvatto/grove/image';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 const stations = ['Radio Los Santos', 'K-DST', 'Flash FM'];
 

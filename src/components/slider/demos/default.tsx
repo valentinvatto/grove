@@ -1,6 +1,6 @@
 import { Volume1, Volume2 } from 'lucide-react';
-import { Slider } from '@hurdock/grove/slider';
-import { Container } from '@hurdock/grove/container';
+import { Slider } from '@valentinvatto/grove/slider';
+import { Container } from '@valentinvatto/grove/container';
 
 export default function Default() {
 	return (

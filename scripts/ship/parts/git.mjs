@@ -10,7 +10,9 @@ const GITHUB_REMOTE = /^(?:https:\/\/(?:[^@/]+@)?|ssh:\/\/git@|git@)github\.com[
  */
 export function readRepo() {
 	if (!canRunProgram('git', ['remote', 'get-url', 'origin'])) {
-		throw new Error('This repo has no origin yet. Run: git remote add origin https://github.com/hurdock/grove.git');
+		throw new Error(
+			'This repo has no origin yet. Run: git remote add origin https://github.com/valentinvatto/grove.git'
+		);
 	}
 
 	const match = runGit('remote', 'get-url', 'origin').match(GITHUB_REMOTE);

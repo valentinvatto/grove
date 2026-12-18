@@ -1,7 +1,7 @@
-import { Text } from '@hurdock/grove/text';
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
-import { Popover } from '@hurdock/grove/popover';
+import { Text } from '@valentinvatto/grove/text';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Popover } from '@valentinvatto/grove/popover';
 
 export default function Placements() {
 	return (

@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Sheet } from '@hurdock/grove/sheet';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Checkbox } from '@hurdock/grove/checkbox';
+import { Sheet } from '@valentinvatto/grove/sheet';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Checkbox } from '@valentinvatto/grove/checkbox';
 
 export default function End() {
 	const [isOpen, setOpen] = useState(false);

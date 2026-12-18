@@ -1,5 +1,5 @@
-import { Text } from '@hurdock/grove/text';
-import { NavBar } from '@hurdock/grove/navBar';
+import { Text } from '@valentinvatto/grove/text';
+import { NavBar } from '@valentinvatto/grove/navBar';
 
 const items = Array.from({ length: 20 }, (_, index) => ({
 	id: `page-${index + 1}`,

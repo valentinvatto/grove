@@ -25,13 +25,13 @@ what it's for.
 
 ## Good to know
 
-**Every component has its own address.** You import `Button` from `@hurdock/grove/button`, `NavBar` from
-`@hurdock/grove/navBar`, and so on. Your site only loads what it uses.
+**Every component has its own address.** You import `Button` from `@valentinvatto/grove/button`, `NavBar` from
+`@valentinvatto/grove/navBar`, and so on. Your site only loads what it uses.
 
 **Let your editor help.** Hover over a component or a prop and you'll read what it does. If you forget
 something important, like the name of an icon button, TypeScript tells you before your visitors do.
 
-**Updating later?** Run `pnpm update @hurdock/grove`. What changed is in `CHANGELOG.md`, which also comes
+**Updating later?** Run `pnpm update @valentinvatto/grove`. What changed is in `CHANGELOG.md`, which also comes
 with the package.
 
 **Working on Grove itself?** Start with the README, and

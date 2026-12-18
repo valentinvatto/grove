@@ -1,7 +1,7 @@
 import { covers } from './_pictures';
-import { Card } from '@hurdock/grove/card';
-import { Grid } from '@hurdock/grove/grid';
-import { Image } from '@hurdock/grove/image';
+import { Card } from '@valentinvatto/grove/card';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Image } from '@valentinvatto/grove/image';
 
 export default function States() {
 	const media = <Image src={covers[1] ?? ''} alt="" />;

@@ -1,7 +1,7 @@
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Inline } from '@hurdock/grove/inline';
-import { Divider } from '@hurdock/grove/divider';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Divider } from '@valentinvatto/grove/divider';
 
 export default function Orientations() {
 	return (

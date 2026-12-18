@@ -1,7 +1,7 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Inline } from '@hurdock/grove/inline';
-import { Surface } from '@hurdock/grove/surface';
-import { Skeleton } from '@hurdock/grove/skeleton';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Surface } from '@valentinvatto/grove/surface';
+import { Skeleton } from '@valentinvatto/grove/skeleton';
 
 export default function Shapes() {
 	return (

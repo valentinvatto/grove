@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Trash2 } from 'lucide-react';
-import { Button } from '@hurdock/grove/button';
-import { ConfirmDialog } from '@hurdock/grove/confirmDialog';
+import { Button } from '@valentinvatto/grove/button';
+import { ConfirmDialog } from '@valentinvatto/grove/confirmDialog';
 
 export default function DangerWithLoading() {
 	const [isOpen, setOpen] = useState(false);

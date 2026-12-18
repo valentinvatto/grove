@@ -1,5 +1,5 @@
-import { Badge } from '@hurdock/grove/badge';
-import { Inline } from '@hurdock/grove/inline';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Inline } from '@valentinvatto/grove/inline';
 
 const games = ['Vice City', 'San Andreas', 'Liberty City', 'Los Santos', 'Las Venturas', 'San Fierro', 'Blaine County'];
 

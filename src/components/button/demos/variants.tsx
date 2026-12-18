@@ -1,6 +1,6 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
 
 const variants = ['primary', 'outlined', 'ghost', 'danger'] as const;
 

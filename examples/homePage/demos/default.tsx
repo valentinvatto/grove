@@ -1,20 +1,20 @@
 import { Heart, Play } from 'lucide-react';
-import { Card } from '@hurdock/grove/card';
-import { Grid } from '@hurdock/grove/grid';
-import { Page } from '@hurdock/grove/page';
-import { Text } from '@hurdock/grove/text';
-import { Badge } from '@hurdock/grove/badge';
-import { Stack } from '@hurdock/grove/stack';
-import { Banner } from '@hurdock/grove/banner';
-import { Button } from '@hurdock/grove/button';
-import { Footer } from '@hurdock/grove/footer';
-import { NavBar } from '@hurdock/grove/navBar';
-import { ThemeProvider } from '@hurdock/grove';
-import { Section } from '@hurdock/grove/section';
-import { Accordion } from '@hurdock/grove/accordion';
-import { Container } from '@hurdock/grove/container';
-import { IconButton } from '@hurdock/grove/iconButton';
-import { toast, ToastRegion } from '@hurdock/grove/toast';
+import { Card } from '@valentinvatto/grove/card';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Page } from '@valentinvatto/grove/page';
+import { Text } from '@valentinvatto/grove/text';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Banner } from '@valentinvatto/grove/banner';
+import { Button } from '@valentinvatto/grove/button';
+import { Footer } from '@valentinvatto/grove/footer';
+import { NavBar } from '@valentinvatto/grove/navBar';
+import { ThemeProvider } from '@valentinvatto/grove';
+import { Section } from '@valentinvatto/grove/section';
+import { Accordion } from '@valentinvatto/grove/accordion';
+import { Container } from '@valentinvatto/grove/container';
+import { IconButton } from '@valentinvatto/grove/iconButton';
+import { toast, ToastRegion } from '@valentinvatto/grove/toast';
 
 const city = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
 	<rect width="1600" height="700" fill="darkgreen"/><circle cx="1150" cy="320" r="190" fill="gold"/>

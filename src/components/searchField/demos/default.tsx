@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Container } from '@hurdock/grove/container';
-import { SearchField } from '@hurdock/grove/searchField';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Container } from '@valentinvatto/grove/container';
+import { SearchField } from '@valentinvatto/grove/searchField';
 
 export default function Default() {
 	const [query, setQuery] = useState('');

@@ -1,6 +1,6 @@
-import { Link } from '@hurdock/grove/link';
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
+import { Link } from '@valentinvatto/grove/link';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
 
 export default function InText() {
 	return (

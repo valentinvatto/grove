@@ -1,6 +1,6 @@
-import { Grid } from '@hurdock/grove/grid';
+import { Grid } from '@valentinvatto/grove/grid';
 import { grove, sunset } from './_pictures';
-import { Image } from '@hurdock/grove/image';
+import { Image } from '@valentinvatto/grove/image';
 
 export default function Shapes() {
 	return (

@@ -14,4 +14,4 @@ website needs.
   with a palette of your own.
 - **Components** for layout, text, actions, forms, choices, overlays, feedback, navigation and
   content, each built for phones, big screens, keyboards and screen readers.
-- **Icons** from Lucide, through `@hurdock/grove/icons`.
+- **Icons** from Lucide, through `@valentinvatto/grove/icons`.

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button } from '@hurdock/grove/button';
+import { Button } from '@valentinvatto/grove/button';
 
 export default function Loading() {
 	const [isLoading, setLoading] = useState(false);

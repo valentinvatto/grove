@@ -27,13 +27,13 @@ You need React 19.
 ## How it looks in code
 
 ```tsx
-import '@hurdock/grove/theme.css';
+import '@valentinvatto/grove/theme.css';
 import { Play } from 'lucide-react';
-import { Text } from '@hurdock/grove/text';
-import { ThemeProvider } from '@hurdock/grove';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Container } from '@hurdock/grove/container';
+import { Text } from '@valentinvatto/grove/text';
+import { ThemeProvider } from '@valentinvatto/grove';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Container } from '@valentinvatto/grove/container';
 
 export function App() {
 	return (
@@ -67,18 +67,18 @@ You do that part once per computer:
    holds no secret, so it's fine to commit:
 
    ```text
-   @hurdock:registry=https://npm.pkg.github.com
+   @valentinvatto:registry=https://npm.pkg.github.com
    ```
 
 3. **Install it**, with the icons:
 
    ```bash
-   pnpm add @hurdock/grove lucide-react
+   pnpm add @valentinvatto/grove lucide-react
    ```
 
 Then follow [02 Your first page](docs/02%20Your%20first%20page.md).
 
-Update later with `pnpm update @hurdock/grove`. `CHANGELOG.md` says what changed, and what to do in the
+Update later with `pnpm update @valentinvatto/grove`. `CHANGELOG.md` says what changed, and what to do in the
 rare case that something needs your attention.
 
 ## Docs

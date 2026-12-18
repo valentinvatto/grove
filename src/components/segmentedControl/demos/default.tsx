@@ -1,5 +1,5 @@
 import { LayoutGrid, List } from 'lucide-react';
-import { SegmentedControl } from '@hurdock/grove/segmentedControl';
+import { SegmentedControl } from '@valentinvatto/grove/segmentedControl';
 
 const views = [
 	{ id: 'grid', label: 'Grid', icon: LayoutGrid },

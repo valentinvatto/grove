@@ -1,6 +1,6 @@
 import { Clock, Crown } from 'lucide-react';
-import { Badge } from '@hurdock/grove/badge';
-import { Inline } from '@hurdock/grove/inline';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Inline } from '@valentinvatto/grove/inline';
 
 export default function IconAndDot() {
 	return (

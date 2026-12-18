@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Badge } from '@hurdock/grove/badge';
-import { Table } from '@hurdock/grove/table';
-import type { TableSort } from '@hurdock/grove/table';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Table } from '@valentinvatto/grove/table';
+import type { TableSort } from '@valentinvatto/grove/table';
 
 const servers = [
 	{ id: 'grove', name: 'Grove Street RP', players: 98, isOnline: true },

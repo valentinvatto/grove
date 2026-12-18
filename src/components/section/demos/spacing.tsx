@@ -1,7 +1,7 @@
-import { Text } from '@hurdock/grove/text';
-import { Divider } from '@hurdock/grove/divider';
-import { Section } from '@hurdock/grove/section';
-import { Container } from '@hurdock/grove/container';
+import { Text } from '@valentinvatto/grove/text';
+import { Divider } from '@valentinvatto/grove/divider';
+import { Section } from '@valentinvatto/grove/section';
+import { Container } from '@valentinvatto/grove/container';
 
 export default function Spacing() {
 	return (

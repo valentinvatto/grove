@@ -5,7 +5,7 @@ reformat or reorganize unrelated files.
 
 ## This project
 
-- **Name:** `@hurdock/grove`; the repo is `hurdock/grove` on GitHub.
+- **Name:** `@valentinvatto/grove`; the repo is `valentinvatto/grove` on GitHub.
 - **Product:** Grove, a dark, spacious UI framework: a theme and React components that apps install
   as one built package. Apps never compile it, never write its classes, and never need its tools.
 - **Audience:** developers of websites and tools around Grand Theft Auto. What they build must work

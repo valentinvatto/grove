@@ -1,5 +1,5 @@
-import { Text } from '@hurdock/grove/text';
-import { VisuallyHidden } from '@hurdock/grove/visuallyHidden';
+import { Text } from '@valentinvatto/grove/text';
+import { VisuallyHidden } from '@valentinvatto/grove/visuallyHidden';
 
 export default function Default() {
 	return (

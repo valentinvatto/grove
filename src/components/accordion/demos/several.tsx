@@ -1,5 +1,5 @@
-import { Text } from '@hurdock/grove/text';
-import { Accordion } from '@hurdock/grove/accordion';
+import { Text } from '@valentinvatto/grove/text';
+import { Accordion } from '@valentinvatto/grove/accordion';
 
 const sections = ['Controls', 'Graphics', 'Sound'].map((title) => ({
 	id: title,

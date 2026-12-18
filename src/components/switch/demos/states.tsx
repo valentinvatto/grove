@@ -1,5 +1,5 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Switch } from '@hurdock/grove/switch';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Switch } from '@valentinvatto/grove/switch';
 
 export default function States() {
 	return (

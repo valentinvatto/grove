@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Text } from '@hurdock/grove/text';
-import { Sheet } from '@hurdock/grove/sheet';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
+import { Text } from '@valentinvatto/grove/text';
+import { Sheet } from '@valentinvatto/grove/sheet';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
 
 export default function Bottom() {
 	const [isOpen, setOpen] = useState(false);

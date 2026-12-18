@@ -1,5 +1,5 @@
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
 
 export default function AsLink() {
 	return (

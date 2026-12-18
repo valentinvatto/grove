@@ -1,4 +1,4 @@
-import { Breadcrumbs } from '@hurdock/grove/breadcrumbs';
+import { Breadcrumbs } from '@valentinvatto/grove/breadcrumbs';
 
 export default function Default() {
 	return (

@@ -1,6 +1,6 @@
-import { Grid } from '@hurdock/grove/grid';
-import { Text } from '@hurdock/grove/text';
-import { Surface } from '@hurdock/grove/surface';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Text } from '@valentinvatto/grove/text';
+import { Surface } from '@valentinvatto/grove/surface';
 
 export default function Tones() {
 	return (

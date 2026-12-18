@@ -16,9 +16,9 @@
 		// Demos and tests import the package by name; inside this repo that is the source, so nothing
 		// waits for a build in dist/
 		"paths": {
-			"@hurdock/grove": ["./src/index.ts"],
-			"@hurdock/grove/icons": ["./src/icons.ts"],
-			"@hurdock/grove/*": ["./src/components/*/index.tsx"]
+			"@valentinvatto/grove": ["./src/index.ts"],
+			"@valentinvatto/grove/icons": ["./src/icons.ts"],
+			"@valentinvatto/grove/*": ["./src/components/*/index.tsx"]
 		}
 	},
 	"include": ["src", "examples", "tests", "scripts", ".claude/hooks", "*.mjs", "*.ts"],

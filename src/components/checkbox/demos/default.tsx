@@ -1,4 +1,4 @@
-import { Checkbox } from '@hurdock/grove/checkbox';
+import { Checkbox } from '@valentinvatto/grove/checkbox';
 
 export default function Default() {
 	return (

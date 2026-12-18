@@ -1,7 +1,7 @@
 import { ImageOff } from 'lucide-react';
-import { Grid } from '@hurdock/grove/grid';
-import { Image } from '@hurdock/grove/image';
-import { EmptyState } from '@hurdock/grove/emptyState';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Image } from '@valentinvatto/grove/image';
+import { EmptyState } from '@valentinvatto/grove/emptyState';
 
 export default function Failed() {
 	return (

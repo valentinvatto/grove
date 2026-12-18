@@ -1,6 +1,6 @@
-import { Stack } from '@hurdock/grove/stack';
-import { TextArea } from '@hurdock/grove/textArea';
-import { Container } from '@hurdock/grove/container';
+import { Stack } from '@valentinvatto/grove/stack';
+import { TextArea } from '@valentinvatto/grove/textArea';
+import { Container } from '@valentinvatto/grove/container';
 
 const rules = 'Be kind.\nNo cheats.\nStay in character.\nAsk before you film.\nHave fun.';
 

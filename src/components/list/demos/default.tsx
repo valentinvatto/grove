@@ -1,8 +1,8 @@
 import { Heart } from 'lucide-react';
-import { Badge } from '@hurdock/grove/badge';
-import { Avatar } from '@hurdock/grove/avatar';
-import { List, ListRow } from '@hurdock/grove/list';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Avatar } from '@valentinvatto/grove/avatar';
+import { List, ListRow } from '@valentinvatto/grove/list';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 const servers = [
 	{ id: 'grove', name: 'Grove Street RP', about: 'Roleplay, English', players: '98 of 128' },

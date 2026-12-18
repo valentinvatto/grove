@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Alert } from '@hurdock/grove/alert';
-import { Button } from '@hurdock/grove/button';
+import { Alert } from '@valentinvatto/grove/alert';
+import { Button } from '@valentinvatto/grove/button';
 
 export default function ActionAndDismiss() {
 	const [isShown, setShown] = useState(true);

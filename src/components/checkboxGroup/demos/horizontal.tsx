@@ -1,5 +1,5 @@
-import { Checkbox } from '@hurdock/grove/checkbox';
-import { CheckboxGroup } from '@hurdock/grove/checkboxGroup';
+import { Checkbox } from '@valentinvatto/grove/checkbox';
+import { CheckboxGroup } from '@valentinvatto/grove/checkboxGroup';
 
 export default function Horizontal() {
 	return (

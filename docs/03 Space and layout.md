@@ -16,11 +16,11 @@ close.
 | `Surface` | in a box with a background |
 
 ```tsx
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Badge } from '@hurdock/grove/badge';
-import { Inline } from '@hurdock/grove/inline';
-import { Surface } from '@hurdock/grove/surface';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Badge } from '@valentinvatto/grove/badge';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Surface } from '@valentinvatto/grove/surface';
 
 export function ServerSummary() {
 	return (
@@ -55,8 +55,8 @@ Not sure between two? Take the bigger one. Grove likes room.
 Give one value per width. Each one counts from that width and up:
 
 ```tsx
-import { Card } from '@hurdock/grove/card';
-import { Grid } from '@hurdock/grove/grid';
+import { Card } from '@valentinvatto/grove/card';
+import { Grid } from '@valentinvatto/grove/grid';
 
 export function Tools() {
 	return (

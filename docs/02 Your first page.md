@@ -7,16 +7,16 @@ Copy it, and change the words.
 
 ```tsx
 import { Plus } from 'lucide-react';
-import { Card } from '@hurdock/grove/card';
-import { Grid } from '@hurdock/grove/grid';
-import { Page } from '@hurdock/grove/page';
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Footer } from '@hurdock/grove/footer';
-import { NavBar } from '@hurdock/grove/navBar';
-import { Section } from '@hurdock/grove/section';
-import { Container } from '@hurdock/grove/container';
+import { Card } from '@valentinvatto/grove/card';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Page } from '@valentinvatto/grove/page';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Footer } from '@valentinvatto/grove/footer';
+import { NavBar } from '@valentinvatto/grove/navBar';
+import { Section } from '@valentinvatto/grove/section';
+import { Container } from '@valentinvatto/grove/container';
 
 const links = [
 	{ id: 'home', label: 'Home', href: '/' },

@@ -1,6 +1,6 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Slider } from '@hurdock/grove/slider';
-import { Container } from '@hurdock/grove/container';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Slider } from '@valentinvatto/grove/slider';
+import { Container } from '@valentinvatto/grove/container';
 
 export default function States() {
 	return (

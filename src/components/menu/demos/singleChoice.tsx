@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { Menu } from '@hurdock/grove/menu';
-import { Button } from '@hurdock/grove/button';
+import { Menu } from '@valentinvatto/grove/menu';
+import { Button } from '@valentinvatto/grove/button';
 
 const orders = [
 	{ id: 'players', label: 'Most players' },

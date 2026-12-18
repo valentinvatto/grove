@@ -1,6 +1,6 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Container } from '@hurdock/grove/container';
-import { ProgressBar } from '@hurdock/grove/progressBar';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Container } from '@valentinvatto/grove/container';
+import { ProgressBar } from '@valentinvatto/grove/progressBar';
 
 export default function Default() {
 	return (

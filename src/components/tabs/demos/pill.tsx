@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Tabs } from '@hurdock/grove/tabs';
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
+import { Tabs } from '@valentinvatto/grove/tabs';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
 
 const games = [
 	{ id: 'all', label: 'All' },

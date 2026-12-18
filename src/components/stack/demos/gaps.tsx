@@ -1,7 +1,7 @@
-import { Grid } from '@hurdock/grove/grid';
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Surface } from '@hurdock/grove/surface';
+import { Grid } from '@valentinvatto/grove/grid';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Surface } from '@valentinvatto/grove/surface';
 
 export default function Gaps() {
 	return (

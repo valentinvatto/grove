@@ -2,7 +2,7 @@
 
 Back to [Start here](Start%20here.md)
 
-Import each one from its own address: `NavBar` comes from `@hurdock/grove/navBar`. The gallery (`pnpm loupe`
+Import each one from its own address: `NavBar` comes from `@valentinvatto/grove/navBar`. The gallery (`pnpm loupe`
 in Grove's repo) shows them all live, with every prop and the code to copy.
 
 ## Layout
@@ -105,9 +105,9 @@ in Grove's repo) shows them all live, with every prop and the code to copy.
 
 | Import | From | What it's for |
 | --- | --- | --- |
-| `ThemeProvider` | `@hurdock/grove` | Goes around your whole site, once |
-| `useTheme` | `@hurdock/grove` | The palette in use |
-| `useMediaQuery`, `breakpoints` | `@hurdock/grove` | Asks how wide the screen is, for what CSS can't do |
-| `grove`, `Palette` | `@hurdock/grove` | The default colours, to start [your own](06%20Your%20own%20colours.md) from |
-| `toast` | `@hurdock/grove/toast` | Shows a message from anywhere |
-| the icons Grove uses | `@hurdock/grove/icons` | Every other icon is in `lucide-react` |
+| `ThemeProvider` | `@valentinvatto/grove` | Goes around your whole site, once |
+| `useTheme` | `@valentinvatto/grove` | The palette in use |
+| `useMediaQuery`, `breakpoints` | `@valentinvatto/grove` | Asks how wide the screen is, for what CSS can't do |
+| `grove`, `Palette` | `@valentinvatto/grove` | The default colours, to start [your own](06%20Your%20own%20colours.md) from |
+| `toast` | `@valentinvatto/grove/toast` | Shows a message from anywhere |
+| the icons Grove uses | `@valentinvatto/grove/icons` | Every other icon is in `lucide-react` |

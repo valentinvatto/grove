@@ -1,7 +1,7 @@
 import { Heart, Share2 } from 'lucide-react';
-import { Inline } from '@hurdock/grove/inline';
-import { Tooltip } from '@hurdock/grove/tooltip';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Inline } from '@valentinvatto/grove/inline';
+import { Tooltip } from '@valentinvatto/grove/tooltip';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 export default function Default() {
 	return (

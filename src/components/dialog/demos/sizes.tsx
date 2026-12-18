@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Text } from '@hurdock/grove/text';
-import { Button } from '@hurdock/grove/button';
-import { Dialog } from '@hurdock/grove/dialog';
-import { Inline } from '@hurdock/grove/inline';
+import { Text } from '@valentinvatto/grove/text';
+import { Button } from '@valentinvatto/grove/button';
+import { Dialog } from '@valentinvatto/grove/dialog';
+import { Inline } from '@valentinvatto/grove/inline';
 
 const sizes = ['sm', 'md', 'lg'] as const;
 

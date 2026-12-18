@@ -1,7 +1,7 @@
 import { Play } from 'lucide-react';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
 
 export default function Sizes() {
 	return (

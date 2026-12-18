@@ -19,8 +19,8 @@ Everything that pops up, from the quietest to the loudest. Take the quietest one
 
 ```tsx
 import { Copy, Ellipsis, Trash2 } from 'lucide-react';
-import { Menu } from '@hurdock/grove/menu';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Menu } from '@valentinvatto/grove/menu';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 export function ServerMenu({ onAction }: { onAction: (id: string) => void }) {
 	return (
@@ -43,9 +43,9 @@ You keep whether it's open, and the dialog tells you when it wants to close.
 
 ```tsx
 import { useState } from 'react';
-import { Button } from '@hurdock/grove/button';
-import { toast } from '@hurdock/grove/toast';
-import { ConfirmDialog } from '@hurdock/grove/confirmDialog';
+import { Button } from '@valentinvatto/grove/button';
+import { toast } from '@valentinvatto/grove/toast';
+import { ConfirmDialog } from '@valentinvatto/grove/confirmDialog';
 
 export function DeleteServer() {
 	const [isOpen, setOpen] = useState(false);
@@ -77,8 +77,8 @@ Place `ToastRegion` **once**, inside `ThemeProvider`:
 
 ```tsx
 import type { ReactNode } from 'react';
-import { ThemeProvider } from '@hurdock/grove';
-import { ToastRegion } from '@hurdock/grove/toast';
+import { ThemeProvider } from '@valentinvatto/grove';
+import { ToastRegion } from '@valentinvatto/grove/toast';
 
 export function Root({ children }: { children: ReactNode }) {
 	return (
@@ -93,7 +93,7 @@ export function Root({ children }: { children: ReactNode }) {
 Then call `toast.show` from anywhere, also outside a component:
 
 ```ts
-import { toast } from '@hurdock/grove/toast';
+import { toast } from '@valentinvatto/grove/toast';
 
 toast.show({ title: 'Saved', tone: 'success' });
 toast.show({ title: 'Could not save', description: 'Check your connection.', tone: 'danger' });

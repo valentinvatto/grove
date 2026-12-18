@@ -1,5 +1,5 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Pagination } from '@hurdock/grove/pagination';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Pagination } from '@valentinvatto/grove/pagination';
 
 export default function FirstAndLast() {
 	return (

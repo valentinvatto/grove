@@ -1,7 +1,7 @@
 import { portrait } from './_pictures';
-import { Stack } from '@hurdock/grove/stack';
-import { Avatar } from '@hurdock/grove/avatar';
-import { Inline } from '@hurdock/grove/inline';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Avatar } from '@valentinvatto/grove/avatar';
+import { Inline } from '@valentinvatto/grove/inline';
 
 const sizes = [32, 40, 48, 64, 96] as const;
 

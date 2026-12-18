@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Pagination } from '@hurdock/grove/pagination';
+import { Pagination } from '@valentinvatto/grove/pagination';
 
 export default function Default() {
 	const [page, setPage] = useState(5);

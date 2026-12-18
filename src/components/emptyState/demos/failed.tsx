@@ -1,6 +1,6 @@
 import { WifiOff } from 'lucide-react';
-import { Button } from '@hurdock/grove/button';
-import { EmptyState } from '@hurdock/grove/emptyState';
+import { Button } from '@valentinvatto/grove/button';
+import { EmptyState } from '@valentinvatto/grove/emptyState';
 
 export default function Failed() {
 	return (

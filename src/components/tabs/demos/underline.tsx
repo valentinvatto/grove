@@ -1,6 +1,6 @@
 import { Info, Music, Users } from 'lucide-react';
-import { Tabs } from '@hurdock/grove/tabs';
-import { Text } from '@hurdock/grove/text';
+import { Tabs } from '@valentinvatto/grove/tabs';
+import { Text } from '@valentinvatto/grove/text';
 
 export default function Underline() {
 	return (

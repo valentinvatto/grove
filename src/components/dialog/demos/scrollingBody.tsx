@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Button } from '@hurdock/grove/button';
-import { Dialog } from '@hurdock/grove/dialog';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Button } from '@valentinvatto/grove/button';
+import { Dialog } from '@valentinvatto/grove/dialog';
 
 export default function ScrollingBody() {
 	const [isOpen, setOpen] = useState(false);

@@ -1,6 +1,6 @@
 import { skyline } from './_pictures';
-import { Banner } from '@hurdock/grove/banner';
-import { Button } from '@hurdock/grove/button';
+import { Banner } from '@valentinvatto/grove/banner';
+import { Button } from '@valentinvatto/grove/button';
 
 export default function Centered() {
 	return (

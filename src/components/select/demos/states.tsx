@@ -1,6 +1,6 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Select } from '@hurdock/grove/select';
-import { Container } from '@hurdock/grove/container';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Select } from '@valentinvatto/grove/select';
+import { Container } from '@valentinvatto/grove/container';
 
 const cities = [
 	{ id: 'ls', label: 'Los Santos' },

@@ -1,6 +1,6 @@
-import { Text } from '@hurdock/grove/text';
-import { Stack } from '@hurdock/grove/stack';
-import { Container } from '@hurdock/grove/container';
+import { Text } from '@valentinvatto/grove/text';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Container } from '@valentinvatto/grove/container';
 
 const story =
 	'Five years ago, Carl Johnson left the pressures of life in Los Santos, a city tearing itself apart with ' +

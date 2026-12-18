@@ -12,7 +12,7 @@ save it again: [01 Install it](01%20Install%20it.md), step 1. If Grove is privat
 needs access to it.
 
 **`404 Not Found`**
-Nearly always the same thing in disguise, or the `@hurdock:registry` line is missing from the `.npmrc` next
+Nearly always the same thing in disguise, or the `@valentinvatto:registry` line is missing from the `.npmrc` next
 to your `package.json`.
 
 **It works on your computer, but not on Netlify or Vercel**
@@ -21,7 +21,7 @@ Their computers need a token too. Add it as a secret in their settings.
 ## How it looks
 
 **Everything is plain: no colours, strange fonts**
-The stylesheet isn't loaded. `import '@hurdock/grove/theme.css'` goes at the top of your site, once.
+The stylesheet isn't loaded. `import '@valentinvatto/grove/theme.css'` goes at the top of your site, once.
 
 **The layout is right, but the colours are missing**
 `ThemeProvider` isn't around it. It has to be at the very top, around everything.

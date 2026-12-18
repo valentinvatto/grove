@@ -1,6 +1,6 @@
-import { Text } from '@hurdock/grove/text';
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
+import { Text } from '@valentinvatto/grove/text';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
 
 export default function Justify() {
 	return (

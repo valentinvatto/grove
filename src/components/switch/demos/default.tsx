@@ -1,4 +1,4 @@
-import { Switch } from '@hurdock/grove/switch';
+import { Switch } from '@valentinvatto/grove/switch';
 
 export default function Default() {
 	return (

@@ -1,6 +1,6 @@
 import { Copy, EllipsisVertical, ExternalLink, Pencil, Share2, Trash2 } from 'lucide-react';
-import { Menu } from '@hurdock/grove/menu';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Menu } from '@valentinvatto/grove/menu';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 export default function Default() {
 	return (

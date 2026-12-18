@@ -1,9 +1,9 @@
-import { Page } from '@hurdock/grove/page';
-import { Text } from '@hurdock/grove/text';
-import { Footer } from '@hurdock/grove/footer';
-import { NavBar } from '@hurdock/grove/navBar';
-import { Section } from '@hurdock/grove/section';
-import { Container } from '@hurdock/grove/container';
+import { Page } from '@valentinvatto/grove/page';
+import { Text } from '@valentinvatto/grove/text';
+import { Footer } from '@valentinvatto/grove/footer';
+import { NavBar } from '@valentinvatto/grove/navBar';
+import { Section } from '@valentinvatto/grove/section';
+import { Container } from '@valentinvatto/grove/container';
 
 const links = [
 	{ id: 'home', label: 'Home', href: '#home' },

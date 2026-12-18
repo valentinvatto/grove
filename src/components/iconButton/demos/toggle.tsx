@@ -1,6 +1,6 @@
 import { Heart, Star, Volume2, VolumeX } from 'lucide-react';
-import { Inline } from '@hurdock/grove/inline';
-import { IconButton } from '@hurdock/grove/iconButton';
+import { Inline } from '@valentinvatto/grove/inline';
+import { IconButton } from '@valentinvatto/grove/iconButton';
 
 export default function Toggle() {
 	return (

@@ -1,5 +1,5 @@
-import { Stack } from '@hurdock/grove/stack';
-import { Surface } from '@hurdock/grove/surface';
+import { Stack } from '@valentinvatto/grove/stack';
+import { Surface } from '@valentinvatto/grove/surface';
 
 export default function ResponsiveGap() {
 	return (

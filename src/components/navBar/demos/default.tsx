@@ -1,6 +1,6 @@
-import { Text } from '@hurdock/grove/text';
-import { Button } from '@hurdock/grove/button';
-import { NavBar } from '@hurdock/grove/navBar';
+import { Text } from '@valentinvatto/grove/text';
+import { Button } from '@valentinvatto/grove/button';
+import { NavBar } from '@valentinvatto/grove/navBar';
 
 const items = [
 	{ id: 'home', label: 'Home', href: '#home' },

@@ -1,6 +1,6 @@
-import { Button } from '@hurdock/grove/button';
-import { Inline } from '@hurdock/grove/inline';
-import { toast, ToastRegion } from '@hurdock/grove/toast';
+import { Button } from '@valentinvatto/grove/button';
+import { Inline } from '@valentinvatto/grove/inline';
+import { toast, ToastRegion } from '@valentinvatto/grove/toast';
 
 export default function Tones() {
 	return (

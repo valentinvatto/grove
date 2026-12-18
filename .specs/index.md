@@ -1,6 +1,6 @@
 # Index · what is ready, build order, what is missing
 
-Last updated 17 December 2026. Package name `@hurdock/grove`, CSS prefix `gr-`, custom properties `--gr-`.
+Last updated 17 December 2026. Package name `@valentinvatto/grove`, CSS prefix `gr-`, custom properties `--gr-`.
 
 ## Ready to build
 
