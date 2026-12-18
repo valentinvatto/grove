@@ -1,0 +1,36 @@
+/* Light on dark, so it stands out from the page */
+.gr-tooltip {
+	max-width: 20rem;
+	padding: --spacing(2) --spacing(3);
+	border-radius: var(--radius-card);
+	background: var(--color-ink);
+	box-shadow: 0 1rem 3rem var(--gr-shadow);
+	color: var(--color-canvas);
+	font-size: var(--text-caption);
+	font-weight: 600;
+	line-height: var(--text-caption--line-height);
+	transition: opacity var(--duration-fast) var(--ease-gr);
+}
+
+.gr-tooltip:is([data-entering], [data-exiting]) {
+	opacity: 0;
+}
+
+.gr-tooltip__arrow > svg {
+	display: block;
+	width: --spacing(2);
+	height: --spacing(1);
+	fill: var(--color-ink);
+}
+
+.gr-tooltip__arrow[data-placement='bottom'] > svg {
+	rotate: 180deg;
+}
+
+.gr-tooltip__arrow[data-placement='left'] > svg {
+	rotate: -90deg;
+}
+
+.gr-tooltip__arrow[data-placement='right'] > svg {
+	rotate: 90deg;
+}

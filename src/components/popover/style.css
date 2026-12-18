@@ -1,0 +1,6 @@
+.gr-popover {
+	display: flex;
+	flex-direction: column;
+	min-width: 12rem;
+	max-width: min(24rem, 100vw - 2rem);
+}

@@ -1,0 +1,34 @@
+import { useState } from 'react';
+import { Text } from '@hurdock/grove/text';
+import { Button } from '@hurdock/grove/button';
+import { Dialog } from '@hurdock/grove/dialog';
+import { Inline } from '@hurdock/grove/inline';
+
+const sizes = ['sm', 'md', 'lg'] as const;
+
+export default function Sizes() {
+	const [size, setSize] = useState<(typeof sizes)[number]>('sm');
+	const [isOpen, setOpen] = useState(false);
+
+	return (
+		<>
+			<Inline gap="sm">
+				{sizes.map((option) => (
+					<Button
+						key={option}
+						variant="outlined"
+						onPress={() => {
+							setSize(option);
+							setOpen(true);
+						}}
+					>
+						{option}
+					</Button>
+				))}
+			</Inline>
+			<Dialog isOpen={isOpen} onOpenChange={setOpen} title={`Size ${size}`} size={size}>
+				<Text>On a phone every size is as wide as the screen allows.</Text>
+			</Dialog>
+		</>
+	);
+}

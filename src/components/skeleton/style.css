@@ -1,0 +1,32 @@
+.gr-skeleton {
+	background: linear-gradient(90deg, var(--color-raised) 25%, var(--color-edge) 50%, var(--color-raised) 75%);
+	background-size: 200% 100%;
+	animation: gr-shimmer 1.4s linear infinite;
+}
+
+.gr-skeleton__lines {
+	display: flex;
+	flex-direction: column;
+	gap: --spacing(3);
+	width: 100%;
+}
+
+.gr-skeleton__lines > :last-child:not(:first-child) {
+	width: 60%;
+}
+
+@keyframes gr-shimmer {
+	from {
+		background-position: 200% 0;
+	}
+	to {
+		background-position: 0 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gr-skeleton {
+		background: var(--color-raised);
+		animation: none;
+	}
+}

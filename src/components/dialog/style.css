@@ -1,0 +1,57 @@
+.gr-dialog-scrim {
+	display: grid;
+	place-items: center;
+}
+
+.gr-dialog {
+	--dialog-width: 36rem;
+
+	width: min(100% - 2rem, var(--dialog-width));
+	max-height: calc(100dvh - 4rem);
+	border: 1px solid var(--color-edge);
+	border-radius: var(--radius-dialog);
+	background: var(--color-raised);
+	box-shadow: 0 1rem 3rem var(--gr-shadow);
+	transition: scale var(--duration-slow) var(--ease-gr);
+}
+
+.gr-dialog--sm {
+	--dialog-width: 28rem;
+}
+
+.gr-dialog--lg {
+	--dialog-width: 48rem;
+}
+
+.gr-dialog:is([data-entering], [data-exiting]) {
+	scale: 0.96;
+}
+
+.gr-dialog__panel {
+	max-height: calc(100dvh - 4rem);
+	padding: --spacing(6);
+
+	@variant sm {
+		padding: --spacing(8);
+	}
+}
+
+/* Reversed on phones, so the main button, which comes last, is on top */
+.gr-dialog__footer {
+	display: flex;
+	flex-flow: column-reverse;
+	flex-shrink: 0;
+	gap: --spacing(3);
+	margin-top: --spacing(8);
+
+	@variant sm {
+		flex-flow: row wrap;
+		justify-content: flex-end;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gr-dialog:is([data-entering], [data-exiting]) {
+		scale: none;
+	}
+}

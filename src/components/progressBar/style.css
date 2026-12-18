@@ -1,0 +1,35 @@
+.gr-progress {
+	display: block;
+	border-radius: var(--radius-pill);
+	background: var(--color-edge);
+	overflow: hidden;
+}
+
+/* A full bar moved to the left by what is missing: scaling it would squash its round end */
+.gr-progress__fill {
+	display: block;
+	height: 100%;
+	border-radius: var(--radius-pill);
+	background: var(--color-primary-text);
+	transition: translate var(--duration-base) var(--ease-gr);
+}
+
+.gr-progress__fill--unknown {
+	width: 40%;
+	animation: gr-progress 1.4s linear infinite;
+}
+
+@keyframes gr-progress {
+	from {
+		translate: -100% 0;
+	}
+	to {
+		translate: 250% 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gr-progress__fill--unknown {
+		animation: none;
+	}
+}

@@ -1,0 +1,69 @@
+/* Above dialogs. Only the toasts take presses, never the space around them */
+.gr-toasts {
+	position: fixed;
+	right: --spacing(2);
+	bottom: calc(--spacing(2) + env(safe-area-inset-bottom));
+	left: --spacing(2);
+	z-index: 60;
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+	gap: --spacing(3);
+	outline: none;
+	pointer-events: none;
+
+	@variant sm {
+		right: --spacing(6);
+		bottom: calc(--spacing(6) + env(safe-area-inset-bottom));
+		left: auto;
+		align-items: flex-end;
+	}
+}
+
+.gr-toasts > * {
+	pointer-events: auto;
+}
+
+.gr-toast {
+	--slide: 0 --spacing(4);
+
+	display: flex;
+	align-items: flex-start;
+	gap: --spacing(4);
+	width: min(100%, 26rem);
+	padding: --spacing(4);
+	padding-inline-start: 1.25rem;
+	border: 1px solid var(--color-edge);
+	border-radius: var(--radius-dialog);
+	background: var(--color-raised);
+	box-shadow: 0 1rem 3rem var(--gr-shadow);
+	animation: gr-toast-enter var(--duration-slow) var(--ease-gr);
+
+	@variant sm {
+		--slide: --spacing(8) 0;
+
+		width: 26rem;
+	}
+}
+
+/* The time is LEAVE_MS in queue.ts */
+.gr-toast[data-leaving] {
+	opacity: 0;
+	translate: var(--slide);
+	transition:
+		opacity 220ms var(--ease-gr),
+		translate 220ms var(--ease-gr);
+}
+
+@keyframes gr-toast-enter {
+	from {
+		opacity: 0;
+		translate: var(--slide);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gr-toast {
+		--slide: none;
+	}
+}
