@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 
 // Constants
 const SOURCE = path.resolve('src');
+const RUNS_IN_BROWSER = /^(components\/|provider\/|icons$)/; // Marked for frameworks with server components.
 
 // Functions
 /**
@@ -18,7 +19,7 @@ export async function buildModules() {
 		configFile: false,
 		publicDir: false,
 		logLevel: 'warn',
-		oxc: { jsx: { runtime: 'automatic' } },
+		oxc: { jsx: { runtime: 'automatic', development: false } }, // Otherwise React's slow development calls ship.
 		build: {
 			outDir: 'dist',
 			emptyOutDir: false,
@@ -27,7 +28,12 @@ export async function buildModules() {
 			lib: { entry: listEntries(), formats: ['es'] },
 			rolldownOptions: {
 				external: isPackage,
-				output: { preserveModules: true, preserveModulesRoot: SOURCE, entryFileNames: '[name].js' },
+				output: {
+					preserveModules: true,
+					preserveModulesRoot: SOURCE,
+					entryFileNames: '[name].js',
+					banner: (chunk) => (RUNS_IN_BROWSER.test(chunk.name) ? "'use client';" : ''),
+				},
 			},
 		},
 	});

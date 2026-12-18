@@ -1,0 +1,32 @@
+# A tag vX.Y.Z, made by `pnpm ship`: checks once more, builds dist/ in this fresh checkout and
+# publishes the package to GitHub Packages. GitHub's own token for this run is enough.
+name: Publish
+
+on:
+    push:
+        tags: ['v[0-9]+.[0-9]+.[0-9]+']
+
+permissions:
+    contents: read
+    packages: write
+
+jobs:
+    publish:
+        runs-on: ubuntu-latest
+        timeout-minutes: 20
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  persist-credentials: false
+            - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+              with:
+                  node-version: 22
+                  registry-url: https://npm.pkg.github.com
+            - name: The tag and package.json agree
+              run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+            - run: npm install --global "$(node -p "require('./package.json').packageManager")"
+            - run: pnpm install --frozen-lockfile
+            - run: pnpm check
+            - run: npm publish
+              env:
+                  NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
