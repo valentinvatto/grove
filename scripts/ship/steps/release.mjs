@@ -22,7 +22,7 @@ export function makeRelease({ config, version, commit, repo }) {
 			`--title=${config.releaseName} ${version}`,
 			'--notes-file=-', // Read from the standard input, so no file is written.
 		],
-		notes
+		{ input: notes }
 	).trim();
 
 	return `Released: ${address}\nGitHub is publishing the package now: https://github.com/${repo}/actions`;

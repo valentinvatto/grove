@@ -1,5 +1,5 @@
 import { canRunProgram } from '../../shared/run.mjs';
-import { isTagOnOrigin, listUncommitted, readOriginTip } from '../parts/git.mjs';
+import { isTagOnOrigin, listUncommitted, readOriginTip } from '../../shared/git.mjs';
 import { didChecksPass, isGhInstalled, isLoggedIn, mayRelease } from '../parts/github.mjs';
 
 /** @typedef {import('../types').CheckResult} CheckResult */

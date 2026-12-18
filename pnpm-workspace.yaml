@@ -4,3 +4,5 @@ registries:
     '@warstones': https://gitlab.com/api/v4/projects/89629546/packages/npm/
 allowBuilds:
     '@parcel/watcher': true
+patchedDependencies:
+    '@warstones/loupe@2.0.1': patches/@warstones__loupe@2.0.1.patch
