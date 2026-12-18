@@ -44,7 +44,7 @@ export function Avatar({ src, alt = '', name, size = 40, shape = 'circle' }: Ava
 }
 
 // Internals
-/** "Grove Street Families" gives "GS". The `u` flag keeps an emoji or a rare letter whole. */
+/** "The Night Builders" gives "TN". The `u` flag keeps an emoji or a rare letter whole. */
 function readInitials(name = ''): string {
 	return name
 		.trim()

@@ -5,6 +5,13 @@ site can notice adds its line under **Unreleased**; a release turns them into th
 
 ## Unreleased
 
+## 0.2.1 - 2026-12-18
+
+Nothing to change in your site.
+
+- **Clearer texts.** The README, the package description and the gallery's examples now speak to any
+  multiplayer game website or tool.
+
 ## 0.2.0 - 2026-12-18
 
 - **Your own palette now reaches everything.** Tabs, sliders, selected cards and other parts kept Grove's

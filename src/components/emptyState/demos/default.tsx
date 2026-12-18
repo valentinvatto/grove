@@ -7,8 +7,8 @@ export default function Default() {
 		<EmptyState
 			icon={Heart}
 			title="No favourites yet"
-			description="Press the heart on a station and it shows up here."
-			action={<Button href="#stations">Browse stations</Button>}
+			description="Press the heart on a server and it shows up here."
+			action={<Button href="#servers">Browse servers</Button>}
 		/>
 	);
 }

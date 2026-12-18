@@ -3,22 +3,22 @@ import { Tabs } from '@valentinvatto/grove/tabs';
 import { Text } from '@valentinvatto/grove/text';
 import { Stack } from '@valentinvatto/grove/stack';
 
-const games = [
+const genres = [
 	{ id: 'all', label: 'All' },
-	{ id: 'sa', label: 'San Andreas' },
-	{ id: 'vc', label: 'Vice City' },
-	{ id: 'iv', label: 'Grand Theft Auto IV' },
-	{ id: 'v', label: 'Grand Theft Auto V' },
-	{ id: 'iii', label: 'Grand Theft Auto III' },
+	{ id: 'racing', label: 'Racing' },
+	{ id: 'survival', label: 'Survival' },
+	{ id: 'building', label: 'Building and crafting' },
+	{ id: 'strategy', label: 'Turn-based strategy' },
+	{ id: 'party', label: 'Party games' },
 ];
 
 export default function Pill() {
-	const [game, setGame] = useState('all');
+	const [genre, setGenre] = useState('all');
 
 	return (
 		<Stack gap="lg">
-			<Tabs aria-label="Game" variant="pill" items={games} selectedKey={game} onSelectionChange={setGame} />
-			<Text>Showing: {games.find(({ id }) => id === game)?.label}</Text>
+			<Tabs aria-label="Genre" variant="pill" items={genres} selectedKey={genre} onSelectionChange={setGenre} />
+			<Text>Showing: {genres.find(({ id }) => id === genre)?.label}</Text>
 		</Stack>
 	);
 }

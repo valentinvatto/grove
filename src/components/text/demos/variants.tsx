@@ -5,13 +5,13 @@ export default function Variants() {
 	return (
 		<Stack gap="lg">
 			<Text variant="display" as="p">
-				Display: Grove Street
+				Display: find your game
 			</Text>
 			<Text variant="h1" as="p">
 				Heading 1: home
 			</Text>
 			<Text variant="h2" as="p">
-				Heading 2: radio stations
+				Heading 2: popular games
 			</Text>
 			<Text variant="h3" as="p">
 				Heading 3: servers near you
@@ -21,7 +21,7 @@ export default function Variants() {
 			<Text variant="body">Body: what people read. It is never smaller than it needs to be.</Text>
 			<Text variant="body-sm">Small body: a second line in a card.</Text>
 			<Text variant="label">Label: buttons and fields</Text>
-			<Text variant="caption">Caption: 12 songs, 48 minutes</Text>
+			<Text variant="caption">Caption: 12 servers, 480 players</Text>
 		</Stack>
 	);
 }

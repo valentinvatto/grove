@@ -5,8 +5,8 @@ import { List, ListRow } from '@valentinvatto/grove/list';
 import { IconButton } from '@valentinvatto/grove/iconButton';
 
 const servers = [
-	{ id: 'grove', name: 'Grove Street RP', about: 'Roleplay, English', players: '98 of 128' },
-	{ id: 'racing', name: 'San Fierro Racing', about: 'Racing, German', players: '32 of 32' },
+	{ id: 'oakwood', name: 'Oakwood Survival', about: 'Survival, English', players: '98 of 128' },
+	{ id: 'racing', name: 'Harbour Racing', about: 'Racing, German', players: '32 of 32' },
 ];
 
 export default function Default() {
@@ -23,7 +23,7 @@ export default function Default() {
 					actions={<IconButton icon={Heart} aria-label={`Favourite ${server.name}`} />}
 				/>
 			))}
-			<ListRow title="Las Venturas Casino" description="Opens soon" meta={<Badge tone="info">Soon</Badge>} />
+			<ListRow title="Midnight Arena" description="Opens soon" meta={<Badge tone="info">Soon</Badge>} />
 		</List>
 	);
 }

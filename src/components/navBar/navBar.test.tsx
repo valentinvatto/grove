@@ -9,10 +9,10 @@ describe('NavBar', () => {
 		render(
 			<NavBar
 				brand="Grove"
-				currentId="radio"
+				currentId="servers"
 				items={[
 					{ id: 'home', label: 'Home', href: '#home' },
-					{ id: 'radio', label: 'Radio', href: '#radio' },
+					{ id: 'servers', label: 'Servers', href: '#servers' },
 				]}
 			/>
 		);
@@ -20,7 +20,7 @@ describe('NavBar', () => {
 
 		await userEvent.click(menuButton);
 		const menu = screen.getByRole('dialog', { name: 'Menu' });
-		expect(within(menu).getByRole('link', { name: 'Radio' })).toHaveAttribute('aria-current', 'page');
+		expect(within(menu).getByRole('link', { name: 'Servers' })).toHaveAttribute('aria-current', 'page');
 		expect(await findProblems()).toEqual([]);
 
 		await userEvent.keyboard('{Escape}');

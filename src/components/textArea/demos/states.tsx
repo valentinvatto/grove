@@ -2,7 +2,7 @@ import { Stack } from '@valentinvatto/grove/stack';
 import { TextArea } from '@valentinvatto/grove/textArea';
 import { Container } from '@valentinvatto/grove/container';
 
-const rules = 'Be kind.\nNo cheats.\nStay in character.\nAsk before you film.\nHave fun.';
+const rules = 'Be kind.\nNo cheats.\nPlay fair.\nAsk before you stream.\nHave fun.';
 
 export default function States() {
 	return (

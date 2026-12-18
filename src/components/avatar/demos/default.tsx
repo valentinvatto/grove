@@ -10,12 +10,12 @@ export default function Default() {
 		<Stack gap="lg">
 			<Inline gap="md">
 				{sizes.map((size) => (
-					<Avatar key={size} src={portrait} alt="Carl Johnson" size={size} />
+					<Avatar key={size} src={portrait} alt="Robin Hale" size={size} />
 				))}
 			</Inline>
 			<Inline gap="md">
 				{sizes.map((size) => (
-					<Avatar key={size} name="Carl Johnson" alt="Carl Johnson" size={size} shape="square" />
+					<Avatar key={size} name="Robin Hale" alt="Robin Hale" size={size} shape="square" />
 				))}
 			</Inline>
 			<Inline gap="md">

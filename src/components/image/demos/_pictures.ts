@@ -8,4 +8,4 @@ function drawSunset(sky: string, sun: string, city: string): string {
 }
 
 export const sunset = drawSunset('darkslateblue', 'orange', 'black');
-export const grove = drawSunset('darkgreen', 'gold', 'black');
+export const evening = drawSunset('darkgreen', 'gold', 'black');

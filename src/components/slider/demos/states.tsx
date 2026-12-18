@@ -7,7 +7,7 @@ export default function States() {
 		<Container size="text">
 			<Stack gap="lg">
 				<Slider
-					label="Traffic"
+					label="Brightness"
 					defaultValue={0.5}
 					minValue={0}
 					maxValue={1}

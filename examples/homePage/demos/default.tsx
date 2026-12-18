@@ -27,13 +27,13 @@ const links = [
 	{ id: 'questions', label: 'Questions', href: '#questions' },
 ];
 const servers = [
-	{ name: 'Grove Street RP', about: 'Roleplay in Los Santos, with a friendly crew.', players: 98 },
-	{ name: 'San Fierro Racing', about: 'Street races every evening. Bring your own car.', players: 32 },
-	{ name: 'Las Venturas Casino', about: 'Cards, dice and a very strict dress code.', players: 54 },
+	{ name: 'Oakwood Survival', about: 'Build, trade and make it through the winter.', players: 98 },
+	{ name: 'Harbour Racing', about: 'A new track every evening. Beginners welcome.', players: 32 },
+	{ name: 'Midnight Arena', about: 'Quick matches, five against five.', players: 54 },
 ];
 const questions = [
 	{ id: 'cost', title: 'What does it cost?', content: <Text>Nothing, for players and for servers.</Text> },
-	{ id: 'official', title: 'Is this official?', content: <Text>No. It is made by fans, for fans.</Text> },
+	{ id: 'who', title: 'Who runs this?', content: <Text>A few players, in their free time.</Text> },
 ];
 
 export default function HomePage() {
@@ -42,7 +42,7 @@ export default function HomePage() {
 			<Page
 				header={
 					<NavBar
-						brand={<Text variant="title">Grove Tools</Text>}
+						brand={<Text variant="title">Open Lobby</Text>}
 						items={links}
 						currentId="home"
 						actions={<Button size="sm">Sign in</Button>}
@@ -50,9 +50,9 @@ export default function HomePage() {
 				}
 				footer={
 					<Footer
-						brand={<Text variant="title">Grove Tools</Text>}
+						brand={<Text variant="title">Open Lobby</Text>}
 						links={links}
-						legal="Fan-made. Not affiliated with Rockstar Games or Take-Two Interactive."
+						legal="Made by players, for players."
 					/>
 				}
 			>
@@ -61,7 +61,7 @@ export default function HomePage() {
 						<Banner
 							image={skyline}
 							title="Find your next server"
-							description="The friendliest list of San Andreas servers, checked every minute."
+							description="Small multiplayer servers with room for you, checked every minute."
 							actions={
 								<Button size="lg" startIcon={Play} href="#servers">
 									Start playing

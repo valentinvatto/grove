@@ -1,14 +1,14 @@
 import { Badge } from '@valentinvatto/grove/badge';
 import { Inline } from '@valentinvatto/grove/inline';
 
-const games = ['Vice City', 'San Andreas', 'Liberty City', 'Los Santos', 'Las Venturas', 'San Fierro', 'Blaine County'];
+const genres = ['Racing', 'Survival', 'Building', 'Strategy', 'Puzzle', 'Platformer', 'Role-playing'];
 
 export default function Wrapping() {
 	return (
 		<Inline gap="sm" as="ul">
-			{games.map((game) => (
-				<li key={game}>
-					<Badge>{game}</Badge>
+			{genres.map((genre) => (
+				<li key={genre}>
+					<Badge>{genre}</Badge>
 				</li>
 			))}
 		</Inline>

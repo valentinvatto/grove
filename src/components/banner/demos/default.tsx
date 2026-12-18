@@ -7,15 +7,15 @@ export default function Default() {
 	return (
 		<Banner
 			image={skyline}
-			title="Home, at least it was"
-			description="Every radio station of San Andreas, in your browser."
+			title="Good games, good company"
+			description="Small multiplayer games, right in your browser."
 			actions={
 				<>
 					<Button size="lg" startIcon={Play}>
-						Start listening
+						Start playing
 					</Button>
 					<Button size="lg" variant="outlined">
-						See the stations
+						See the games
 					</Button>
 				</>
 			}

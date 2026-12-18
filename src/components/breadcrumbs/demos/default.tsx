@@ -6,8 +6,8 @@ export default function Default() {
 			items={[
 				{ id: 'home', label: 'Home', href: '#home' },
 				{ id: 'games', label: 'Games', href: '#games' },
-				{ id: 'sa', label: 'San Andreas', href: '#san-andreas' },
-				{ id: 'station', label: 'Radio Los Santos, the whole story' },
+				{ id: 'racing', label: 'Harbour Racing', href: '#harbour-racing' },
+				{ id: 'guide', label: 'Your first race, from start to finish' },
 			]}
 		/>
 	);

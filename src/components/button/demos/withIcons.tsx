@@ -7,7 +7,7 @@ export default function WithIcons() {
 		<Inline gap="sm">
 			<Button startIcon={Play}>Play</Button>
 			<Button variant="outlined" endIcon={ArrowRight}>
-				All stations
+				All games
 			</Button>
 		</Inline>
 	);

@@ -7,19 +7,19 @@ import { Container } from '@valentinvatto/grove/container';
 
 const links = [
 	{ id: 'home', label: 'Home', href: '#home' },
-	{ id: 'tools', label: 'Tools', href: '#tools' },
+	{ id: 'servers', label: 'Servers', href: '#servers' },
 ];
 
 export default function WholePage() {
 	return (
 		<Page
-			header={<NavBar brand={<Text variant="title">Grove Tools</Text>} items={links} currentId="home" />}
-			footer={<Footer links={links} legal="Fan-made. Not affiliated with Rockstar Games." />}
+			header={<NavBar brand={<Text variant="title">Open Lobby</Text>} items={links} currentId="home" />}
+			footer={<Footer links={links} legal="Made by players, for players." />}
 		>
 			<Section aria-labelledby="page-title">
 				<Container>
 					<Text variant="h1" id="page-title">
-						Welcome home
+						Welcome back
 					</Text>
 					<Text>Press Tab once to see the skip link.</Text>
 				</Container>

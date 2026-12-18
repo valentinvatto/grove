@@ -8,10 +8,10 @@ import { Link } from '../components/link';
 import { Dialog } from '../components/dialog';
 import type { Palette } from '../palettes/types';
 
-const VINEWOOD: Palette = {
+const MIDNIGHT: Palette = {
 	...grove,
-	id: 'vinewood',
-	name: 'Vinewood',
+	id: 'midnight',
+	name: 'Midnight',
 	colors: { ...grove.colors, canvas: '#101820' },
 };
 
@@ -29,15 +29,15 @@ describe('ThemeProvider', () => {
 		expect(screen.getByText('Grove')).toBeVisible();
 
 		rerender(
-			<ThemeProvider palette={VINEWOOD}>
+			<ThemeProvider palette={MIDNIGHT}>
 				<PaletteName />
 			</ThemeProvider>
 		);
-		expect(screen.getByText('Vinewood')).toBeVisible();
+		expect(screen.getByText('Midnight')).toBeVisible();
 	});
 
 	it('gives the page behind it the same canvas, and takes it back when it goes', () => {
-		const { unmount } = render(<ThemeProvider palette={VINEWOOD}>Hi</ThemeProvider>);
+		const { unmount } = render(<ThemeProvider palette={MIDNIGHT}>Hi</ThemeProvider>);
 		expect(document.documentElement.style.getPropertyValue('--gr-canvas')).toBe('#101820');
 
 		unmount();
@@ -46,7 +46,7 @@ describe('ThemeProvider', () => {
 
 	it('opens dialogs inside its root, where they get the palette', () => {
 		render(
-			<ThemeProvider palette={VINEWOOD}>
+			<ThemeProvider palette={MIDNIGHT}>
 				<Dialog isOpen onOpenChange={() => {}} title="Rules" />
 			</ThemeProvider>
 		);

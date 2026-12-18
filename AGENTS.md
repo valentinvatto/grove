@@ -8,7 +8,9 @@ reformat or reorganize unrelated files.
 - **Name:** `@valentinvatto/grove`; the repo is `valentinvatto/grove` on GitHub.
 - **Product:** Grove, a UI framework: a theme and React components that apps install as one built
   package. Apps never compile it and never write its classes.
-- **Audience:** developers of websites and tools around Grand Theft Auto.
+- **Audience:** developers of websites and tools for games, above all small multiplayer ones.
+- **Name and voice:** named after Grove Street in Grand Theft Auto: San Andreas, which the README tells.
+  Everything else (gallery, demos, tests) uses made-up games and servers, never a real game's names.
 - **Scope:** one look, dark only, one responsive flavour. Only what several sites need; an app's own
   features never belong here.
 
@@ -28,6 +30,7 @@ src/
 examples/         whole screens for the gallery, never shipped
 scripts/          repo-wide commands run from the root
 tests/            checks across the whole repo
+assets/           the logos, for the README and wherever Grove is shown; never shipped
 patches/          our changes to installed packages, applied by pnpm
 ```
 

@@ -4,7 +4,7 @@ import { toast, ToastRegion } from '@valentinvatto/grove/toast';
 export default function WithAction() {
 	const handlePress = () => {
 		toast.show({
-			title: 'Station removed',
+			title: 'Server removed',
 			action: { label: 'Undo', onPress: () => toast.show({ title: 'It is back', tone: 'success' }) },
 		});
 	};
@@ -12,7 +12,7 @@ export default function WithAction() {
 	return (
 		<>
 			<Button variant="outlined" onPress={handlePress}>
-				Remove the station
+				Remove the server
 			</Button>
 			<ToastRegion />
 		</>

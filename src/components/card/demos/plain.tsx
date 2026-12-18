@@ -7,18 +7,18 @@ import { Badge } from '@valentinvatto/grove/badge';
 import { Image } from '@valentinvatto/grove/image';
 import { IconButton } from '@valentinvatto/grove/iconButton';
 
-const stations = [
-	{ name: 'Radio Los Santos', genre: 'Hip hop' },
-	{ name: 'K-DST', genre: 'Classic rock' },
-	{ name: 'Flash FM', genre: '80s pop' },
+const games = [
+	{ name: 'Harbour Racing', genre: 'Racing' },
+	{ name: 'Midnight Arena', genre: 'Action' },
+	{ name: 'Island Builders', genre: 'Building' },
 ];
 
 export default function Plain() {
-	const [playing, setPlaying] = useState('K-DST');
+	const [playing, setPlaying] = useState('Midnight Arena');
 
 	return (
 		<Grid columns={{ base: 2, sm: 3 }} gap={{ base: 'md', md: 'lg' }} as="ul">
-			{stations.map(({ name, genre }, index) => (
+			{games.map(({ name, genre }, index) => (
 				<li key={name}>
 					<Card
 						variant="plain"

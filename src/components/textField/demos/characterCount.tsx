@@ -4,14 +4,14 @@ import { Container } from '@valentinvatto/grove/container';
 import { TextField } from '@valentinvatto/grove/textField';
 
 export default function CharacterCount() {
-	const [tag, setTag] = useState('Grove Street Families');
+	const [tag, setTag] = useState('The Night Builders');
 
 	return (
 		<Container size="text">
 			<Stack gap="lg">
-				<TextField label="Motto" maxLength={80} defaultValue="Grove Street for life" />
+				<TextField label="Motto" maxLength={80} defaultValue="One more round" />
 				<TextField
-					label="Crew tag"
+					label="Team tag"
 					maxLength={12}
 					value={tag}
 					onChange={setTag}

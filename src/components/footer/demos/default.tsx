@@ -5,13 +5,13 @@ import { Footer } from '@valentinvatto/grove/footer';
 export default function Default() {
 	return (
 		<Footer
-			brand={<Text variant="title">Grove Tools</Text>}
+			brand={<Text variant="title">Open Lobby</Text>}
 			links={[
 				{ id: 'about', label: 'About', href: '#about' },
 				{ id: 'privacy', label: 'Privacy', href: '#privacy' },
 				{ id: 'imprint', label: 'Imprint', href: '#imprint' },
 			]}
-			legal="Fan-made. Not affiliated with Rockstar Games or Take-Two Interactive."
+			legal="Made by players, for players."
 		>
 			<Link href="https://example.com" isExternal isStandalone>
 				Discord

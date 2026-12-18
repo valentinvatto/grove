@@ -9,11 +9,11 @@ export default function Orientations() {
 			<Text>Above the line</Text>
 			<Divider />
 			<Inline gap="md" align="stretch">
-				<Text>Pop</Text>
+				<Text>Racing</Text>
 				<Divider orientation="vertical" />
-				<Text>Rock</Text>
+				<Text>Survival</Text>
 				<Divider orientation="vertical" />
-				<Text>Country</Text>
+				<Text>Building</Text>
 			</Inline>
 		</Stack>
 	);

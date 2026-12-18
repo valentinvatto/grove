@@ -24,9 +24,9 @@ export default function End() {
 				}
 			>
 				<Stack gap="xs">
-					<Checkbox defaultSelected>Roleplay</Checkbox>
+					<Checkbox defaultSelected>Survival</Checkbox>
 					<Checkbox>Racing</Checkbox>
-					<Checkbox>Deathmatch</Checkbox>
+					<Checkbox>Building</Checkbox>
 				</Stack>
 			</Sheet>
 		</>

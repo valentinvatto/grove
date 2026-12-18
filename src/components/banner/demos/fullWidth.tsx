@@ -15,17 +15,17 @@ export default function FullWidth() {
 				size="md"
 				image={skyline}
 				narrowImage={tallSkyline}
-				title="Every city. Every station."
-				description="The radio of Los Santos, Liberty City and Vice City."
+				title="Small servers. Big evenings."
+				description="Find a game, bring your friends and play tonight."
 				actions={
 					<Button size="lg" startIcon={Play}>
-						Start listening
+						Start playing
 					</Button>
 				}
 			/>
 			<Section spacing="md">
 				<Container>
-					<Text variant="h2">Find your frequency</Text>
+					<Text variant="h2">Find your server</Text>
 				</Container>
 			</Section>
 		</Page>

@@ -13,9 +13,9 @@ const questions = [
 		content: <Text>Sign in, press Add a server and give its address. It shows up within a minute.</Text>,
 	},
 	{
-		id: 'official',
-		title: 'Is this official?',
-		content: <Text>No. It is made by fans and has no ties to Rockstar Games.</Text>,
+		id: 'who',
+		title: 'Who runs this?',
+		content: <Text>A few players, in their free time.</Text>,
 	},
 ];
 

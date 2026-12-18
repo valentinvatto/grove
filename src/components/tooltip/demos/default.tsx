@@ -9,8 +9,8 @@ export default function Default() {
 			<Tooltip content="Add to favourites">
 				<IconButton icon={Heart} variant="outlined" aria-label="Add to favourites" />
 			</Tooltip>
-			<Tooltip content="Share this station">
-				<IconButton icon={Share2} variant="outlined" aria-label="Share this station" />
+			<Tooltip content="Share this server">
+				<IconButton icon={Share2} variant="outlined" aria-label="Share this server" />
 			</Tooltip>
 		</Inline>
 	);

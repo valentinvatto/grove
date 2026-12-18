@@ -5,14 +5,14 @@ import { NavBar } from '@valentinvatto/grove/navBar';
 const items = [
 	{ id: 'home', label: 'Home', href: '#home' },
 	{ id: 'servers', label: 'Servers', href: '#servers' },
-	{ id: 'radio', label: 'Radio', href: '#radio' },
+	{ id: 'games', label: 'Games', href: '#games' },
 	{ id: 'about', label: 'About', href: '#about' },
 ];
 
 export default function Default() {
 	return (
 		<NavBar
-			brand={<Text variant="title">Grove Tools</Text>}
+			brand={<Text variant="title">Open Lobby</Text>}
 			items={items}
 			currentId="servers"
 			actions={<Button size="sm">Sign in</Button>}

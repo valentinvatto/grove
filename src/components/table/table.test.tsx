@@ -7,7 +7,7 @@ const COLUMNS = [
 	{ id: 'name', header: 'Server', isSortable: true },
 	{ id: 'players', header: 'Players' },
 ];
-const ROWS = [{ id: 'grove', name: 'Grove Street', players: 98 }];
+const ROWS = [{ id: 'oakwood', name: 'Oakwood', players: 98 }];
 
 describe('Table', () => {
 	it('asks the app to sort, and reports the pressed row', async () => {
@@ -27,8 +27,8 @@ describe('Table', () => {
 		await userEvent.click(screen.getByRole('columnheader', { name: 'Server' }));
 		expect(handleSort).toHaveBeenCalledWith({ column: 'name', direction: 'ascending' });
 
-		await userEvent.click(screen.getByRole('rowheader', { name: 'Grove Street' }));
-		expect(handleRow).toHaveBeenCalledWith('grove');
+		await userEvent.click(screen.getByRole('rowheader', { name: 'Oakwood' }));
+		expect(handleRow).toHaveBeenCalledWith('oakwood');
 	});
 
 	it('is busy while it loads', () => {

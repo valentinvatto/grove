@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { TagGroup } from '@valentinvatto/grove/tagGroup';
 
 export default function RemoveAndAdd() {
-	const [tags, setTags] = useState(['Roleplay', 'Racing', 'English']);
+	const [tags, setTags] = useState(['Survival', 'Racing', 'English']);
 
 	return (
 		<TagGroup

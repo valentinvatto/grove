@@ -4,22 +4,22 @@ import { render, screen } from '@testing-library/react';
 import { Select } from '.';
 import { findProblems } from '../../../tests/findProblems';
 
-const CITIES = [
-	{ id: 'ls', label: 'Los Santos' },
-	{ id: 'sf', label: 'San Fierro', description: 'By the bay' },
+const REGIONS = [
+	{ id: 'eu', label: 'Europe' },
+	{ id: 'na', label: 'North America', description: 'East coast' },
 ];
 
 describe('Select', () => {
 	it('reports the chosen id and shows its label', async () => {
 		const handleChange = vi.fn();
-		render(<Select label="City" items={CITIES} onSelectionChange={handleChange} />);
+		render(<Select label="Region" items={REGIONS} onSelectionChange={handleChange} />);
 
-		await userEvent.click(screen.getByRole('button', { name: /City/ }));
+		await userEvent.click(screen.getByRole('button', { name: /Region/ }));
 		expect(await findProblems()).toEqual([]);
 
-		await userEvent.click(screen.getByRole('option', { name: 'San Fierro' }));
-		expect(handleChange).toHaveBeenCalledWith('sf');
-		const button = screen.getByRole('button', { name: /San Fierro/ });
-		expect(button).not.toHaveTextContent('By the bay'); // Only in the list
+		await userEvent.click(screen.getByRole('option', { name: 'North America' }));
+		expect(handleChange).toHaveBeenCalledWith('na');
+		const button = screen.getByRole('button', { name: /North America/ });
+		expect(button).not.toHaveTextContent('East coast'); // Only in the list
 	});
 });

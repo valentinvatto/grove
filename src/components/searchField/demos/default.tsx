@@ -10,7 +10,7 @@ export default function Default() {
 	return (
 		<Container size="text">
 			<Stack gap="sm">
-				<SearchField aria-label="Search stations" placeholder="Search stations" onChange={setQuery} />
+				<SearchField aria-label="Search servers" placeholder="Search servers" onChange={setQuery} />
 				<Text variant="caption">{query ? `Searching for "${query}"` : 'Type something'}</Text>
 			</Stack>
 		</Container>

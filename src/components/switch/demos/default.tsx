@@ -2,8 +2,8 @@ import { Switch } from '@valentinvatto/grove/switch';
 
 export default function Default() {
 	return (
-		<Switch defaultSelected description="Plays the next song by itself.">
-			Autoplay
+		<Switch defaultSelected description="Starts the next match by itself.">
+			Keep playing
 		</Switch>
 	);
 }
