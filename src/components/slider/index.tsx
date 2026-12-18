@@ -5,7 +5,6 @@ import { classNames } from '../../lib/classNames';
 
 export type { SliderProps } from './types';
 
-/** Picks a number in a range, such as a volume, by dragging or with the arrow keys. */
 export function Slider({ label, hideLabel = false, showValue = true, startIcon, endIcon, ...slider }: SliderProps) {
 	return (
 		<AriaSlider {...slider} className="gr-slider">

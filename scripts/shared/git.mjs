@@ -1,4 +1,4 @@
-import { canRunProgram, runProgram } from '../../shared/run.mjs';
+import { canRunProgram, runProgram } from './run.mjs';
 
 // Constants
 const GITHUB_REMOTE = /^(?:https:\/\/(?:[^@/]+@)?|ssh:\/\/git@|git@)github\.com[/:](.+?\/.+?)(?:\.git)?\/?$/;
@@ -56,11 +56,10 @@ export function isTagOnOrigin(tag) {
 	return runGit('ls-remote', 'origin', `refs/tags/${tag}`) !== '';
 }
 
-// Internals
 /**
  * @param {...string} args
  * @returns {string}
  */
-function runGit(...args) {
+export function runGit(...args) {
 	return runProgram('git', args).trimEnd();
 }

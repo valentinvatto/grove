@@ -21,7 +21,6 @@ const SIZE = {
 	lg: 'min-h-control-lg px-8 text-label',
 };
 
-/** Triggers an action, or navigates when it has an `href`. */
 export function Button({
 	variant = 'primary',
 	size = 'md',

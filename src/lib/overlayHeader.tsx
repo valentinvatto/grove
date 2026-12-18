@@ -12,7 +12,6 @@ type OverlayHeaderProps = {
 	onClose?: () => void;
 };
 
-/** The top of a dialog or a sheet: its title, its description and the close button. */
 export function OverlayHeader({
 	title,
 	titleId,

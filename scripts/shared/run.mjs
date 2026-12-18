@@ -2,15 +2,20 @@ import { execFileSync } from 'node:child_process';
 
 // Functions
 /**
- * Runs a program and returns what it printed. `input` is what it reads from its standard input.
+ * Returns what the program printed. `input` is what it reads from its standard input.
  * @param {string} program
  * @param {string[]} args
- * @param {string} [input]
+ * @param {{ input?: string, env?: Record<string, string> }} [options]
  * @returns {string}
  */
-export function runProgram(program, args, input) {
+export function runProgram(program, args, { input, env } = {}) {
 	try {
-		return execFileSync(program, args, { encoding: 'utf8', input, stdio: ['pipe', 'pipe', 'pipe'] });
+		return execFileSync(program, args, {
+			encoding: 'utf8',
+			input,
+			env: { ...process.env, ...env },
+			stdio: ['pipe', 'pipe', 'pipe'],
+		});
 	} catch (error) {
 		const failure = /** @type {Error & { stderr?: string }} */ (error);
 		throw new Error(`${program} ${args[0]} failed: ${failure.stderr?.trim() || failure.message}`, { cause: error });
@@ -18,7 +23,6 @@ export function runProgram(program, args, input) {
 }
 
 /**
- * For a check: whether the program succeeded, never an exception.
  * @param {string} program
  * @param {string[]} args
  * @returns {boolean}

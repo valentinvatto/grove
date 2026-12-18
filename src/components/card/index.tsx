@@ -9,7 +9,6 @@ export type { CardProps } from './types';
 const MEDIA = '*:aspect-auto *:size-full *:rounded-none *:border-0'; // The card shapes the picture itself
 const ASPECT = { '1/1': 'aspect-square', '4/3': 'aspect-4/3', '16/9': 'aspect-16/9' };
 
-/** A block for one thing in a grid: a picture, a title, some text and its actions. */
 export function Card({
 	media,
 	mediaAspect = '1/1',

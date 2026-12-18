@@ -7,7 +7,6 @@ import { classNames } from '../../lib/classNames';
 
 export type { TagGroupProps, TagItem } from './types';
 
-/** Filter chips to choose from, or tags that can be removed. The arrow keys move between them. */
 export function TagGroup({
 	'aria-label': ariaLabel,
 	items,

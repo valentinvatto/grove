@@ -4,7 +4,6 @@ import type { EmptyStateProps } from './types';
 
 export type { EmptyStateProps } from './types';
 
-/** Says why there is nothing here, and what to do about it. */
 export function EmptyState({ icon, title, description, action, tone = 'neutral', headingLevel = 2 }: EmptyStateProps) {
 	return (
 		<div className="flex flex-col items-center gap-4 px-6 py-12 text-center md:py-16">

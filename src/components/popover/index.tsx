@@ -3,7 +3,6 @@ import type { PopoverProps } from './types';
 
 export type { PopoverProps } from './types';
 
-/** A floating panel with any content, attached to what opened it. It leaves the page usable. */
 export function Popover({
 	trigger,
 	'aria-label': ariaLabel,

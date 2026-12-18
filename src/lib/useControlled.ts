@@ -1,6 +1,5 @@
 import { useState } from 'react';
 
-/** Keeps a value that the app may control with `value`, or leave to the component. */
 export function useControlled<T>(
 	value: T | undefined,
 	defaultValue: T,

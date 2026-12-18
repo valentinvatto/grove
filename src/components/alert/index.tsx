@@ -10,7 +10,6 @@ export type { AlertProps } from './types';
 // Constants
 const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex="0"]';
 
-/** A message that stays in the page or form it is about. For a brief one, use `toast`. */
 export function Alert({ tone = 'info', title, children, action, onDismiss, icon }: AlertProps) {
 	// State
 	const rootRef = useRef<HTMLDivElement>(null);

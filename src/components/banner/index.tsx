@@ -4,7 +4,6 @@ import { useImageStatus } from '../../lib/useImageStatus';
 
 export type { BannerProps } from './types';
 
-/** A wide picture with a title, text and actions over it, for the top of a page or a promotion. */
 export function Banner({
 	image,
 	imageAlt = '',

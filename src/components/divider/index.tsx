@@ -9,7 +9,6 @@ const LINE = {
 	vertical: 'h-auto w-px self-stretch bg-edge',
 };
 
-/** A quiet line between two groups of content. */
 export function Divider({ orientation = 'horizontal' }: DividerProps) {
 	return <Separator orientation={orientation} className={LINE[orientation]} />;
 }

@@ -12,7 +12,6 @@ const STEPPER =
 	'text-ink transition-colors data-hovered:bg-raised data-pressed:bg-edge data-disabled:cursor-not-allowed ' +
 	'data-disabled:border-edge data-disabled:text-ink-disabled';
 
-/** A number with buttons to lower and raise it. It keeps to its limits by itself. */
 export function NumberField({ label, description, errorMessage, isOptional, size = 'md', ...field }: NumberFieldProps) {
 	return (
 		<AriaNumberField {...field} className={FIELD_STACK}>

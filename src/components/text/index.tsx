@@ -21,7 +21,6 @@ const TONES = { ink: 'text-ink', soft: 'text-ink-soft', muted: 'text-ink-muted' 
 const ALIGN = { start: 'text-start', center: 'text-center', end: 'text-end' };
 const CLAMP = { 1: 'block truncate', 2: 'line-clamp-2', 3: 'line-clamp-3' };
 
-/** Every text style in one component, so a size is never typed by hand. */
 export function Text({ variant = 'body', tone, as, align, truncate, id, children }: TextProps) {
 	const style = VARIANTS[variant];
 	const Element = as ?? style.element;

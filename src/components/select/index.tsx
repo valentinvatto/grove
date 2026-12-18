@@ -7,7 +7,6 @@ import { FIELD_STACK, FieldHeader, FieldMessage, fieldClasses } from '../../lib/
 
 export type { SelectItem, SelectOwnProps, SelectProps } from './types';
 
-/** Picks one option from a list. Typing jumps to a match, and forms submit the option's `id`. */
 export function Select({
 	label,
 	description,

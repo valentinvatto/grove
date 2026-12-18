@@ -115,5 +115,5 @@
 			}
 		}
 	],
-	"ignorePatterns": ["**/dist/**", "**/dist-loupe/**", "**/node_modules/**", ".specs/**"]
+	"ignorePatterns": ["**/dist/**", "**/dist-loupe/**", "**/node_modules/**"]
 }

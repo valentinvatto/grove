@@ -5,7 +5,6 @@ import { OverlayHeader } from '../../lib/overlayHeader';
 
 export type { DialogProps } from './types';
 
-/** A window over the page that asks for attention or input. It keeps the focus until it closes. */
 export function Dialog({
 	isOpen,
 	onOpenChange,

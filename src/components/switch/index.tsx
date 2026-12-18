@@ -5,7 +5,6 @@ import { ChoiceDescription } from '../../lib/choiceParts';
 
 export type { SwitchProps } from './types';
 
-/** Turns one setting on or off at once, with no form to submit. */
 export function Switch({ children, description, ...field }: SwitchProps) {
 	return (
 		<SwitchField {...field} className="flex flex-col">

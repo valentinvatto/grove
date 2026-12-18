@@ -17,7 +17,6 @@ export type { IconButtonProps, IconButtonSize } from './types';
 // Constants
 const SIZE = { sm: 'size-control-sm', md: 'size-control-md', lg: 'size-control-lg' };
 
-/** A button that shows only an icon: close, play, menu. It is a toggle when given a selection. */
 export function IconButton({
 	icon,
 	'aria-label': ariaLabel,

@@ -1,6 +1,6 @@
 {
 	"name": "@valentinvatto/grove",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"license": "UNLICENSED",
 	"type": "module",
 	"description": "Grove: a dark, spacious React component library for GTA tools websites",
@@ -35,13 +35,13 @@
 	},
 	"files": [
 		"dist",
-		"docs",
 		"CHANGELOG.md"
 	],
 	"scripts": {
 		"dev": "node scripts/dev/index.mjs",
 		"build": "node scripts/build/index.mjs",
 		"loupe": "pnpm dev",
+		"loupe:deploy": "node scripts/gallery/index.mjs",
 		"loupe:build": "node scripts/build/index.mjs theme && loupe build",
 		"lint": "oxlint --type-aware --deny-warnings",
 		"format": "prettier --write .",

@@ -14,10 +14,6 @@ import type { ThemeProviderProps } from './types';
 // Constants
 const CANVAS = '--gr-canvas';
 
-/**
- * Sets the palette for everything inside it, once, at the root of an app. The colours are an inline
- * style, so server-rendered pages never flash.
- */
 export function ThemeProvider({
 	palette = DEFAULT_PALETTE,
 	className,
@@ -47,6 +43,7 @@ export function ThemeProvider({
 		<ThemeContext value={value}>
 			{/* Dialogs, menus and toasts open inside the root, where they inherit the palette */}
 			<UNSAFE_PortalProvider getContainer={getContainer}>
+				{/* An inline style, so a server-rendered page never flashes */}
 				<div ref={rootRef} className={classNames('gr-root', className)} style={paletteToCssVars(palette)}>
 					{navigate ? (
 						<RouterProvider navigate={navigate} useHref={useHref}>

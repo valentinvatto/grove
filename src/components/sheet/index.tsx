@@ -5,7 +5,6 @@ import { OverlayHeader } from '../../lib/overlayHeader';
 
 export type { SheetProps } from './types';
 
-/** A panel that slides in from the bottom or the side and keeps the focus until it closes. */
 export function Sheet({
 	isOpen,
 	onOpenChange,

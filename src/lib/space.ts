@@ -67,7 +67,6 @@ const GAPS: Record<Breakpoint, Record<Space, string>> = {
 	},
 };
 
-/** The gap classes of a spacing name, or of one per breakpoint. */
 export function gapClasses(gap: Responsive<Space>): string {
 	return responsiveClasses(gap, GAPS);
 }

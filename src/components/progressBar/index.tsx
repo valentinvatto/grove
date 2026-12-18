@@ -4,7 +4,6 @@ import { classNames } from '../../lib/classNames';
 
 export type { ProgressBarProps } from './types';
 
-/** How far along something is. */
 export function ProgressBar({
 	label,
 	hideLabel = false,

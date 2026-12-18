@@ -5,10 +5,6 @@ import type { SegmentedControlProps } from './types';
 
 export type { SegmentedControlItem, SegmentedControlProps } from './types';
 
-/**
- * Picks one of a few short options that change a view or a setting. One is always chosen, and the
- * arrow keys move and choose, as in a radio group, which is what it is to screen readers.
- */
 export function SegmentedControl({
 	'aria-label': ariaLabel,
 	items,
@@ -19,6 +15,7 @@ export function SegmentedControl({
 	size = 'md',
 	isDisabled,
 }: SegmentedControlProps) {
+	// One option is always chosen, so to screen readers this is a radio group, not a row of toggles
 	return (
 		<RadioGroup
 			aria-label={ariaLabel}

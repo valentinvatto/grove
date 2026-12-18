@@ -6,7 +6,6 @@ import { FIELD_STACK, FieldCount, FieldHeader, FieldMessage, fieldClasses } from
 
 export type { TextAreaOwnProps, TextAreaProps } from './types';
 
-/** Several lines of text. It grows with what is typed, then scrolls. */
 export function TextArea({
 	label,
 	description,

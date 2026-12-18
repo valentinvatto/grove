@@ -6,7 +6,6 @@ import { FIELD_STACK, FieldCount, FieldHeader, FieldMessage, fieldClasses } from
 
 export type { TextFieldOwnProps, TextFieldProps } from './types';
 
-/** One line of text, with its label, hint and error message. */
 export function TextField({
 	label,
 	description,

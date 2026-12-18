@@ -9,7 +9,6 @@ export type { LinkProps } from './types';
 // Constants
 const TONE = { primary: 'text-primary-text', ink: 'text-ink' };
 
-/** Text that navigates. It takes the size of the text around it and is always underlined. */
 export function Link({
 	href,
 	isExternal = false,

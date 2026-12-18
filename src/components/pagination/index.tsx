@@ -16,7 +16,6 @@ import type { PaginationProps } from './types';
 
 export type { PaginationProps } from './types';
 
-/** Moves between the pages of a long list. Phones get previous, next and "Page 3 of 12". */
 export function Pagination({
 	page,
 	pageCount,
@@ -68,7 +67,6 @@ type PageControlProps = Pick<PaginationProps, 'onPageChange' | 'getHref'> & {
 	children: ReactNode;
 };
 
-/** One square of the row: a button, or a link when the app gives addresses. */
 function PageControl({ page, current, label, isDisabled, onPageChange, getHref, children }: PageControlProps) {
 	const isCurrent = page === current;
 	const props = {

@@ -3,7 +3,8 @@ import { Skeleton } from '.';
 
 export default defineLoupe({
 	title: 'Skeleton',
-	description: 'Holds the place of content that is loading.',
+	description:
+		'Holds the place of content that is loading. Screen readers skip it, so mark what is loading with aria-busy.',
 	category: 'Feedback',
 	component: Skeleton,
 	props: {
