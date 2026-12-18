@@ -5,6 +5,16 @@ site can notice adds its line under **Unreleased**; a release turns them into th
 
 ## Unreleased
 
+- **Your own palette now reaches everything.** Tabs, sliders, selected cards and other parts kept Grove's
+  green whatever palette you passed to `ThemeProvider`. If you copied your colours to `:root` to get
+  around that, you can remove it.
+- **`Banner` can fill the width of the page** with `fullWidth`, its text in line with your `Container`.
+  Place it outside one.
+- **`Banner` can show another picture on narrow screens** with `narrowImage`, also on a page that is
+  rendered on a server.
+- **`Card` has a `plain` variant** without a box, for a grid of covers: the picture shows which one is
+  selected, and the actions sit beside the title.
+
 ## 0.1.1 - 2026-12-18
 
 Nothing to change in your site.

@@ -8,6 +8,7 @@ export default defineLoupe({
 	component: Banner,
 	props: {
 		image: { description: 'The picture behind the text. Give srcSet too, so it stays sharp on 4K screens.' },
+		narrowImage: { description: 'Another picture below 1024 px, where the text covers all of it.' },
 		imageAlt: { description: 'Only when the picture says something the text does not.', default: "''" },
 		title: { description: 'The big text over the picture.' },
 		headingLevel: {
@@ -23,6 +24,10 @@ export default defineLoupe({
 			options: ['md', 'lg'],
 		},
 		align: { description: 'Which side the text stands on.', default: "'start'", options: ['start', 'center'] },
+		fullWidth: {
+			description: 'From edge to edge, with the text in line with a Container. Place it outside one.',
+			default: 'false',
+		},
 	},
 	order: ['default'],
 });

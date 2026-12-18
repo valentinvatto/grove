@@ -69,3 +69,18 @@
 .gr-banner--center .gr-banner__actions {
 	justify-content: center;
 }
+
+.gr-banner--full-width {
+	border-inline-width: 0;
+	border-block-start-width: 0;
+	border-radius: 0;
+}
+
+/* The container around it has the space at the sides */
+.gr-banner--full-width .gr-banner__content {
+	padding-inline: 0;
+}
+
+.gr-banner--full-width.gr-banner--center .gr-banner__content {
+	margin-inline: auto;
+}
