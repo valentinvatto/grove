@@ -181,9 +181,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  '@warstones/loupe@2.0.1': 2203dff9326e62dad4105ee3480d55a13a6f8ffc8de66348f144d85964272ef0
-
 importers:
 
   .:
@@ -220,8 +217,8 @@ importers:
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.3)
       '@warstones/loupe':
-        specifier: 2.0.1
-        version: 2.0.1(patch_hash=2203dff9326e62dad4105ee3480d55a13a6f8ffc8de66348f144d85964272ef0)(@types/node@22.20.7)(@types/react@19.3.3)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 2.1.0
+        version: 2.1.0(@types/node@22.20.7)(@types/react@19.3.3)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       axe-core:
         specifier: 4.14.1
         version: 4.14.1
@@ -852,8 +849,8 @@ packages:
   '@vitest/spy@5.1.2':
     resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
 
-  '@warstones/loupe@2.0.1':
-    resolution: {integrity: sha1-XQA/ycgZdBe02OwJn8vuBx1hEbY=, tarball: https://gitlab.com/api/v4/projects/89629546/packages/npm/@warstones/loupe/-/@warstones/loupe-2.0.1.tgz}
+  '@warstones/loupe@2.1.0':
+    resolution: {integrity: sha1-baU0qnCBXN2nYZERxqtob+krQNQ=, tarball: https://gitlab.com/api/v4/projects/89629546/packages/npm/@warstones/loupe/-/@warstones/loupe-2.1.0.tgz}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -1806,7 +1803,7 @@ snapshots:
 
   '@vitest/spy@5.1.2': {}
 
-  '@warstones/loupe@2.0.1(patch_hash=2203dff9326e62dad4105ee3480d55a13a6f8ffc8de66348f144d85964272ef0)(@types/node@22.20.7)(@types/react@19.3.3)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@warstones/loupe@2.1.0(@types/node@22.20.7)(@types/react@19.3.3)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@fontsource-variable/geist': 5.3.0
       '@fontsource-variable/geist-mono': 5.3.0

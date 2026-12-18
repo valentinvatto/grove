@@ -17,7 +17,7 @@ const LOUPE = 'node_modules/@warstones/loupe/cli/loupe.mjs';
  */
 export function buildOnlineGallery(repo) {
 	runProgram(process.execPath, ['scripts/build/index.mjs', 'theme']);
-	runProgram(process.execPath, [LOUPE, 'build'], { env: { LOUPE_BASE: `/${repo.split('/')[1]}/` } });
+	runProgram(process.execPath, [LOUPE, 'build', '--base', `/${repo.split('/')[1]}/`]);
 
 	copyFileSync(path.join(FOLDER, 'index.html'), path.join(FOLDER, '404.html')); // Pages serves it for every address it has no file for, so a link to a component works.
 	writeFileSync(path.join(FOLDER, '.nojekyll'), ''); // Jekyll would leave out files that start with an underscore.
