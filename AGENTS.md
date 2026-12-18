@@ -30,6 +30,7 @@ src/
 examples/         whole screens for the gallery, never shipped
 scripts/          repo-wide commands run from the root
 tests/            checks across the whole repo
+assets/           the logos, for the README and wherever Grove is shown; never shipped
 patches/          our changes to installed packages, applied by pnpm
 ```
 

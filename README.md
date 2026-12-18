@@ -1,5 +1,5 @@
 <div align="center">
-  <img src=".github/grove.svg" alt="" width="96" height="96">
+  <img src="assets/monogram.svg" alt="" width="96" height="96">
   <h1>Grove</h1>
   <p>A dark, spacious React UI framework for <strong>multiplayer game websites and tools</strong>.</p>
   <p>
