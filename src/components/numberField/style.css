@@ -1,0 +1,6 @@
+/* 64px is left between the two buttons, so the number takes all of it */
+.gr-number-field__input {
+	padding-inline: --spacing(1);
+	text-align: center;
+	font-variant-numeric: tabular-nums;
+}

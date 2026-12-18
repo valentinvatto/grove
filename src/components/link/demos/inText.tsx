@@ -1,0 +1,24 @@
+import { Link } from '@hurdock/grove/link';
+import { Text } from '@hurdock/grove/text';
+import { Stack } from '@hurdock/grove/stack';
+
+export default function InText() {
+	return (
+		<Stack gap="md">
+			<Text>
+				Every station is on the <Link href="#radio">radio page</Link>, and the rules are in the{' '}
+				<Link href="https://example.com" isExternal>
+					handbook
+				</Link>
+				.
+			</Text>
+			<Text>
+				This one has the{' '}
+				<Link href="#ink" tone="ink">
+					colour of the text
+				</Link>
+				.
+			</Text>
+		</Stack>
+	);
+}

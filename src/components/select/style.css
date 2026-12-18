@@ -1,0 +1,15 @@
+/* As wide as its field. React Aria sets the height left on screen inline, and the list keeps to it */
+.gr-select__popover {
+	display: flex;
+	flex-direction: column;
+	min-width: max(var(--trigger-width), 12rem);
+	max-width: calc(100vw - 2rem);
+	padding: --spacing(2);
+}
+
+.gr-select__list {
+	min-height: 0;
+	max-height: 20rem;
+	overflow-y: auto;
+	outline: none;
+}
