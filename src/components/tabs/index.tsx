@@ -14,7 +14,6 @@ import type { ComponentPropsWithRef } from 'react';
 
 export type { TabItem, TabsProps } from './types';
 
-/** Switches between views of the same content, or filters a list. Many tabs scroll sideways. */
 export function Tabs({
 	items,
 	'aria-label': ariaLabel,

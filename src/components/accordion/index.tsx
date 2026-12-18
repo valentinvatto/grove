@@ -5,7 +5,6 @@ import type { AccordionProps } from './types';
 
 export type { AccordionItem, AccordionProps } from './types';
 
-/** Sections that open one at a time, such as questions and answers. */
 export function Accordion({
 	items,
 	allowsMultiple = false,

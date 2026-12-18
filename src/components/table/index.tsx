@@ -10,7 +10,6 @@ export type { TableColumn, TableProps, TableSort } from './types';
 const ALIGN = { start: 'text-start', center: 'text-center', end: 'text-end' };
 const LOADING_ROWS = Array.from({ length: 5 }, (_, index) => `loading-${index}`);
 
-/** Rows of data to compare, with columns that can sort. On phones it scrolls sideways on its own. */
 export function Table<RowData>({
 	'aria-label': ariaLabel,
 	columns,

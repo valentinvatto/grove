@@ -51,7 +51,6 @@ const COLUMNS: Record<Breakpoint, Record<GridColumns, string>> = {
 	},
 };
 
-/** Places its children in equal columns. Without props it fits as many 256 px columns as it can. */
 export function Grid({ columns, minItemWidth, gap = 'lg', as: Element = 'div', children }: GridProps) {
 	const layout =
 		columns !== undefined && !minItemWidth

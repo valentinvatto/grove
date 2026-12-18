@@ -22,7 +22,6 @@ export type { NavBarItem, NavBarProps } from './types';
 // Constants
 const IS_WIDE = `(min-width: ${breakpoints.md / 16}rem)`; // In rem like the theme, so text size counts
 
-/** The site's header. Its links move into a menu on phones, and whenever they do not fit. */
 export function NavBar({
 	brand,
 	items,

@@ -20,7 +20,6 @@ const JUSTIFY = {
 	between: 'justify-between',
 };
 
-/** Places its children in a row that wraps, with the same gap between them. */
 export function Inline({
 	gap = 'md',
 	align = 'center',

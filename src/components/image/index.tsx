@@ -10,7 +10,6 @@ export type { ImageProps } from './types';
 const RATIO = { '1/1': 'aspect-square', '4/3': 'aspect-4/3', '16/9': 'aspect-16/9', '21/9': 'aspect-21/9', auto: '' };
 const RADIUS = { none: '', control: 'rounded-control', card: 'rounded-card' };
 
-/** A picture that keeps its space, fades in when it has loaded and copes when it cannot. */
 export function Image({
 	src,
 	alt,

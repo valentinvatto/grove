@@ -2,7 +2,6 @@ import type { ListRowProps } from './types';
 import { classNames } from '../../lib/classNames';
 import { PressableTitle } from '../../lib/pressableTitle';
 
-/** One thing in a `List`. */
 export function ListRow({
 	media,
 	title,

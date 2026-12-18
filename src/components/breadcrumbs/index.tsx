@@ -4,7 +4,6 @@ import type { BreadcrumbsProps } from './types';
 
 export type { BreadcrumbItem, BreadcrumbsProps } from './types';
 
-/** Shows where a page sits in the site, with a way back to each level. */
 export function Breadcrumbs({ items, 'aria-label': ariaLabel = 'Breadcrumb' }: BreadcrumbsProps) {
 	return (
 		<nav aria-label={ariaLabel}>

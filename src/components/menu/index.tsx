@@ -14,7 +14,6 @@ import type { MenuAction, MenuItem, MenuProps } from './types';
 
 export type { MenuAction, MenuItem, MenuProps } from './types';
 
-/** A list of actions behind a button. It closes after one is chosen. */
 export function Menu({
 	trigger,
 	items,

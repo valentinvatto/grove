@@ -2,7 +2,6 @@ node_modules/
 dist/
 dist-loupe/
 .theme/
-.specs/
 pnpm-lock.yaml
 # Hand-written prose: Prettier would pad every table to its widest cell
 *.md

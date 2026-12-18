@@ -23,7 +23,6 @@ import type { QueuedToast } from 'react-aria-components';
 export { toast } from './queue';
 export type { ToastOptions } from './types';
 
-/** Where toasts appear. Place it once, inside `ThemeProvider`, then call `toast.show` anywhere. */
 export function ToastRegion() {
 	return (
 		<AriaToastRegion queue={toastQueue} aria-label="Notifications" className="gr-toasts">

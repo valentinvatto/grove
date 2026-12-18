@@ -2,7 +2,6 @@ import type { ValidationResult } from 'react-aria-components';
 
 export type FieldSize = 'md' | 'lg';
 
-/** What every field takes. */
 export type FieldBaseProps = {
 	/** The visible name, above the field. */
 	label?: string;
@@ -24,5 +23,4 @@ export type FieldBaseProps = {
 	autoFocus?: boolean;
 };
 
-/** Makes a field without any name a type error. */
 export type WithName<Props> = Props & ({ label: string } | { 'aria-label': string });

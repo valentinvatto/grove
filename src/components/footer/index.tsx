@@ -5,7 +5,6 @@ import { listRole } from '../../lib/listRole';
 
 export type { FooterLink, FooterProps } from './types';
 
-/** The bottom of every page: the brand, a few links and the fine print. */
 export function Footer({ brand, links = [], legal, 'aria-label': ariaLabel = 'Footer', children }: FooterProps) {
 	return (
 		<footer className="gr-footer border-t border-edge bg-canvas py-12 md:py-16">

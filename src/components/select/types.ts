@@ -9,8 +9,8 @@ export type SelectItem = {
 	isDisabled?: boolean;
 };
 
-/** Without `isReadOnly`: browsers have no read-only list. Show the value as text instead. */
 export type SelectOwnProps = Omit<FieldBaseProps, 'isReadOnly'> & {
+	// Browsers have no read-only list
 	items: SelectItem[];
 	/** The chosen item's `id`, or `null` for none. */
 	selectedKey?: string | null;

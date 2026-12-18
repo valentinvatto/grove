@@ -4,7 +4,6 @@ import { FIELD_STACK, FieldHeader } from '../../lib/fieldParts';
 
 export type { CheckboxGroupProps } from './types';
 
-/** Several checkboxes under one label, reported as one list of values. */
 export function CheckboxGroup({
 	label,
 	description,

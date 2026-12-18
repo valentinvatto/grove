@@ -27,7 +27,6 @@ const SHARED =
 	'relative inline-flex shrink-0 cursor-pointer items-center justify-center rounded-control border-control ' +
 	'no-underline transition data-disabled:cursor-not-allowed data-disabled:text-ink-disabled';
 
-/** The look every button-like control shares: its colours in each state, its shape and its border. */
 export function buttonClasses(variant: ButtonVariant, isSelected = false): string {
 	return `${SHARED} ${(isSelected ? SELECTED : VARIANT)[variant]} ${variant === 'ghost' ? '' : 'data-disabled:border-edge'}`;
 }

@@ -5,7 +5,6 @@ import { FIELD_STACK, FieldHeader, FieldMessage } from '../../lib/fieldParts';
 export { Radio } from './radio';
 export type { RadioGroupProps, RadioProps } from './types';
 
-/** Picks one of a few options that should all stay visible. For many, use `Select`. */
 export function RadioGroup({
 	label,
 	description,

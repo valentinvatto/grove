@@ -7,7 +7,6 @@ import { ChoiceDescription } from '../../lib/choiceParts';
 
 export type { CheckboxProps } from './types';
 
-/** A yes or no that takes effect with the form around it. For an immediate setting, use `Switch`. */
 export function Checkbox({ children, 'aria-label': ariaLabel, description, errorMessage, ...field }: CheckboxProps) {
 	return (
 		<CheckboxField {...field} aria-label={ariaLabel} className="flex flex-col">

@@ -6,7 +6,6 @@ export type { SpinnerProps, SpinnerSize } from './types';
 // Constants
 const SIZE = { 16: 'size-4', 20: 'size-5', 24: 'size-6', 32: 'size-8' };
 
-/** Shows that something is loading. */
 export function Spinner({ size = 24, label = 'Loading', tone = 'primary' }: SpinnerProps) {
 	// Derived values
 	const stroke = size === 32 ? 3 : 2.5;

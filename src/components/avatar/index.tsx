@@ -5,7 +5,6 @@ import { useImageStatus } from '../../lib/useImageStatus';
 
 export type { AvatarProps } from './types';
 
-/** A small picture of a person or a thing, with its initials when there is none. */
 export function Avatar({ src, alt = '', name, size = 40, shape = 'circle' }: AvatarProps) {
 	// State
 	const { status, imageProps } = useImageStatus(src);

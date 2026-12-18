@@ -32,7 +32,6 @@ const LOOK = {
 	},
 };
 
-/** A small label for a status or a category. To press or pick one, use `TagGroup`. */
 export function Badge({ tone = 'neutral', variant = 'soft', icon, dot = false, children }: BadgeProps) {
 	return (
 		<span

@@ -3,7 +3,6 @@ import type { TooltipProps } from './types';
 
 export type { TooltipProps } from './types';
 
-/** A short hint for an icon or for cut-off text. Touch screens never show it, so it is only extra. */
 export function Tooltip({ content, placement = 'top', delay = 500, children }: TooltipProps) {
 	return (
 		<TooltipTrigger delay={delay} closeDelay={0}>

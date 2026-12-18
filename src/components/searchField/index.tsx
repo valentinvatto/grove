@@ -14,7 +14,6 @@ import type { SearchFieldProps } from './types';
 
 export type { SearchFieldOwnProps, SearchFieldProps } from './types';
 
-/** A text field for searching. Escape or its clear button empties it and keeps the focus. */
 export function SearchField({
 	label,
 	description,

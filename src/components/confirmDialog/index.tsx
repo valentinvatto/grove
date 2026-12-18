@@ -6,7 +6,6 @@ import type { ConfirmDialogProps } from './types';
 
 export type { ConfirmDialogProps } from './types';
 
-/** "Are you sure?", with the action named on its button. */
 export function ConfirmDialog({
 	isOpen,
 	onOpenChange,
