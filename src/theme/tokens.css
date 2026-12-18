@@ -58,6 +58,42 @@
 	--color-primary-soft: var(--gr-primary-soft);
 }
 
+/* ---------- The same again inside the provider ----------
+   A variable is worked out where it is set: from :root alone, every stylesheet would keep the default
+   palette's colours, whatever palette the provider has. */
+.gr-root {
+	--color-canvas: var(--gr-canvas);
+	--color-surface: var(--gr-surface);
+	--color-raised: var(--gr-raised);
+	--color-edge: var(--gr-edge);
+	--color-edge-strong: var(--gr-edge-strong);
+	--color-ink: var(--gr-ink);
+	--color-ink-soft: var(--gr-ink-soft);
+	--color-ink-muted: var(--gr-ink-muted);
+	--color-ink-disabled: var(--gr-ink-disabled);
+	--color-primary: var(--gr-primary);
+	--color-primary-hover: var(--gr-primary-hover);
+	--color-primary-pressed: var(--gr-primary-pressed);
+	--color-on-primary: var(--gr-on-primary);
+	--color-primary-text: var(--gr-primary-text);
+	--color-primary-text-hover: var(--gr-primary-text-hover);
+	--color-primary-text-pressed: var(--gr-primary-text-pressed);
+	--color-danger: var(--gr-danger);
+	--color-warning: var(--gr-warning);
+	--color-success: var(--gr-success);
+	--color-info: var(--gr-info);
+	--color-on-status: var(--gr-on-status);
+	--color-danger-hover: var(--gr-danger-hover);
+	--color-danger-pressed: var(--gr-danger-pressed);
+	--color-focus-ring: var(--gr-focus-ring);
+	--color-scrim: var(--gr-scrim);
+	--color-danger-soft: var(--gr-danger-soft);
+	--color-warning-soft: var(--gr-warning-soft);
+	--color-success-soft: var(--gr-success-soft);
+	--color-info-soft: var(--gr-info-soft);
+	--color-primary-soft: var(--gr-primary-soft);
+}
+
 /* ---------- Depth: only floating layers get a shadow. Inline, so it follows the palette ---------- */
 @theme inline {
 	--shadow-float: 0 1rem 3rem var(--gr-shadow);

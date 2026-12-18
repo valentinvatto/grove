@@ -6,11 +6,19 @@ import { paletteToCssVars } from '../src/lib/paletteVars';
 
 // Constants
 const TOKENS = readFileSync('src/theme/tokens.css', 'utf8');
+const COLOR_TOKENS = [...TOKENS.matchAll(/(--color-[\w-]+): var\(--gr-/g)].map(([, token]) => token);
 const COLOR_VALUE = /#[0-9a-f]{3,8}\b|\b(?:rgb|hsl|oklch)a?\(/i;
 
 describe('colours', () => {
 	it.each(Object.keys(paletteToCssVars(DEFAULT_PALETTE)))('tokens.css uses %s', (variable) => {
 		expect(TOKENS).toContain(`var(${variable})`);
+	});
+
+	// On :root alone, every stylesheet would keep the default colours whatever palette an app passes
+	it.each([...new Set(COLOR_TOKENS)])('%s follows the palette of the provider', (token) => {
+		const provider = [...TOKENS.matchAll(/^\.gr-root \{([^}]*)\}/gm)].map(([, rules]) => rules).join();
+
+		expect(provider).toContain(`${token}: `);
 	});
 
 	it('are written only in src/palettes', () => {

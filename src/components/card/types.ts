@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 
 export type CardProps = {
+	/** `plain` has no box, for a grid of covers: the picture stands out and the actions sit beside the title. */
+	variant?: 'boxed' | 'plain';
 	/** Usually an `Image`. The card sets its shape. */
 	media?: ReactNode;
 	mediaAspect?: '1/1' | '4/3' | '16/9';
@@ -10,7 +12,7 @@ export type CardProps = {
 	description?: string;
 	/** A small line under the description: a genre, a year, a count. */
 	meta?: ReactNode;
-	/** Buttons at the bottom. They work on their own, also when the card is a link. */
+	/** Buttons at the bottom, or beside the title when `plain`. They work on their own, also when the card is a link. */
 	actions?: ReactNode;
 	/** Makes the whole card a link. */
 	href?: string;

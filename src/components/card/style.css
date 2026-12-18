@@ -9,3 +9,31 @@
 .gr-card--disabled .gr-card__media {
 	opacity: 0.5;
 }
+
+/* No box, so the picture shows the states. The line stands clear of it, to be seen on any picture */
+.gr-card--plain {
+	position: relative;
+	border-radius: var(--radius-card);
+}
+
+.gr-card--plain .gr-card__media {
+	border-radius: var(--radius-card);
+	outline: 2px solid transparent;
+	outline-offset: 3px;
+	transition: outline-color var(--duration-fast) var(--ease-gr);
+}
+
+.gr-card--plain:has(.gr-pressable__link[data-hovered]) .gr-card__media {
+	outline-color: var(--color-edge-strong);
+}
+
+.gr-card--plain-selected .gr-card__media,
+.gr-card--plain-selected:has(.gr-pressable__link[data-hovered]) .gr-card__media {
+	outline-color: var(--color-primary-text);
+}
+
+/* Outside the line of a selected picture */
+.gr-card--plain:has(.gr-pressable__link[data-focus-visible]) {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: --spacing(2);
+}
