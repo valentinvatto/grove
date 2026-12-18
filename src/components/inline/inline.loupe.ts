@@ -7,9 +7,9 @@ export default defineLoupe({
 	category: 'Layout',
 	component: Inline,
 	props: {
-		gap: { description: "A spacing name, or one per breakpoint: `{ base: 'sm', md: 'lg' }`.", default: "'md'" },
+		gap: { description: "A spacing name, or one per breakpoint: { base: 'sm', md: 'lg' }.", default: "'md'" },
 		align: {
-			description: 'How the content lines up.',
+			description: 'How the items line up from top to bottom.',
 			default: "'center'",
 			options: ['start', 'center', 'end', 'baseline', 'stretch'],
 		},

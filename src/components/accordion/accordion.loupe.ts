@@ -7,11 +7,11 @@ export default defineLoupe({
 	category: 'Navigation',
 	component: Accordion,
 	props: {
-		items: { description: 'What it shows.' },
+		items: { description: 'The sections. Each has an id, a title and its content.' },
 		allowsMultiple: { description: 'Lets several be open at once.', default: 'false' },
-		defaultExpandedKeys: { description: 'The `id`s that start open.' },
-		expandedKeys: { description: 'The `id` of every open item.' },
-		onExpandedChange: { description: 'Called with the `id` of every open item.' },
+		defaultExpandedKeys: { description: 'The ids that start open.' },
+		expandedKeys: { description: 'The id of every open item.' },
+		onExpandedChange: { description: 'Called with the id of every open item.' },
 		headingLevel: {
 			description: "The titles' heading level, to fit the page around them.",
 			default: '3',

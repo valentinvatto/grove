@@ -13,7 +13,7 @@ export default defineLoupe({
 		},
 		description: { description: 'A short hint under the label.' },
 		errorMessage: { description: "Shown while the field is invalid. A function gets the browser's own reasons." },
-		isInvalid: { description: 'Marks it as wrong and shows `errorMessage`.' },
+		isInvalid: { description: 'Marks it as wrong and shows errorMessage.' },
 		isDisabled: { description: 'Cannot be used, and looks it.' },
 		isReadOnly: { description: 'Can be read and copied, not changed.' },
 		isRequired: { description: 'Has to be filled in before its form submits.' },
@@ -25,7 +25,7 @@ export default defineLoupe({
 		defaultValue: { description: 'The value it starts with.', default: "''" },
 		onChange: { description: 'Called with the new value.' },
 		type: {
-			description: 'The kind of text it takes, or what it does in a form.',
+			description: 'What people type. Phones then show the right keyboard, and browsers check it.',
 			options: ['text', 'email', 'url', 'tel', 'search'],
 		},
 		placeholder: { description: 'An example, shown while it is empty. Never the only label.' },
@@ -33,7 +33,7 @@ export default defineLoupe({
 		showCount: { description: 'Shows the count.', default: 'true' },
 		startIcon: { description: 'An icon before the text.' },
 		endContent: { description: 'A small element at the end, such as a unit or a button.' },
-		autoComplete: { description: 'What the browser may fill in, such as `email`.' },
+		autoComplete: { description: 'What the browser may fill in, such as email.' },
 		inputMode: {
 			description: 'Which on-screen keyboard phones show.',
 			options: ['text', 'numeric', 'email', 'url', 'tel'],

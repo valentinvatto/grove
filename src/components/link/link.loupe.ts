@@ -13,7 +13,7 @@ export default defineLoupe({
 			default: 'false',
 		},
 		tone: {
-			description: 'What it is about, as a colour and an icon.',
+			description: 'Green, or the colour of normal text.',
 			default: "'primary'",
 			options: ['primary', 'ink'],
 		},
@@ -23,7 +23,7 @@ export default defineLoupe({
 		},
 		isDisabled: { description: 'Cannot be used, and looks it.' },
 		onPress: { description: 'Called when it is pressed, by mouse, touch or keyboard.' },
-		children: { description: 'What goes inside.' },
+		children: { description: 'The text. It should make sense on its own, unlike "click here".' },
 	},
 	order: ['inText'],
 });

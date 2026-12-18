@@ -13,7 +13,7 @@ export default defineLoupe({
 		},
 		description: { description: 'A short hint under the label.' },
 		errorMessage: { description: "Shown while the field is invalid. A function gets the browser's own reasons." },
-		isInvalid: { description: 'Marks it as wrong and shows `errorMessage`.' },
+		isInvalid: { description: 'Marks it as wrong and shows errorMessage.' },
 		isDisabled: { description: 'Cannot be used, and looks it.' },
 		isReadOnly: { description: 'Can be read and copied, not changed.' },
 		isRequired: { description: 'Has to be filled in before its form submits.' },
@@ -27,7 +27,7 @@ export default defineLoupe({
 		minValue: { description: 'The lowest value.' },
 		maxValue: { description: 'The highest value.' },
 		step: { description: 'How much one press changes it.' },
-		formatOptions: { description: 'How the number reads, as in `Intl.NumberFormat`.' },
+		formatOptions: { description: 'How the number reads, as in Intl.NumberFormat.' },
 	},
 	order: ['default'],
 });

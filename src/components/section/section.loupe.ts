@@ -13,8 +13,8 @@ export default defineLoupe({
 			options: ['md', 'lg', 'xl'],
 		},
 		as: { description: 'The HTML element it renders.', default: "'section'", options: ['section', 'div', 'aside'] },
-		id: { description: 'An address to link to, such as `#servers`.' },
-		'aria-labelledby': { description: "The `id` of the section's title." },
+		id: { description: 'An address to link to, such as #servers.' },
+		'aria-labelledby': { description: "The id of the section's title." },
 		children: { description: 'What goes inside.' },
 	},
 });

@@ -223,7 +223,9 @@ Every interactive component has all that apply, and a demo shows them:
 The `loupe` skill has the mechanics. What Grove adds:
 
 - A component is not done without its page. The props table describes every prop in one short line for
-  someone choosing, and gives the default as it is in the code.
+  someone choosing, and gives the default as it is in the code. It is plain text, because
+  Loupe prints a backtick as it is. Write it for this component: a line that fits every component says
+  nothing.
 - A demo per question a developer would ask, not per prop: the variants, the states, the sizes, the
   real use. The first demo is the plain, everyday case.
 - **A demo is what people copy.** It imports only from the package, uses only Grove's components (no

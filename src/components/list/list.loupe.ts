@@ -9,7 +9,7 @@ export default defineLoupe({
 	component: List,
 	props: {
 		'aria-label': { description: 'What it lists, for screen readers.' },
-		children: { description: '`ListRow` items.' },
+		children: { description: 'ListRow items.' },
 	},
 	order: ['default'],
 });

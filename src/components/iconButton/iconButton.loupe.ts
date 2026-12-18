@@ -7,10 +7,10 @@ export default defineLoupe({
 	category: 'Actions',
 	component: IconButton,
 	props: {
-		icon: { description: 'A Lucide icon.' },
+		icon: { description: 'The icon it shows.' },
 		'aria-label': { description: 'What it does, for screen readers.' },
 		variant: {
-			description: 'How it looks.',
+			description: 'How loud it looks.',
 			default: "'ghost'",
 			options: ['primary', 'outlined', 'ghost', 'danger'],
 		},

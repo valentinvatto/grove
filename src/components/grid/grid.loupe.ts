@@ -8,7 +8,7 @@ export default defineLoupe({
 	component: Grid,
 	props: {
 		columns: {
-			description: 'A fixed number of columns, or one per breakpoint. Ignored when `minItemWidth` is set.',
+			description: 'A fixed number of columns, or one per breakpoint. Ignored when minItemWidth is set.',
 		},
 		minItemWidth: {
 			description: 'Fits as many columns as it can, each at least 192, 256 or 352 px wide.',

@@ -8,12 +8,12 @@ export default defineLoupe({
 	component: Surface,
 	props: {
 		tone: {
-			description: 'What it is about, as a colour and an icon.',
+			description: 'The background: that of a card, or one step lighter.',
 			default: "'surface'",
 			options: ['surface', 'raised'],
 		},
 		padding: {
-			description: '`md` is 16 px; `lg` is 24 px on phones and 32 px from 640 px wide.',
+			description: 'md is 16 px; lg is 24 px on phones and 32 px from 640 px wide.',
 			default: "'lg'",
 			options: ['none', 'md', 'lg'],
 		},

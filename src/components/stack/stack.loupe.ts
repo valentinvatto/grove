@@ -7,9 +7,9 @@ export default defineLoupe({
 	category: 'Layout',
 	component: Stack,
 	props: {
-		gap: { description: "A spacing name, or one per breakpoint: `{ base: 'md', md: 'lg' }`.", default: "'md'" },
+		gap: { description: "A spacing name, or one per breakpoint: { base: 'md', md: 'lg' }.", default: "'md'" },
 		align: {
-			description: 'How the content lines up.',
+			description: 'How the items line up from left to right.',
 			default: "'stretch'",
 			options: ['start', 'center', 'end', 'stretch'],
 		},

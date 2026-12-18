@@ -8,7 +8,11 @@ export default defineLoupe({
 	component: Tooltip,
 	props: {
 		content: { description: 'A short hint, best on one line. Never a link or a button.' },
-		placement: { description: 'Where it opens.', default: "'top'", options: ['top', 'bottom', 'start', 'end'] },
+		placement: {
+			description: 'The side it prefers. It moves to the other one when there is no room.',
+			default: "'top'",
+			options: ['top', 'bottom', 'start', 'end'],
+		},
 		delay: {
 			description: 'How long the mouse rests on it first, in ms. The keyboard never waits.',
 			default: '500',

@@ -13,7 +13,7 @@ export default defineLoupe({
 		hideTitle: { description: 'Keeps the title for screen readers only.', default: 'false' },
 		footer: { description: 'Stays in view below the scrolling content.' },
 		placement: {
-			description: '`bottom` suits phones; `end` suits menus and filters.',
+			description: 'bottom suits phones; end suits menus and filters.',
 			default: "'bottom'",
 			options: ['bottom', 'end'],
 		},

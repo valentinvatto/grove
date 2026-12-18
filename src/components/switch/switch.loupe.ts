@@ -8,10 +8,10 @@ export default defineLoupe({
 	component: Switch,
 	props: {
 		children: { description: 'The label: what is on when it is on.' },
-		description: { description: 'A short text under the title or label.' },
+		description: { description: 'A short hint under the label.' },
 		isSelected: { description: 'Whether it is on, when your app controls it.' },
 		defaultSelected: { description: 'Whether it starts on.' },
-		onChange: { description: 'Called with the new value.' },
+		onChange: { description: 'Called with whether it is on now.' },
 		isDisabled: { description: 'Cannot be used, and looks it.' },
 		name: { description: 'The name a form submits it under.' },
 	},

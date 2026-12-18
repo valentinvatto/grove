@@ -7,7 +7,7 @@ export default defineLoupe({
 	category: 'Typography',
 	component: Icon,
 	props: {
-		icon: { description: 'A Lucide icon, such as `Play`.' },
+		icon: { description: 'A Lucide icon, such as Play.' },
 		size: {
 			description: '16 beside text, 20 in buttons, 24 on its own, 32 in empty states.',
 			default: '20',

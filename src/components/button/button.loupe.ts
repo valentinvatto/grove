@@ -8,7 +8,7 @@ export default defineLoupe({
 	component: Button,
 	props: {
 		variant: {
-			description: 'How loud it looks. At most one `primary` per section.',
+			description: 'How loud it looks. At most one primary per section.',
 			default: "'primary'",
 			options: ['primary', 'outlined', 'ghost', 'danger'],
 		},
@@ -19,18 +19,18 @@ export default defineLoupe({
 			description: 'Shows a spinner in place of the label, keeps the width and ignores presses.',
 			default: 'false',
 		},
-		isDisabled: { description: 'Cannot be used, and looks it.' },
+		isDisabled: { description: 'Cannot be pressed, and looks it.' },
 		fullWidth: { description: 'Fills the width it is given.', default: 'false' },
 		href: { description: 'Renders a link that looks like a button.' },
-		target: { description: 'Where the link opens, such as `_blank`.' },
+		target: { description: 'Where the link opens, such as _blank.' },
 		type: {
-			description: 'The kind of text it takes, or what it does in a form.',
+			description: 'What it does in a form. Use submit for the button that sends it.',
 			default: "'button'",
 			options: ['button', 'submit', 'reset'],
 		},
 		autoFocus: { description: 'Takes the focus when it appears: for the safe choice of a confirmation.' },
 		onPress: { description: 'Called when it is pressed, by mouse, touch or keyboard.' },
-		children: { description: 'The label. It is always required: for an icon alone, use `IconButton`.' },
+		children: { description: 'The label. It is always required: for an icon alone, use IconButton.' },
 	},
 	order: ['variants', 'sizes', 'withIcons'],
 });

@@ -8,8 +8,8 @@ export default defineLoupe({
 	component: Image,
 	props: {
 		src: { description: 'The address of the picture.' },
-		alt: { description: 'What the picture shows. `""` only when it is pure decoration.' },
-		srcSet: { description: 'Sharper versions for dense screens, such as `cover@2x.webp 2x`.' },
+		alt: { description: 'What the picture shows. Empty only when it is pure decoration.' },
+		srcSet: { description: 'Sharper versions for dense screens, such as cover@2x.webp 2x.' },
 		sizes: { description: 'How wide it shows, so the browser picks a size.' },
 		aspectRatio: {
 			description: 'The space it keeps before it has loaded, so nothing moves.',
@@ -17,7 +17,7 @@ export default defineLoupe({
 			options: ['1/1', '4/3', '16/9', '21/9', 'auto'],
 		},
 		fit: {
-			description: '`cover` fills the box and crops; `contain` shows all of it.',
+			description: 'cover fills the box and crops; contain shows all of it.',
 			default: "'cover'",
 			options: ['cover', 'contain'],
 		},

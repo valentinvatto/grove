@@ -7,9 +7,9 @@ export default defineLoupe({
 	category: 'Layout',
 	component: Page,
 	props: {
-		header: { description: 'Usually a `NavBar`.' },
-		footer: { description: 'Usually a `Footer`.' },
-		children: { description: "The page's content, as `Section`s." },
+		header: { description: 'Usually a NavBar.' },
+		footer: { description: 'Usually a Footer.' },
+		children: { description: "The page's content, as Sections." },
 	},
 	order: ['wholePage'],
 });

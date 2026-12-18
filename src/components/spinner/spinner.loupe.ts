@@ -9,11 +9,11 @@ export default defineLoupe({
 	props: {
 		size: { description: 'How big it is.', default: '24', options: [16, 20, 24, 32] },
 		label: {
-			description: 'What screen readers announce. `null` when a parent already announces it, as Button does.',
+			description: 'What screen readers announce. null when a parent already announces it, as Button does.',
 			default: "'Loading'",
 		},
 		tone: {
-			description: '`primary` draws a green arc; `current` uses the colour of the text around it.',
+			description: 'primary draws a green arc; current uses the colour of the text around it.',
 			default: "'primary'",
 			options: ['primary', 'current'],
 		},
