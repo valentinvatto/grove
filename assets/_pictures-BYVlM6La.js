@@ -1,0 +1,3 @@
+function e(e,t){let n=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+		<rect width="400" height="400" fill="${e}"/><circle cx="200" cy="190" r="90" fill="${t}"/>
+		<path fill="black" d="M0 260h50v-60h40v40h50v-90h45v110h35v-70h55v50h45v-80h40v60h40v180H0z"/></svg>`;return`data:image/svg+xml,${encodeURIComponent(n)}`}var t=[e(`darkgreen`,`gold`),e(`darkslateblue`,`orange`),e(`teal`,`hotpink`)];export{t};

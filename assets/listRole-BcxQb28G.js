@@ -1,0 +1,1 @@
+function e(e){return e===`ul`||e===`ol`?`list`:void 0}export{e as t};

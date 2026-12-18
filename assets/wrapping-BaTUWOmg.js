@@ -1,0 +1,1 @@
+import{t as e}from"./badge-DNR8-z4l.js";import{t}from"./inline-UY03ogeR.js";import{n}from"./index-BPHJGmlx.js";var r=n(),i=[`Vice City`,`San Andreas`,`Liberty City`,`Los Santos`,`Las Venturas`,`San Fierro`,`Blaine County`];function a(){return(0,r.jsx)(t,{gap:`sm`,as:`ul`,children:i.map(t=>(0,r.jsx)(`li`,{children:(0,r.jsx)(e,{children:t})},t))})}export{a as default};

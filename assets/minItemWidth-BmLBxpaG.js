@@ -1,0 +1,1 @@
+import{t as e}from"./grid-fhZKN1rr.js";import{t}from"./surface-DxVfBwJi.js";import{n}from"./index-BPHJGmlx.js";var r=n();function i(){return(0,r.jsx)(e,{minItemWidth:`sm`,gap:`md`,as:`ul`,children:Array.from({length:8},(e,n)=>(0,r.jsx)(`li`,{children:(0,r.jsxs)(t,{children:[`Item `,n+1]})},n))})}export{i as default};

@@ -1,0 +1,1 @@
+import{i as e,n as t,s as n}from"./index-BPHJGmlx.js";import{t as r}from"./pagination-Chw93TQH.js";var i=n(e(),1),a=t();function o(){let[e,t]=(0,i.useState)(5);return(0,a.jsx)(r,{page:e,pageCount:12,onPageChange:t})}export{o as default};

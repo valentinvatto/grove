@@ -1,0 +1,1 @@
+import{t as e}from"./button-C8XP7OJW.js";import{t}from"./inline-UY03ogeR.js";import{n}from"./index-BPHJGmlx.js";var r=n();function i(){return(0,r.jsxs)(t,{gap:`sm`,children:[(0,r.jsx)(e,{href:`#servers`,children:`Find a server`}),(0,r.jsx)(e,{href:`https://example.com`,target:`_blank`,variant:`outlined`,children:`Read the docs`})]})}export{i as default};
