@@ -1,0 +1,84 @@
+.gr-segments {
+	display: inline-flex;
+	max-width: 100%;
+	border: 1.5px solid var(--color-edge-strong);
+	border-radius: var(--radius-control);
+	overflow: hidden;
+}
+
+.gr-segments--full {
+	display: flex;
+	width: 100%;
+}
+
+.gr-segments__item {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: --spacing(2);
+	min-width: 0;
+	height: var(--spacing-control-md);
+	padding-inline: --spacing(4);
+	color: var(--color-ink);
+	font-size: var(--text-label);
+	font-weight: 700;
+	line-height: var(--text-label--line-height);
+	white-space: nowrap;
+	cursor: pointer;
+	transition: background-color var(--duration-fast) var(--ease-gr);
+
+	@variant sm {
+		padding-inline: --spacing(6);
+	}
+}
+
+.gr-segments--sm .gr-segments__item {
+	height: var(--spacing-control-sm);
+}
+
+.gr-segments__field {
+	display: flex;
+	min-width: 0;
+}
+
+.gr-segments--full .gr-segments__field,
+.gr-segments--full .gr-segments__item {
+	flex: 1;
+}
+
+.gr-segments__field + .gr-segments__field {
+	border-inline-start: 1px solid var(--color-edge-strong);
+}
+
+.gr-segments__item[data-hovered] {
+	background: var(--color-raised);
+}
+
+.gr-segments__item[data-selected] {
+	background: var(--color-primary);
+	color: var(--color-on-primary);
+}
+
+/* Inside, where the container cannot clip it */
+.gr-segments__item[data-focus-visible] {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: -4px;
+}
+
+.gr-segments[data-disabled] {
+	border-color: var(--color-edge);
+}
+
+.gr-segments[data-disabled] .gr-segments__field {
+	border-color: var(--color-edge);
+}
+
+.gr-segments__item[data-disabled] {
+	color: var(--color-ink-disabled);
+	cursor: not-allowed;
+}
+
+.gr-segments__item[data-disabled][data-selected] {
+	background: var(--color-raised);
+	text-decoration: underline;
+}

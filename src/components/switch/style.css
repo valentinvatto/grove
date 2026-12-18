@@ -1,0 +1,53 @@
+.gr-switch__track {
+	place-items: center start;
+	width: --spacing(12);
+	height: 1.75rem;
+	padding-inline: calc(--spacing(1) - 1.5px);
+	border-radius: var(--radius-pill);
+	background: var(--color-edge);
+}
+
+.gr-switch__thumb {
+	display: grid;
+	place-items: center;
+	width: 1.25rem;
+	height: 1.25rem;
+	border-radius: var(--radius-pill);
+	background: var(--color-ink-muted);
+	color: var(--color-primary);
+	transition:
+		translate var(--duration-fast) var(--ease-gr),
+		background-color var(--duration-fast) var(--ease-gr);
+}
+
+/* A check in the thumb, so on and off differ by more than colour and side */
+.gr-switch__check {
+	width: --spacing(3);
+	height: --spacing(3);
+	stroke-width: 4;
+	opacity: 0;
+}
+
+.gr-choice[data-selected] .gr-switch__track {
+	border-color: var(--color-primary);
+	background: var(--color-primary);
+}
+
+.gr-choice[data-selected] .gr-switch__thumb {
+	background: var(--color-on-primary);
+	translate: 1.25rem 0;
+}
+
+.gr-choice[data-selected] .gr-switch__check {
+	opacity: 1;
+}
+
+.gr-choice[data-disabled] .gr-switch__track {
+	border-color: var(--color-edge);
+	background: var(--color-raised);
+}
+
+.gr-choice[data-disabled] .gr-switch__thumb {
+	background: var(--color-ink-disabled);
+	color: var(--color-raised);
+}

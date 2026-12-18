@@ -1,0 +1,37 @@
+.gr-checkbox__box {
+	border-radius: var(--radius-control);
+	color: var(--color-on-primary);
+}
+
+.gr-choice:is([data-selected], [data-indeterminate]) .gr-checkbox__box {
+	border-color: var(--color-primary);
+	background: var(--color-primary);
+}
+
+.gr-choice[data-invalid] .gr-checkbox__box {
+	border-color: var(--color-danger);
+}
+
+.gr-choice[data-disabled] .gr-checkbox__box {
+	border-color: var(--color-edge);
+	background: var(--color-raised);
+	color: var(--color-ink-disabled);
+}
+
+.gr-checkbox__check {
+	display: inline-flex;
+	opacity: 0;
+	scale: 0.8;
+	transition:
+		opacity var(--duration-fast) var(--ease-gr),
+		scale var(--duration-fast) var(--ease-gr);
+}
+
+.gr-checkbox__check > svg {
+	stroke-width: 3;
+}
+
+.gr-choice:is([data-selected], [data-indeterminate]) .gr-checkbox__check {
+	opacity: 1;
+	scale: 1;
+}

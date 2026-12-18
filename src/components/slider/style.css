@@ -1,0 +1,65 @@
+.gr-slider {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+/* As tall as a touch target, so a press near the 8px line moves the thumb too */
+.gr-slider__track {
+	position: relative;
+	flex: 1;
+	height: 2.75rem;
+	margin-inline: --spacing(3);
+	cursor: pointer;
+}
+
+.gr-slider__track::before,
+.gr-slider__fill::before {
+	content: '';
+	position: absolute;
+	top: 50%;
+	height: --spacing(2);
+	border-radius: var(--radius-pill);
+	translate: 0 -50%;
+}
+
+/* The line reaches past both ends by half a thumb, so the thumb never hangs over its edge */
+.gr-slider__track::before {
+	inset-inline: --spacing(-3);
+	background: var(--color-edge);
+}
+
+/* React Aria makes the fill as tall as the track, so the line is drawn inside it */
+.gr-slider__fill::before {
+	inset-inline: --spacing(-3) 0;
+	background: var(--color-primary-text);
+}
+
+.gr-slider__thumb {
+	top: 50%;
+	width: --spacing(6);
+	height: --spacing(6);
+	border: 3px solid var(--color-canvas);
+	border-radius: var(--radius-pill);
+	background: var(--color-ink);
+	transition: scale var(--duration-fast) var(--ease-gr);
+}
+
+/* 28px */
+.gr-slider__thumb:is([data-hovered], [data-dragging]) {
+	scale: 1.1667;
+}
+
+.gr-slider__thumb[data-focus-visible] {
+	outline: 2px solid var(--color-focus-ring);
+	outline-offset: 2px;
+}
+
+.gr-slider[data-disabled] .gr-slider__fill::before,
+.gr-slider[data-disabled] .gr-slider__thumb {
+	background: var(--color-ink-disabled);
+}
+
+.gr-slider[data-disabled] .gr-slider__track {
+	cursor: not-allowed;
+}
