@@ -1,0 +1,1 @@
+import{n as e}from"./index-BtzA8DFs.js";var t=e();function n({children:e}){return(0,t.jsx)(`main`,{id:`main`,tabIndex:-1,className:`min-w-0 flex-1 outline-none`,children:e})}export{n as t};

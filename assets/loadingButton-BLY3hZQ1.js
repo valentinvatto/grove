@@ -1,1 +1,0 @@
-import{n as e}from"./index-DEc_R16o.js";var t=e();function n(e){return(0,t.jsx)(`button`,{...e,type:`button`,"aria-busy":`true`,"aria-disabled":void 0})}export{n as t};

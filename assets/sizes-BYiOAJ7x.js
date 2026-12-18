@@ -1,1 +1,0 @@
-import{t as e}from"./inline-BhjNOGHM.js";import{t}from"./spinner-BZC49nsw.js";import{n}from"./index-DEc_R16o.js";var r=n();function i(){return(0,r.jsxs)(e,{gap:`lg`,children:[(0,r.jsx)(t,{size:16}),(0,r.jsx)(t,{size:20}),(0,r.jsx)(t,{size:24}),(0,r.jsx)(t,{size:32,label:`Loading servers`}),(0,r.jsx)(t,{size:32,tone:`current`})]})}export{i as default};

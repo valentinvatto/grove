@@ -1,0 +1,1 @@
+import{i as e,n as t,s as n}from"./index-BtzA8DFs.js";var r=n(e(),1),i=t();function a({children:e}){return r.Children.map(r.Children.toArray(e),e=>(0,i.jsx)(`li`,{className:`min-w-0`,children:e}))}export{a as t};

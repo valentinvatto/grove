@@ -1,0 +1,1 @@
+import{t as e}from"./checkbox-C53zSmBc.js";import{n as t}from"./index-BtzA8DFs.js";var n=t();function r(){return(0,n.jsx)(e,{defaultSelected:!0,description:`You can turn this off again later.`,children:`Email me about new servers`})}export{r as default};

@@ -1,1 +1,0 @@
-import{i as e,o as t}from"./mergeProps-B9nwCZUX.js";import{i as n,s as r}from"./index-DEc_R16o.js";var i=r(n(),1);function a(e=!0){let[n,r]=(0,i.useState)(e),a=(0,i.useRef)(!1),o=(0,i.useCallback)(e=>{a.current=!0,r(!!e)},[]);return t(()=>{a.current||r(!1)},[]),[o,n]}function o(t=!0){let n=e(),[r,i]=a(t);return{id:i?n:void 0,ref:r}}export{o as t};

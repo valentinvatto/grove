@@ -1,0 +1,1 @@
+import{t as e}from"./breadcrumbs-Ch0Bdjkk.js";import{n as t}from"./index-BtzA8DFs.js";var n=t();function r(){return(0,n.jsx)(e,{items:[{id:`home`,label:`Home`,href:`#home`},{id:`games`,label:`Games`,href:`#games`},{id:`racing`,label:`Harbour Racing`,href:`#harbour-racing`},{id:`guide`,label:`Your first race, from start to finish`}]})}export{r as default};

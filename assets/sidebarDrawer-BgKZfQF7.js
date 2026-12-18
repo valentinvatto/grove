@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./index-BtzA8DFs.js";var n=(0,t(e(),1).createContext)({isOpen:!1,setOpen:()=>{}});export{n as t};

@@ -1,0 +1,1 @@
+import{r as e,s as t}from"./filterDOMProps-DzNKgWld.js";import{t as n}from"./Hidden-BsLCncbF.js";import{i as r,s as i}from"./index-BtzA8DFs.js";var a=i(r(),1),o=(0,a.createContext)({}),s=n(function(n,r){[n,r]=e(n,r,o);let{elementType:i=`span`,...s}=n,c=t[i];return a.createElement(c,{className:`react-aria-Text`,...s,ref:r})});export{o as n,s as t};

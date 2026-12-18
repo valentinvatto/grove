@@ -1,0 +1,1 @@
+import{n as e}from"./index-BtzA8DFs.js";var t=e();function n({children:e}){return(0,t.jsx)(`div`,{className:`gr-sidebar__header`,children:e})}export{n as t};

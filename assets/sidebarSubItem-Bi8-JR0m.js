@@ -1,0 +1,1 @@
+import{r as e}from"./sidebarSection-DwWNDsr8.js";import{n as t}from"./index-BtzA8DFs.js";var n=t();function r({label:t,meta:r,...i}){return(0,n.jsxs)(e,{...i,isSub:!0,children:[(0,n.jsx)(`span`,{title:t,className:`min-w-0 flex-1 truncate`,children:t}),r&&(0,n.jsx)(`span`,{className:`gr-sidebar__meta`,children:r})]})}export{r as t};

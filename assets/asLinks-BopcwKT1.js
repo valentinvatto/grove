@@ -1,0 +1,1 @@
+import{t as e}from"./pagination-PfJXyM70.js";import{n as t}from"./index-BtzA8DFs.js";var n=t();function r(){return(0,n.jsx)(e,{page:3,pageCount:9,siblingCount:2,getHref:e=>`#page-${e}`,onPageChange:()=>{}})}export{r as default};

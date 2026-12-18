@@ -1,0 +1,1 @@
+import{t as e}from"./textArea-Dir2bKV2.js";import{t}from"./container-CBMOEDdU.js";import{n}from"./index-BtzA8DFs.js";var r=n();function i(){return(0,r.jsx)(t,{size:`text`,children:(0,r.jsx)(e,{label:`About your server`,description:`It grows as you type.`,maxLength:300})})}export{i as default};

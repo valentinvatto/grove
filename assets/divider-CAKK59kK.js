@@ -1,0 +1,1 @@
+import{t as e}from"./Separator-_XCuYzoi.js";import{n as t}from"./index-BtzA8DFs.js";var n=t(),r={horizontal:`h-px w-full border-0 bg-edge`,vertical:`h-auto w-px self-stretch bg-edge`};function i({orientation:t=`horizontal`}){return(0,n.jsx)(e,{orientation:t,className:r[t]})}export{i as t};

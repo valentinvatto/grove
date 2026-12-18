@@ -1,0 +1,1 @@
+import{t as e}from"./badge-BcQ6zm2W.js";import{t}from"./inline-DczUEsbo.js";import{n}from"./index-BtzA8DFs.js";var r=n(),i=[`Racing`,`Survival`,`Building`,`Strategy`,`Puzzle`,`Platformer`,`Role-playing`];function a(){return(0,r.jsx)(t,{gap:`sm`,as:`ul`,children:i.map(t=>(0,r.jsx)(`li`,{children:(0,r.jsx)(e,{children:t})},t))})}export{a as default};

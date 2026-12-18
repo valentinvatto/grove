@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./index-BtzA8DFs.js";var n=t(e(),1);function r(e,t,r){let[i,a]=(0,n.useState)(t);return[e??i,t=>{e===void 0&&a(t),r?.(t)}]}export{r as t};

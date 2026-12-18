@@ -1,1 +1,0 @@
-import{t as e}from"./button-lx2JQ9bx.js";import{t}from"./surface-BOEvBvRs.js";import{n}from"./index-DEc_R16o.js";var r=n();function i(){return(0,r.jsx)(t,{children:(0,r.jsx)(e,{fullWidth:!0,children:`Sign up`})})}export{i as default};

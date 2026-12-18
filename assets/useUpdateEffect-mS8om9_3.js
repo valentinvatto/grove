@@ -1,0 +1,1 @@
+import{r as e}from"./useHover-sZ82LS39.js";import{i as t,s as n}from"./index-BtzA8DFs.js";var r=n(t(),1);function i(t,n){let i=(0,r.useRef)(!0),a=(0,r.useRef)(null),o=e(t);(0,r.useEffect)(()=>(i.current=!0,()=>{i.current=!1}),[]),(0,r.useEffect)(()=>{let e=a.current;i.current?i.current=!1:(!e||n.some((t,n)=>!Object.is(t,e[n])))&&o(),a.current=n},n)}export{i as t};

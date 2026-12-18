@@ -1,0 +1,1 @@
+import{t as e}from"./bell-mDVxca1E.js";import{t}from"./iconButton-ruD5TMSZ.js";import{n}from"./index-BtzA8DFs.js";var r=n();function i(){return(0,r.jsx)(t,{icon:e,"aria-label":`Notifications`,href:`#notifications`})}export{i as default};

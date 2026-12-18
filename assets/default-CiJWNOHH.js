@@ -1,1 +1,0 @@
-import{t as e}from"./button-lx2JQ9bx.js";import{n as t,t as n}from"./toast-DYuBJs8Z.js";import{n as r}from"./index-DEc_R16o.js";var i=r();function a(){return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(e,{onPress:()=>t.show({title:`Saved`,description:`Your server is up to date.`,tone:`success`}),children:`Save`}),(0,i.jsx)(n,{})]})}export{a as default};

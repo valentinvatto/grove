@@ -1,0 +1,1 @@
+import{n as e}from"./index-BtzA8DFs.js";var t=e();function n({children:e}){return(0,t.jsx)(`footer`,{className:`gr-footer border-t border-edge bg-canvas py-6`,children:e})}export{n as t};
