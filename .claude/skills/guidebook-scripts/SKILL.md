@@ -62,11 +62,6 @@ force-pushes.
 - Text from a pull request (a title, a branch name) is untrusted: never put it into a command line.
 - Actions are pinned to a commit, and installs use the frozen lockfile.
 
-## Installed packages
-
-Never patch one here (`pnpm patch`). What a package cannot do and Grove needs is changed in the package
-itself, and Grove updates to that release.
-
 ## Checklist before you finish
 
 - [ ] `index.mjs` is the only place that catches, prints and sets the exit code.
